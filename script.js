@@ -220,7 +220,7 @@
     'approach.title': 'Approach <em>&amp;</em> tooling',
     'approach.lead': 'Validate early with users, prototype in real conditions, and give developers an unambiguous foundation.',
     'approach.a.title': 'Field &amp; Discovery',
-    'approach.a.text': 'Workshops and interviews with inspectors, technical leads and domain managers. Qualitative tests in the moment and quantitative follow-ups, with AI-assisted feedback synthesis.',
+    'approach.a.text': 'Workshops and interviews with inspectors/engineers, technical leads and domain managers. Qualitative tests in the moment and quantitative follow-ups, with AI-assisted feedback synthesis.',
     'approach.a.t2': 'User testing',
     'approach.a.t3': 'Co-design',
     'approach.b.title': 'Prototyping &amp; Code',
