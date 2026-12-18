@@ -130,7 +130,7 @@
     'about.field.4': 'Real-time troubleshooting on production lines: a close understanding of operators’ pain points, the foundation of my user research.',
     'about.design.kicker': 'Since 2022',
     'about.design.title': '4 years in Product Design',
-    'about.design.1': 'Designing B2B regulatory inspection applications for around 4,500 inspectors: two in production, one in design.',
+    'about.design.1': 'Designing B2B regulatory inspection applications for around 4,500 inspectors: two in production, two at MVP stage.',
     'about.design.2': '<strong>Discovery</strong>: workshops with inspectors, technical leads and domain managers; personas, journeys and business rules that feed the product owners’ user stories.',
     'about.design.3': '<strong>Coded prototyping</strong>: PWA prototypes and web apps tested in the field, cutting validation from several weeks to a few days.',
     'about.design.4': '<strong>Design systems &amp; handoff</strong>: consistency across three products, accessibility, acceptance testing with offshore lead developers, refinement in French and English.',
