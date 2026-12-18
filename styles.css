@@ -218,6 +218,12 @@ h2 em, .hero-statement em { font-style: italic; color: var(--accent); }
 }
 .brand-name { display: none; font-weight: 750; letter-spacing: -0.01em; }
 
+/* Bandeau « site en évolution » */
+.wip-bar { background: var(--bg-alt); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; line-height: 1.45; }
+.wip-bar .container { display: flex; align-items: center; justify-content: center; gap: 0.6rem; padding-block: 0.55rem; text-align: center; }
+.wip-bar strong { color: var(--heading); font-weight: 650; }
+.wip-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #30A842; box-shadow: 0 0 0 3px color-mix(in srgb, #30A842 25%, transparent); }
+
 .site-nav { grid-area: nav; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); scrollbar-width: none; }
 .site-nav::-webkit-scrollbar { display: none; }
 .site-nav ul { display: flex; gap: 0.25rem; list-style: none; white-space: nowrap; }
@@ -521,7 +527,7 @@ body.has-dialog { overflow: hidden; }
   .case-band { border-bottom: 1px solid CanvasText; }
 }
 @media print {
-  .site-header, .skip-link, .hero-actions, .case-footer, .site-footer, .screens { display: none !important; }
+  .site-header, .wip-bar, .skip-link, .hero-actions, .case-footer, .site-footer, .screens { display: none !important; }
   body { background: #fff; color: #000; }
   .case-band { background: #fff; color: #000; }
   .case-band h3, .case-summary, .case-metrics dd, .case-metrics dt { color: #000; }

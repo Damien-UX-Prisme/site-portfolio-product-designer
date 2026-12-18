@@ -38,6 +38,8 @@
     'meta.title': 'Damien Tillard · Senior Product Designer — Business & industrial field applications',
     'meta.description': 'Senior Product Designer specialised in business and industrial field applications: discovery, coded prototyping, design systems and developer handoff.',
     'skip': 'Skip to main content',
+    'wip.title': 'Work in progress',
+    'wip.text': 'I\u2019m evolving this site like a product: test, learn, iterate.',
     'brand.label': 'Damien Tillard, back to top',
     'nav.label': 'Main navigation',
     'nav.about': 'About',
