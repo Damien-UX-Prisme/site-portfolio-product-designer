@@ -104,16 +104,54 @@
         </div>
         </div>
 
-        <!-- Mise en scène : deux écrans réels du prototype (clair et sombre), données fictives -->
-        <figure class="hero-visual">
-          <div class="phones">
-          <img class="phone phone-back" src="assets/elec-tableau-de-bord-clair.webp" width="406" height="905" decoding="async"
-               data-i18n-attr="alt:hero.visual.alt1" alt="Prototype Prisme Élec Mobile en mode clair : tableau de bord d'avancement d'un site.">
-          <img class="phone phone-front" src="assets/elec-observations-sombre.webp" width="406" height="905" decoding="async" fetchpriority="high"
-               data-i18n-attr="alt:hero.visual.alt2" alt="Le même prototype en mode sombre : liste des observations, pensée pour les locaux peu éclairés.">
-          </div>
-          <figcaption class="hero-visual-cap" data-i18n="hero.visual.cap">Prisme Élec Mobile · prototype PWA · données fictives</figcaption>
-        </figure>
+        <!-- Illustration au trait : du carnet de terrain au wireframe, puis à l'écran codé.
+             SVG inline : couleurs pilotées par le thème, aucun fichier externe. -->
+        <div class="hero-visual">
+          <svg class="illus" viewBox="0 0 420 500" role="img" data-i18n-attr="aria-label:hero.illus.alt" aria-label="Illustration : un carnet de terrain qui devient un wireframe, puis un écran d'application testé sur site.">
+            <!-- carnet -->
+            <g transform="rotate(-7 110 170)">
+              <rect class="fill-bg ln" x="30" y="60" width="160" height="210" rx="6"/>
+              <g class="mu"><path d="M30 82h-8M30 112h-8M30 142h-8M30 172h-8M30 202h-8M30 232h-8"/></g>
+              <path class="ln" d="M52 95c18-4 40 3 60-2s30 2 46-1"/>
+              <path class="mu" d="M52 120h96M52 136h84M52 152h104M52 168h70"/>
+              <!-- croquis : tableau électrique + flèche -->
+              <rect class="ac" x="56" y="188" width="56" height="58" rx="3"/>
+              <path class="ac" d="M66 202h36M66 216h36M66 230h20"/>
+              <path class="gr" d="M124 236c10-8 22-10 36-6"/><path class="gr" d="M154 224l7 6-8 5"/>
+              <text class="t-hand" x="122" y="214" data-i18n="hero.illus.note">à 5 m…</text>
+            </g>
+            <text class="t-caps" x="40" y="310" data-i18n="hero.illus.s1">01 · Terrain</text>
+          
+            <!-- liaison -->
+            <path class="ac dash" d="M178 120c40-20 70-10 92 18"/>
+          
+            <!-- wireframe -->
+            <g transform="rotate(3 300 200)">
+              <rect class="fill-bg ln dash" x="226" y="130" width="140" height="190" rx="6"/>
+              <rect class="mu" x="242" y="148" width="108" height="14" rx="2"/>
+              <rect class="mu" x="242" y="172" width="50" height="44" rx="2"/>
+              <rect class="mu" x="300" y="172" width="50" height="44" rx="2"/>
+              <rect class="mu" x="242" y="226" width="108" height="18" rx="2"/>
+              <rect class="mu" x="242" y="252" width="108" height="18" rx="2"/>
+              <path class="mu" d="M242 172l50 44M292 172l-50 44"/>
+            </g>
+            <text class="t-caps" x="262" y="350" data-i18n="hero.illus.s2">02 · Structure</text>
+          
+            <path class="ac dash" d="M236 328c-4 14-14 24-30 30"/>
+          
+            <!-- écran final -->
+            <g transform="rotate(-3 170 420)">
+              <rect class="fill-bg ln" x="96" y="352" width="150" height="132" rx="14"/>
+              <rect class="fill-ac" x="110" y="368" width="122" height="20" rx="4"/>
+              <rect class="fill-soft" x="110" y="396" width="58" height="36" rx="4"/>
+              <rect class="fill-soft" x="174" y="396" width="58" height="36" rx="4"/>
+              <path class="ln" d="M112 448h76M112 462h56"/>
+              <circle class="fill-gr" cx="220" cy="455" r="9"/><path d="M215 455l4 4 7-8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <text class="t-caps" x="270" y="440" data-i18n="hero.illus.s3">03 · Code</text>
+            <text class="t-serif" x="270" y="466" data-i18n="hero.illus.s3b">testé sur site</text>
+          </svg>
+        </div>
 
         <!-- Indicateurs clés, tous issus du CV et des études de cas -->
         <dl class="kpi-band">

@@ -293,13 +293,21 @@ a:hover { text-decoration-thickness: 2px; }
   font-family: var(--font-serif); font-size: clamp(1.875rem, 4.4vw, 2.75rem);
   line-height: 1.1; color: var(--heading); margin-bottom: 1.25rem;
 }
-/* Deux écrans du prototype, superposés comme sur une planche */
-.hero-visual { margin: 0; width: 100%; max-width: 21rem; justify-self: center; }
-.phones { position: relative; aspect-ratio: 1 / 1.32; }  /* réserve la hauteur des deux écrans */
-.phone { position: absolute; width: 56%; border-radius: 14px; border: 1px solid var(--line-ui); background: var(--bg-alt); }
-.phone-back { left: 2%; top: 0; transform: rotate(-4deg); }
-.phone-front { right: 2%; top: 6%; transform: rotate(3deg); box-shadow: 0 18px 40px -18px rgb(0 0 0 / 0.55); }
-.hero-visual-cap { margin-top: 1rem; text-align: center; color: var(--muted); font-size: 0.6875rem; font-weight: 650; letter-spacing: 0.14em; text-transform: uppercase; }
+/* Illustration au trait du hero : traits fins, couleurs du thème */
+.hero-visual { width: 100%; max-width: 22rem; justify-self: center; }
+.illus { width: 100%; height: auto; display: block; overflow: visible; }
+.illus .ln { fill: none; stroke: var(--heading); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.illus .ac { fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.illus .gr { fill: none; stroke: #30A842; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.illus .mu { fill: none; stroke: var(--muted); stroke-width: 1.2; stroke-linecap: round; opacity: .7; }
+.illus .dash { stroke-dasharray: 4 5; }
+.illus .fill-bg { fill: var(--bg); }
+.illus .fill-ac { fill: var(--accent); }
+.illus .fill-gr { fill: #30A842; }
+.illus .fill-soft { fill: color-mix(in srgb, var(--accent) 14%, transparent); }
+.illus .t-caps { font: 650 11px/1 var(--font-sans); letter-spacing: .16em; text-transform: uppercase; fill: var(--muted); }
+.illus .t-serif { font: italic 22px/1 var(--font-serif); fill: var(--accent); }
+.illus .t-hand { font: italic 17px/1 var(--font-serif); fill: var(--muted); }
 .eyebrow { color: var(--accent); margin-bottom: 1.25rem; }
 .hero h1 { font-size: clamp(2.5rem, 7vw, 4.25rem); letter-spacing: -0.035em; line-height: 1.05; margin-bottom: 1.5rem; }
 .name-first { font-weight: 800; }
@@ -486,7 +494,7 @@ body.has-dialog { overflow: hidden; }
   /* Hero asymétrique : texte à gauche, planche d'écrans à droite, chiffres en pied */
   .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); column-gap: 4rem; align-items: center; }
   .kpi-band { grid-column: 1 / -1; margin-top: 2rem; }
-  .hero-visual { max-width: 26rem; }
+  .hero-visual { max-width: 30rem; }
   /* Captures en quinconce sur grand écran */
   .screen:nth-child(even) { margin-top: 2.5rem; }
 
