@@ -257,7 +257,7 @@ h2 em, .hero-statement em { font-style: italic; color: var(--accent); }
 .theme-toggle .icon-sun { display: none; }
 .theme-toggle[aria-pressed="true"] .icon-sun { display: block; }
 .theme-toggle[aria-pressed="true"] .icon-moon { display: none; }
-.header-tools .header-cv { display: none; }
+.header-tools .header-cv { display: inline-flex; }
 
 /* 6. BOUTONS & LIENS ------------------------------------------------------ */
 .btn {
@@ -573,10 +573,22 @@ body.has-dialog { overflow: hidden; }
 .syn-m .cond{margin-top:.7rem;font:italic 1.05rem/1.4 "Instrument Serif",serif;color:var(--accent)}.syn-m .cond em{font-style:normal;font-family:Inter;font-size:.8rem;font-weight:650;color:#1E7A34}
 :root:not([data-theme="light"]) .syn-m .cond em{color:#7ECC8A}
 .syn-svg .bx,.star-svg .nd:not(.fgn),.syn-m>li:not(.grp):not(.out),.syn-m .two span.c,.star-m li:not(.fig){fill:var(--bg-alt);background:var(--bg-alt)}
-.hero-process{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.25rem;font:italic 1.25rem/1.3 "Instrument Serif",serif;color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 45%,transparent);padding-bottom:.1rem}
-.hero-process .arr{font-style:normal;font-family:Inter,sans-serif;font-size:1rem;transition:transform .2s}
-.hero-process:hover .arr{transform:translateY(2px)}
-.hero-process:hover{border-bottom-color:var(--accent)}
+
+/* Hero allégé : promesse en titre, un seul bouton, liens discrets */
+.hero h1.hero-h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(2.6rem,6.2vw,4.5rem);line-height:1.04;letter-spacing:-.015em;margin-bottom:1.25rem}
+.hero-h1 em{font-style:italic;color:var(--accent)}
+.hero-h1 + .hero-lead{max-width:34rem}
+.hero .hero-meta{font-size:.875rem;margin-bottom:1.75rem;gap:.5rem 1.25rem}
+/* En-tête allégé : langue et thème sans fond, CV en lien texte */
+.lang-switch{border:0;gap:.1rem}
+.lang-switch .tool-btn + .tool-btn{border-left:0}
+.header-tools .tool-btn{min-width:36px;min-height:36px;padding:0 .35rem;border:0;color:var(--muted);font-weight:600;font-size:.75rem}
+.header-tools .tool-btn:hover{background:transparent;color:var(--heading)}
+.header-tools .tool-btn[aria-pressed="true"]{background:transparent;color:var(--heading);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.35em}
+.header-tools .theme-toggle,.header-tools .theme-toggle[aria-pressed="true"]{text-decoration:none;color:var(--muted)}
+.header-tools .theme-toggle:hover{color:var(--heading)}
+.header-tools .header-cv{align-items:center;min-height:36px;margin-left:.4rem;padding-left:.9rem;border-left:1px solid var(--line);color:var(--accent);font-size:.875rem;font-weight:600;text-decoration:underline;text-underline-offset:.25em;text-decoration-color:color-mix(in srgb,var(--accent) 50%,transparent)}
+.header-tools .header-cv:hover{text-decoration-color:currentColor;text-decoration-thickness:2px}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
