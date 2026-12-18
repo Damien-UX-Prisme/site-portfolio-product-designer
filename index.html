@@ -21,6 +21,7 @@
 
   <!-- Police Inter auto-hébergée (même police que le CV) : aucun appel à Google Fonts -->
   <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <!--
     Chargé de façon bloquante (fichier léger) pour appliquer le thème
@@ -76,13 +77,15 @@
 
     <!-- ============ HERO ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container">
+      <div class="container hero-grid">
+        <div class="hero-text">
         <p class="eyebrow" data-i18n="hero.eyebrow">Product Design · UX Research · Prototypage codé</p>
         <h1 id="hero-title">
           <span class="name-first">Damien</span> <span class="name-last">Tillard</span>
           <span class="hero-role" data-i18n="hero.role">Product Designer Senior — Applications métier &amp; terrain industriel</span>
         </h1>
-        <p class="hero-lead" data-i18n="hero.lead">Je conçois des applications métier qui tiennent sur le terrain : de l'atelier avec les experts au prototype codé testé par les utilisateurs, jusqu'à la spécification prête pour le développement.</p>
+        <p class="hero-statement" data-i18n="hero.statement">Des outils métier pensés <em>sur le terrain</em>, prototypés <em>en code</em>.</p>
+        <p class="hero-lead" data-i18n="hero.lead">De l'atelier avec les experts au prototype codé testé par les utilisateurs, jusqu'à la spécification prête pour le développement.</p>
 
         <ul class="hero-meta" data-i18n-attr="aria-label:hero.metaLabel" aria-label="Localisation et disponibilité">
           <li>
@@ -99,6 +102,18 @@
           <a class="btn btn-primary" href="#etudes-de-cas" data-i18n="cta.cases">Voir les études de cas</a>
           <a class="btn btn-secondary" href="./cv-damien-tillard.pdf" type="application/pdf" download data-i18n="cta.cv">Télécharger mon CV (PDF)</a>
         </div>
+        </div>
+
+        <!-- Mise en scène : deux écrans réels du prototype (clair et sombre), données fictives -->
+        <figure class="hero-visual">
+          <div class="phones">
+          <img class="phone phone-back" src="assets/elec-tableau-de-bord-clair.webp" width="406" height="905" decoding="async"
+               data-i18n-attr="alt:hero.visual.alt1" alt="Prototype Prisme Élec Mobile en mode clair : tableau de bord d'avancement d'un site.">
+          <img class="phone phone-front" src="assets/elec-observations-sombre.webp" width="406" height="905" decoding="async" fetchpriority="high"
+               data-i18n-attr="alt:hero.visual.alt2" alt="Le même prototype en mode sombre : liste des observations, pensée pour les locaux peu éclairés.">
+          </div>
+          <figcaption class="hero-visual-cap" data-i18n="hero.visual.cap">Prisme Élec Mobile · prototype PWA · données fictives</figcaption>
+        </figure>
 
         <!-- Indicateurs clés, tous issus du CV et des études de cas -->
         <dl class="kpi-band">
@@ -119,6 +134,7 @@
             <dd class="kpi-value">100&#8239;%</dd>
           </div>
         </dl>
+
       </div>
     </section>
 
@@ -127,7 +143,7 @@
       <div class="container section-grid">
         <p class="rail-label" aria-hidden="true"><span data-i18n="nav.about">À propos</span></p>
         <div class="section-body">
-        <h2 id="about-title" data-i18n="about.title">Double compétence : le terrain industriel et le produit</h2>
+        <h2 id="about-title" data-i18n="about.title">Double compétence : le <em>terrain industriel</em> et le <em>produit</em></h2>
         <p class="section-lead" data-i18n="about.lead">Électrotechnicien de formation, j'ai passé 16 ans dans l'industrie avant de me tourner vers le design produit. Je parle le langage des experts métier comme celui des développeurs, et c'est ce qui me permet de transformer des contraintes de terrain en interfaces utilisables.</p>
 
         <div class="about-grid">
@@ -162,7 +178,7 @@
       <div class="container section-grid">
         <p class="rail-label" aria-hidden="true"><span data-i18n="nav.cases">Études de cas</span></p>
         <div class="section-body">
-        <h2 id="cases-title" data-i18n="cases.title">Études de cas</h2>
+        <h2 id="cases-title" data-i18n="cases.title">Deux projets, <em>du terrain au code</em></h2>
         <p class="section-lead" data-i18n="cases.lead">Deux projets menés sur des applications d'inspection réglementaire, de la compréhension du métier jusqu'au passage au développement.</p>
         <p class="note" data-i18n="cases.note">Captures et exemples présentés sur données fictives · aucune donnée personnelle.</p>
 
@@ -370,7 +386,7 @@
       <div class="container section-grid">
         <p class="rail-label" aria-hidden="true"><span data-i18n="nav.approach">Approche</span></p>
         <div class="section-body">
-        <h2 id="approach-title" data-i18n="approach.title">Approche &amp; outillage</h2>
+        <h2 id="approach-title" data-i18n="approach.title">Approche <em>&amp;</em> outillage</h2>
         <p class="section-lead" data-i18n="approach.lead">Valider tôt avec les utilisateurs, prototyper en conditions réelles, et livrer aux développeurs une base sans ambiguïté.</p>
 
         <div class="approach-grid">
@@ -399,7 +415,7 @@
       <div class="container section-grid">
         <p class="rail-label" aria-hidden="true"><span data-i18n="nav.contact">Contact</span></p>
         <div class="section-body contact">
-        <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+        <h2 id="contact-title" data-i18n="contact.title">Parlons de votre <em>projet</em></h2>
         <p class="section-lead" data-i18n="contact.lead">Un projet d'application métier ou terrain ? Écrivez-moi, je réponds personnellement.</p>
 
         <div class="contact-row">

@@ -52,7 +52,11 @@
 
     'hero.eyebrow': 'Product Design · UX Research · Coded prototyping',
     'hero.role': 'Senior Product Designer — Business &amp; industrial field applications',
-    'hero.lead': 'I design business applications that hold up in the field: from workshops with domain experts to coded prototypes tested by real users, all the way to specs ready for development.',
+    'hero.lead': 'From workshops with domain experts to coded prototypes tested by real users, all the way to specs ready for development.',
+    'hero.statement': 'Business tools shaped <em>in the field</em>, prototyped <em>in code</em>.',
+    'hero.visual.alt1': 'Prisme Élec Mobile prototype in light mode: site progress dashboard (French interface).',
+    'hero.visual.alt2': 'The same prototype in dark mode: list of observations, designed for dimly lit rooms (French interface).',
+    'hero.visual.cap': 'Prisme Élec Mobile · PWA prototype · fictitious data',
     'hero.metaLabel': 'Location and availability',
     'hero.location': 'Bordeaux, France · open to hybrid / remote',
     'hero.availability': 'Currently on assignment · 1-month notice',
@@ -63,7 +67,7 @@
     'kpi.score.label': 'overall score in field testing (15 testers, Prisme Élec Mobile)',
     'kpi.intent.label': 'intention to use in the same test',
 
-    'about.title': 'Dual expertise: industrial field and product',
+    'about.title': 'Dual expertise: the <em>industrial field</em> and <em>product</em>',
     'about.lead': 'An electrical technician by training, I spent 16 years in industry before moving into product design. I speak the language of domain experts as well as developers, which is how I turn field constraints into usable interfaces.',
     'about.field.title': '16 years in industrial operations',
     'about.field.1': 'Automation and electrical technician, then technical lead for automation, industrial IT and electrical engineering in a manufacturing plant.',
@@ -77,7 +81,7 @@
     'about.design.3': '<strong>Coded prototyping</strong>: PWA prototypes and web apps tested in the field, cutting validation from several weeks to a few days.',
     'about.design.4': '<strong>Design systems &amp; handoff</strong>: consistency across three products, accessibility, acceptance testing with offshore lead developers, refinement in French and English.',
 
-    'cases.title': 'Case studies',
+    'cases.title': 'Two projects, <em>from field to code</em>',
     'cases.lead': 'Two projects on regulatory inspection applications, from understanding the domain to handing off to development.',
     'cases.note': 'Screenshots and examples shown with fictitious data · no personal data.',
     'cases.open': 'Open the case study',
@@ -159,7 +163,7 @@
     'cases.elec.q2.who': 'Inspector',
     'cases.elec.outcome': '<strong>Outcome:</strong> the proof of concept was validated by the field and backed by the group-level business domain. It was broken down into epics and user stories, added to the backlog, and the prototype is used to explain features to developers.',
 
-    'approach.title': 'Approach &amp; tooling',
+    'approach.title': 'Approach <em>&amp;</em> tooling',
     'approach.lead': 'Validate early with users, prototype in real conditions, and give developers an unambiguous foundation.',
     'approach.a.title': 'Field &amp; Discovery',
     'approach.a.text': 'Workshops and interviews with inspectors, technical leads and domain managers. Qualitative tests in the moment and quantitative follow-ups, with AI-assisted feedback synthesis.',
@@ -171,7 +175,7 @@
     'approach.c.text': 'A Figma design system built on variables, shared across products and mindful of accessibility. Business rules, user stories and acceptance criteria ready for refinement, with acceptance testing alongside development teams.',
     'approach.c.t2': 'Accessibility',
 
-    'contact.title': 'Contact',
+    'contact.title': 'Let’s talk about your <em>project</em>',
     'contact.lead': 'Working on a business or field application? Get in touch, I reply personally.',
     'contact.emailLabel': 'Email',
     'contact.copy': 'Copy address',

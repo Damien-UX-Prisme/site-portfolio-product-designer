@@ -10,7 +10,7 @@ Site single-page statique (HTML / CSS / JavaScript vanilla), sans dépendance, s
 | `styles.css` | Styles mobile-first ; thème sombre = palette du CV, thème clair = palette des études de cas |
 | `script.js` | Thème, langue FR / EN, copie de l'email, modales, navigation active |
 | `assets/` | Captures du prototype Prisme Élec Mobile (données fictives), en clair et en sombre |
-| `assets/fonts/` | Police Inter (celle du CV), auto-hébergée, licence SIL OFL : aucun appel à Google Fonts |
+| `assets/fonts/` | Inter (police du CV) et Instrument Serif (titres), auto-hébergées, licence SIL OFL : aucun appel à Google Fonts |
 | `favicon.svg` | Icône du site |
 | `_headers` | En-têtes de sécurité Netlify (CSP stricte : aucune ressource tierce possible) |
 
