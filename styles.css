@@ -220,7 +220,7 @@ h2 em, .hero-statement em { font-style: italic; color: var(--accent); }
 
 /* Bandeau « site en évolution » */
 .wip-bar { background: var(--bg-alt); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.875rem; line-height: 1.45; }
-.wip-bar .container { display: flex; align-items: center; justify-content: center; gap: 0.6rem; padding-block: 0.55rem; text-align: center; }
+.wip-bar .container { margin-block: 0; display: flex; align-items: center; justify-content: center; gap: 0.6rem; padding-block: 0.55rem; text-align: center; }
 .wip-bar strong { color: var(--heading); font-weight: 650; }
 .wip-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #30A842; box-shadow: 0 0 0 3px color-mix(in srgb, #30A842 25%, transparent); }
 
