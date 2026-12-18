@@ -80,14 +80,12 @@
     'cases.title': 'Case studies',
     'cases.lead': 'Two projects on regulatory inspection applications, from understanding the domain to handing off to development.',
     'cases.note': 'Screenshots and examples shown with fictitious data · no personal data.',
-    'cases.tagsLabel': 'Keywords',
     'cases.open': 'Open the case study',
     'cases.downloadPression': 'Download the Prisme Pression PDF (in French)',
     'cases.downloadElec': 'Download the Prisme Élec Mobile PDF (in French)',
 
-    'cases.pression.date': 'Jun — Dec 2026',
-    'cases.pression.tag2': 'Coded prototype',
-    'cases.pression.title': 'Prisme Pression — Product approach, coded prototyping &amp; automation POC',
+    'cases.pression.kw': 'Jun — Dec 2026 · Discovery · Coded prototype · Claude · Figma API',
+    'cases.pression.title': 'Product approach, coded prototyping &amp; automation POC',
     'cases.pression.summary': 'An inspection application for pressure equipment. Goal: go from a requirements document to a coded web application tested by users, then tool up the documentation of user flows for the development team.',
     'cases.pression.m1': 'sub-domains covered (ESP, TMD, ESPN)',
     'cases.pression.m2': 'target users at the review session',
@@ -120,9 +118,9 @@
     'cases.pression.p3.review': '<strong>The designer stays in control:</strong> rules checked against the prototype, wording arbitrated, and unresolved points kept as open questions instead of being made up.',
     'cases.pression.p3.honesty': '<strong>Status, in full transparency:</strong> this is a working proof of feasibility, tested on 17 December 2026 on one flow (an intervention report with equipment shutdown). The chain is not deployed in production nor used routinely by the team; references to the real data format are still to be completed.',
 
-    'cases.elec.tag3': 'Field testing',
-    'cases.elec.title': 'Prisme Élec Mobile — Product Discovery &amp; field PWA',
-    'cases.elec.summary': 'A smartphone companion app for periodic inspections of electrical installations: from field pain points to a prototype tested by 15 users and backed by the business domain.',
+    'cases.elec.kw': 'Product Discovery · PWA · Field testing · HTML, CSS, Ionic, JS',
+    'cases.elec.title': 'From a field initiative to a validated proof of concept',
+    'cases.elec.summary': 'A smartphone companion app for periodic inspections of electrical installations: from field pain points to a PWA prototype tested by 15 users and backed by the business domain.',
     'cases.elec.m1': 'overall questionnaire score',
     'cases.elec.m2': 'intention to use',
     'cases.elec.m3': 'UX blockers',
@@ -155,15 +153,14 @@
     'cases.elec.s6.cap': 'Field photo',
     'cases.elec.screens.notice': '<strong>100% fictitious data.</strong> Sites, reports, observations and photo are all fictitious: no real or personal data appears, in line with the GDPR.',
     'cases.elec.screens.caption': 'Prototype screenshots, produced exclusively on a fictitious dataset. They follow the site theme: the app’s dark mode was designed for dimly lit technical rooms.',
-    'cases.elec.q1': '“Lets us focus on the technical act rather than on writing.” <span class="note">(translated)</span>',
+    'cases.elec.q1': 'Lets us focus on the technical act rather than on writing. <span class="note">(translated)</span>',
     'cases.elec.q1.who': 'Domain lead',
-    'cases.elec.q2': '“Five metres up a ladder, there’s no way to hold the tablet. The smartphone saves me 150 photos.” <span class="note">(translated)</span>',
+    'cases.elec.q2': 'Five metres up a ladder, there’s no way to hold the tablet. The smartphone saves me 150 photos. <span class="note">(translated)</span>',
     'cases.elec.q2.who': 'Inspector',
     'cases.elec.outcome': '<strong>Outcome:</strong> the proof of concept was validated by the field and backed by the group-level business domain. It was broken down into epics and user stories, added to the backlog, and the prototype is used to explain features to developers.',
 
     'approach.title': 'Approach &amp; tooling',
     'approach.lead': 'Validate early with users, prototype in real conditions, and give developers an unambiguous foundation.',
-    'approach.tagsLabel': 'Tools and methods',
     'approach.a.title': 'Field &amp; Discovery',
     'approach.a.text': 'Workshops and interviews with inspectors, technical leads and domain managers. Qualitative tests in the moment and quantitative follow-ups, with AI-assisted feedback synthesis.',
     'approach.a.t2': 'User testing',
@@ -409,6 +406,11 @@
     });
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
+        // Retour en haut : aucune section active
+        if (entry.target.id === 'top' && entry.isIntersecting) {
+          Object.keys(links).forEach(function (k) { links[k].removeAttribute('aria-current'); });
+          return;
+        }
         var link = links[entry.target.id];
         if (!link) return;
         if (entry.isIntersecting) {
@@ -421,6 +423,8 @@
       var section = document.getElementById(id);
       if (section) observer.observe(section);
     });
+    var hero = document.getElementById('top');
+    if (hero) observer.observe(hero);
   }
 
   /* 8. INITIALISATION ---------------------------------------------------- */

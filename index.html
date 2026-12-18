@@ -15,10 +15,12 @@
   <title data-i18n="meta.title">Damien Tillard · Product Designer Senior — Applications métier &amp; terrain industriel</title>
   <meta name="description" data-i18n-attr="content:meta.description" content="Product Designer Senior spécialisé dans les applications métier et le terrain industriel : discovery, prototypage codé, design systems et passage au développement.">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0E1217" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1117" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
+  <!-- Police Inter auto-hébergée (même police que le CV) : aucun appel à Google Fonts -->
+  <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <!--
     Chargé de façon bloquante (fichier léger) pour appliquer le thème
@@ -75,9 +77,9 @@
     <!-- ============ HERO ============ -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="container">
-        <p class="eyebrow mono" data-i18n="hero.eyebrow">Product Design · UX Research · Prototypage codé</p>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Product Design · UX Research · Prototypage codé</p>
         <h1 id="hero-title">
-          Damien Tillard
+          <span class="name-first">Damien</span> <span class="name-last">Tillard</span>
           <span class="hero-role" data-i18n="hero.role">Product Designer Senior — Applications métier &amp; terrain industriel</span>
         </h1>
         <p class="hero-lead" data-i18n="hero.lead">Je conçois des applications métier qui tiennent sur le terrain : de l'atelier avec les experts au prototype codé testé par les utilisateurs, jusqu'à la spécification prête pour le développement.</p>
@@ -87,7 +89,7 @@
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
             <span data-i18n="hero.location">Bordeaux, France · ouvert hybride / remote</span>
           </li>
-          <li>
+          <li class="pill">
             <span class="status-dot" aria-hidden="true"></span>
             <span data-i18n="hero.availability">En mission · préavis d'1 mois</span>
           </li>
@@ -102,19 +104,19 @@
         <dl class="kpi-band">
           <div class="kpi">
             <dt class="kpi-label" data-i18n="kpi.exp.label">d'expérience : 16 ans en industrie, 4 ans en product design</dt>
-            <dd class="kpi-value mono" data-i18n="kpi.exp.value">20 ans</dd>
+            <dd class="kpi-value" data-i18n="kpi.exp.value">20 ans</dd>
           </div>
           <div class="kpi">
             <dt class="kpi-label" data-i18n="kpi.users.label">inspecteurs ciblés par les applications que je conçois</dt>
-            <dd class="kpi-value mono">~4&#8239;500</dd>
+            <dd class="kpi-value">~4&#8239;500</dd>
           </div>
           <div class="kpi">
             <dt class="kpi-label" data-i18n="kpi.score.label">note globale en test terrain (15 testeurs, Prisme Élec Mobile)</dt>
-            <dd class="kpi-value mono">4,83<span class="kpi-unit">/5</span></dd>
+            <dd class="kpi-value">4,83<span class="kpi-unit">/5</span></dd>
           </div>
           <div class="kpi">
             <dt class="kpi-label" data-i18n="kpi.intent.label">d'intention d'usage sur le même test</dt>
-            <dd class="kpi-value mono">100&#8239;%</dd>
+            <dd class="kpi-value">100&#8239;%</dd>
           </div>
         </dl>
       </div>
@@ -122,14 +124,15 @@
 
     <!-- ============ À PROPOS ============ -->
     <section class="section" id="a-propos" aria-labelledby="about-title">
-      <div class="container">
-        <p class="section-index mono" aria-hidden="true">01</p>
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="nav.about">À propos</span></p>
+        <div class="section-body">
         <h2 id="about-title" data-i18n="about.title">Double compétence : le terrain industriel et le produit</h2>
         <p class="section-lead" data-i18n="about.lead">Électrotechnicien de formation, j'ai passé 16 ans dans l'industrie avant de me tourner vers le design produit. Je parle le langage des experts métier comme celui des développeurs, et c'est ce qui me permet de transformer des contraintes de terrain en interfaces utilisables.</p>
 
         <div class="about-grid">
           <article class="panel">
-            <p class="panel-kicker mono">2003 — 2019</p>
+            <p class="panel-kicker">2003 — 2019</p>
             <h3 data-i18n="about.field.title">16 ans de terrain industriel</h3>
             <ul class="list">
               <li data-i18n="about.field.1">Automaticien-électrotechnicien, puis responsable technique automation, informatique industrielle et électrotechnique en usine.</li>
@@ -140,7 +143,7 @@
           </article>
 
           <article class="panel">
-            <p class="panel-kicker mono" data-i18n="about.design.kicker">Depuis 2022</p>
+            <p class="panel-kicker" data-i18n="about.design.kicker">Depuis 2022</p>
             <h3 data-i18n="about.design.title">4 ans en Product Design</h3>
             <ul class="list">
               <li data-i18n="about.design.1">Conception d'applications d'inspection réglementaire B2B destinées à environ 4&#8239;500 inspecteurs : deux en production, une en conception.</li>
@@ -150,40 +153,41 @@
             </ul>
           </article>
         </div>
+        </div>
       </div>
     </section>
 
     <!-- ============ ÉTUDES DE CAS ============ -->
     <section class="section section-alt" id="etudes-de-cas" aria-labelledby="cases-title">
-      <div class="container">
-        <p class="section-index mono" aria-hidden="true">02</p>
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="nav.cases">Études de cas</span></p>
+        <div class="section-body">
         <h2 id="cases-title" data-i18n="cases.title">Études de cas</h2>
         <p class="section-lead" data-i18n="cases.lead">Deux projets menés sur des applications d'inspection réglementaire, de la compréhension du métier jusqu'au passage au développement.</p>
-        <p class="note mono" data-i18n="cases.note">Captures et exemples présentés sur données fictives · aucune donnée personnelle.</p>
+        <p class="note" data-i18n="cases.note">Captures et exemples présentés sur données fictives · aucune donnée personnelle.</p>
 
         <!-- ----- Cas 1 : Prisme Pression ----- -->
         <article class="case" aria-labelledby="case-pression-title">
-          <header class="case-header">
-            <ul class="tags" data-i18n-attr="aria-label:cases.tagsLabel" aria-label="Mots-clés">
-              <li class="tag mono" data-i18n="cases.pression.date">Juin — déc. 2026</li>
-              <li class="tag mono">Discovery</li>
-              <li class="tag mono" data-i18n="cases.pression.tag2">Prototype codé</li>
-              <li class="tag mono">Claude · API Figma</li>
-            </ul>
-            <h3 id="case-pression-title" data-i18n="cases.pression.title">Prisme Pression — Démarche produit, prototypage codé &amp; POC d'automatisation</h3>
-            <p class="case-summary" data-i18n="cases.pression.summary">Application d'inspection des équipements sous pression. Objectif : passer d'un cahier des charges à une application web codée, testée par les utilisateurs, puis outiller la documentation des parcours pour l'équipe de développement.</p>
-          </header>
-
-          <dl class="case-metrics">
-            <div><dt data-i18n="cases.pression.m1">sous-domaines couverts (ESP, TMD, ESPN)</dt><dd class="mono">3</dd></div>
-            <div><dt data-i18n="cases.pression.m2">utilisateurs ciblés à la restitution</dt><dd class="mono">30</dd></div>
-            <div><dt data-i18n="cases.pression.m3">écrans et 19 volets d'action codés</dt><dd class="mono">16</dd></div>
-            <div><dt data-i18n="cases.pression.m4">itérations versionnées du prototype</dt><dd class="mono">180</dd></div>
-          </dl>
+          <div class="case-band">
+            <header class="case-header">
+              <p class="case-kw" data-i18n="cases.pression.kw">Juin — déc. 2026 · Discovery · Prototype codé · Claude · API Figma</p>
+              <h3 id="case-pression-title">
+                <span class="case-brand">Prisme Pression</span><span class="visually-hidden"> — </span>
+                <span class="case-hl" data-i18n="cases.pression.title">Démarche produit, prototypage codé &amp; POC d'automatisation</span>
+              </h3>
+              <p class="case-summary" data-i18n="cases.pression.summary">Application d'inspection des équipements sous pression. Objectif : passer d'un cahier des charges à une application web codée, testée par les utilisateurs, puis outiller la documentation des parcours pour l'équipe de développement.</p>
+            </header>
+            <dl class="case-metrics">
+              <div><dt data-i18n="cases.pression.m1">sous-domaines couverts (ESP, TMD, ESPN)</dt><dd>3</dd></div>
+              <div><dt data-i18n="cases.pression.m2">utilisateurs ciblés à la restitution</dt><dd>30</dd></div>
+              <div><dt data-i18n="cases.pression.m3">écrans et 19 volets d'action codés</dt><dd>16</dd></div>
+              <div><dt data-i18n="cases.pression.m4">itérations versionnées du prototype</dt><dd>180</dd></div>
+            </dl>
+          </div>
 
           <ol class="phases">
             <li class="phase">
-              <p class="phase-label mono" data-i18n="cases.pression.p1.label">Phase 1 · juin — juillet 2026</p>
+              <p class="phase-label" data-i18n="cases.pression.p1.label">Phase 1 · juin — juillet 2026</p>
               <h4 data-i18n="cases.pression.p1.title">Cadrer le besoin et tester un premier jet</h4>
               <ul class="list">
                 <li data-i18n="cases.pression.p1.1">Cahier des charges du domaine traduit en parcours et en écrans, sur 3 sous-domaines : types de visite, d'équipement, normes et livrables attendus.</li>
@@ -192,7 +196,7 @@
               </ul>
             </li>
             <li class="phase">
-              <p class="phase-label mono" data-i18n="cases.pression.p2.label">Phase 2 · depuis novembre 2026</p>
+              <p class="phase-label" data-i18n="cases.pression.p2.label">Phase 2 · depuis novembre 2026</p>
               <h4 data-i18n="cases.pression.p2.title">De Figma à une application web codée</h4>
               <ul class="list">
                 <li data-i18n="cases.pression.p2.1">Rétro-ingénierie de l'application sœur existante avec Claude : design system Figma rendu lisible par l'IA et connecté via l'API Figma, 61 fonctionnalités d'écart recensées sur 11 thèmes.</li>
@@ -202,7 +206,7 @@
               </ul>
             </li>
             <li class="phase phase-poc">
-              <p class="phase-label mono" data-i18n="cases.pression.p3.label">Phase 3 · décembre 2026</p>
+              <p class="phase-label" data-i18n="cases.pression.p3.label">Phase 3 · décembre 2026</p>
               <h4>
                 <span data-i18n="cases.pression.p3.title">Du prototype à la spécification prête pour le dev</span>
                 <span class="badge badge-poc mono" data-i18n="cases.pression.p3.badge">POC fonctionnel (non déployé en production)</span>
@@ -212,22 +216,22 @@
               <!-- Schéma de la chaîne, en HTML pur (lisible par les lecteurs d'écran) -->
               <ol class="flow" data-i18n-attr="aria-label:cases.pression.flow.label" aria-label="Étapes de la chaîne automatisée">
                 <li class="flow-step">
-                  <span class="flow-num mono">1</span>
+                  <span class="flow-num">1</span>
                   <strong data-i18n="cases.pression.flow.1.t">Intention</strong>
                   <span data-i18n="cases.pression.flow.1.d">Le parcours décrit en langage naturel</span>
                 </li>
                 <li class="flow-step">
-                  <span class="flow-num mono">2</span>
+                  <span class="flow-num">2</span>
                   <strong data-i18n="cases.pression.flow.2.t">Prototype codé</strong>
                   <span data-i18n="cases.pression.flow.2.d">Source de vérité : écrans rejoués et capturés au format tablette</span>
                 </li>
                 <li class="flow-step">
-                  <span class="flow-num mono">3</span>
+                  <span class="flow-num">3</span>
                   <strong data-i18n="cases.pression.flow.3.t">Template de User Story</strong>
                   <span data-i18n="cases.pression.flow.3.d">Règles métier, DOR / DOD, critères Given / When / Then</span>
                 </li>
                 <li class="flow-step">
-                  <span class="flow-num mono">4</span>
+                  <span class="flow-num">4</span>
                   <strong data-i18n="cases.pression.flow.4.t">Publication via l'API Figma</strong>
                   <span data-i18n="cases.pression.flow.4.d">Planche annotée (couverture + 5 écrans) et US de 7 pages avec 17 critères d'acceptation</span>
                 </li>
@@ -242,7 +246,7 @@
           <footer class="case-footer">
             <a class="btn btn-secondary" href="./case-study-prisme-pression.pdf" type="application/pdf">
               <span data-i18n="cases.open">Ouvrir l'étude de cas</span>
-              <span class="file-hint mono">PDF</span>
+              <span class="file-hint">PDF</span>
             </a>
             <a class="link" href="./case-study-prisme-pression.pdf" type="application/pdf" download data-i18n="cases.downloadPression">Télécharger le PDF Prisme Pression</a>
           </footer>
@@ -250,23 +254,22 @@
 
         <!-- ----- Cas 2 : Prisme Élec Mobile ----- -->
         <article class="case" aria-labelledby="case-elec-title">
-          <header class="case-header">
-            <ul class="tags" data-i18n-attr="aria-label:cases.tagsLabel" aria-label="Mots-clés">
-              <li class="tag mono">Product Discovery</li>
-              <li class="tag mono">PWA</li>
-              <li class="tag mono" data-i18n="cases.elec.tag3">Test terrain</li>
-              <li class="tag mono">HTML · CSS · Ionic · JS</li>
-            </ul>
-            <h3 id="case-elec-title" data-i18n="cases.elec.title">Prisme Élec Mobile — Product Discovery &amp; PWA terrain</h3>
-            <p class="case-summary" data-i18n="cases.elec.summary">Une appli compagnon sur smartphone pour les visites périodiques d'installations électriques : des irritants du terrain à un prototype testé par 15 utilisateurs et soutenu par le domaine métier.</p>
-          </header>
-
-          <dl class="case-metrics">
-            <div><dt data-i18n="cases.elec.m1">note globale au questionnaire</dt><dd class="mono">4,83/5</dd></div>
-            <div><dt data-i18n="cases.elec.m2">d'intention d'usage</dt><dd class="mono">100&#8239;%</dd></div>
-            <div><dt data-i18n="cases.elec.m3">de blocage UX</dt><dd class="mono">0&#8239;%</dd></div>
-            <div><dt data-i18n="cases.elec.m4">testeurs aux profils variés</dt><dd class="mono">15</dd></div>
-          </dl>
+          <div class="case-band">
+            <header class="case-header">
+              <p class="case-kw" data-i18n="cases.elec.kw">Product Discovery · PWA · Test terrain · HTML, CSS, Ionic, JS</p>
+              <h3 id="case-elec-title">
+                <span class="case-brand">Prisme Élec Mobile</span><span class="visually-hidden"> — </span>
+                <span class="case-hl" data-i18n="cases.elec.title">D'une initiative terrain à une preuve de concept validée</span>
+              </h3>
+              <p class="case-summary" data-i18n="cases.elec.summary">Une appli compagnon sur smartphone pour les visites périodiques d'installations électriques : des irritants du terrain à un prototype PWA testé par 15 utilisateurs et soutenu par le domaine métier.</p>
+            </header>
+            <dl class="case-metrics">
+              <div><dt data-i18n="cases.elec.m1">note globale au questionnaire</dt><dd>4,83<small>/5</small></dd></div>
+              <div><dt data-i18n="cases.elec.m2">d'intention d'usage</dt><dd>100&#8239;%</dd></div>
+              <div><dt data-i18n="cases.elec.m3">de blocage UX</dt><dd>0&#8239;%</dd></div>
+              <div><dt data-i18n="cases.elec.m4">testeurs aux profils variés</dt><dd>15</dd></div>
+            </dl>
+          </div>
 
           <div class="case-cols">
             <div>
@@ -339,11 +342,11 @@
 
           <div class="quotes">
             <blockquote class="quote">
-              <p data-i18n="cases.elec.q1">« Permet de nous concentrer sur l'acte technique plutôt que sur le rédactionnel. »</p>
+              <p data-i18n="cases.elec.q1">Permet de nous concentrer sur l'acte technique plutôt que sur le rédactionnel.</p>
               <footer data-i18n="cases.elec.q1.who">Référent métier</footer>
             </blockquote>
             <blockquote class="quote">
-              <p data-i18n="cases.elec.q2">« À 5 m de haut sur échelle, impossible de prendre la tablette. Le smartphone m'évite 150 photos. »</p>
+              <p data-i18n="cases.elec.q2">À 5&#8239;m de haut sur échelle, impossible de prendre la tablette. Le smartphone m'évite 150 photos.</p>
               <footer data-i18n="cases.elec.q2.who">Inspecteur</footer>
             </blockquote>
           </div>
@@ -353,18 +356,20 @@
           <footer class="case-footer">
             <a class="btn btn-secondary" href="./case-study-prisme-elec.pdf" type="application/pdf">
               <span data-i18n="cases.open">Ouvrir l'étude de cas</span>
-              <span class="file-hint mono">PDF</span>
+              <span class="file-hint">PDF</span>
             </a>
             <a class="link" href="./case-study-prisme-elec.pdf" type="application/pdf" download data-i18n="cases.downloadElec">Télécharger le PDF Prisme Élec Mobile</a>
           </footer>
         </article>
+        </div>
       </div>
     </section>
 
     <!-- ============ APPROCHE & OUTILLAGE ============ -->
     <section class="section" id="approche" aria-labelledby="approach-title">
-      <div class="container">
-        <p class="section-index mono" aria-hidden="true">03</p>
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="nav.approach">Approche</span></p>
+        <div class="section-body">
         <h2 id="approach-title" data-i18n="approach.title">Approche &amp; outillage</h2>
         <p class="section-lead" data-i18n="approach.lead">Valider tôt avec les utilisateurs, prototyper en conditions réelles, et livrer aux développeurs une base sans ambiguïté.</p>
 
@@ -372,41 +377,28 @@
           <article class="panel">
             <h3 data-i18n="approach.a.title">Terrain &amp; Discovery</h3>
             <p data-i18n="approach.a.text">Ateliers et entretiens avec inspecteurs, référents techniques et responsables de domaine. Tests qualitatifs à chaud et quantitatifs à froid, synthèse des retours accélérée par l'IA.</p>
-            <ul class="tags" data-i18n-attr="aria-label:approach.tagsLabel" aria-label="Outils et méthodes">
-              <li class="tag mono">UX Research</li>
-              <li class="tag mono" data-i18n="approach.a.t2">Tests utilisateurs</li>
-              <li class="tag mono" data-i18n="approach.a.t3">Co-conception</li>
-              <li class="tag mono">Lean UX</li>
-            </ul>
+            <p class="tools"><span>UX Research</span> <span aria-hidden="true">·</span> <span data-i18n="approach.a.t2">Tests utilisateurs</span> <span aria-hidden="true">·</span> <span data-i18n="approach.a.t3">Co-conception</span> <span aria-hidden="true">·</span> <span>Lean UX</span></p>
           </article>
           <article class="panel">
             <h3 data-i18n="approach.b.title">Prototypage &amp; Code</h3>
             <p data-i18n="approach.b.text">Du concept Figma au prototype codé (PWA, application web) que les utilisateurs manipulent sur leur appareil. L'IA générative accélère la production ; les évolutions sont mises en ligne le jour même.</p>
-            <ul class="tags" data-i18n-attr="aria-label:approach.tagsLabel" aria-label="Outils et méthodes">
-              <li class="tag mono">Figma</li>
-              <li class="tag mono">HTML · CSS · JS</li>
-              <li class="tag mono">Ionic</li>
-              <li class="tag mono">Claude</li>
-            </ul>
+            <p class="tools"><span>Figma</span> <span aria-hidden="true">·</span> <span>HTML, CSS, JS</span> <span aria-hidden="true">·</span> <span>Ionic</span> <span aria-hidden="true">·</span> <span>Claude</span></p>
           </article>
           <article class="panel">
             <h3 data-i18n="approach.c.title">Systèmes &amp; Passage au dev</h3>
             <p data-i18n="approach.c.text">Design system Figma structuré en variables, commun à plusieurs produits, et attentif à l'accessibilité. Règles métier, user stories et critères d'acceptation prêts pour le refinement, recette avec les équipes de développement.</p>
-            <ul class="tags" data-i18n-attr="aria-label:approach.tagsLabel" aria-label="Outils et méthodes">
-              <li class="tag mono">Design System</li>
-              <li class="tag mono" data-i18n="approach.c.t2">Accessibilité</li>
-              <li class="tag mono">Given / When / Then</li>
-              <li class="tag mono">Agile / Scrum</li>
-            </ul>
+            <p class="tools"><span>Design System</span> <span aria-hidden="true">·</span> <span data-i18n="approach.c.t2">Accessibilité</span> <span aria-hidden="true">·</span> <span>Given / When / Then</span> <span aria-hidden="true">·</span> <span>Agile / Scrum</span></p>
           </article>
+        </div>
         </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
     <section class="section section-alt" id="contact" aria-labelledby="contact-title">
-      <div class="container contact">
-        <p class="section-index mono" aria-hidden="true">04</p>
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="nav.contact">Contact</span></p>
+        <div class="section-body contact">
         <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
         <p class="section-lead" data-i18n="contact.lead">Un projet d'application métier ou terrain ? Écrivez-moi, je réponds personnellement.</p>
 
@@ -424,6 +416,7 @@
         </div>
         <!-- Feedback visible de la copie (l'annonce vocale passe par #announcer) -->
         <p class="copy-feedback" id="copy-feedback" hidden></p>
+        </div>
       </div>
     </section>
   </main>
