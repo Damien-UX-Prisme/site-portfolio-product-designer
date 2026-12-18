@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--
+    DISCRÉTION SEO
+    Cette balise demande aux moteurs de recherche de ne pas indexer le site
+    ni suivre ses liens. Pour être indexé plus tard : supprimez simplement
+    la ligne <meta name="robots" ...> ci-dessous, puis redéployez sur Netlify.
+  -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <title data-i18n="meta.title">Damien Tillard · Product Designer Senior — Applications métier &amp; terrain industriel</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Product Designer Senior spécialisé dans les applications métier et le terrain industriel : discovery, prototypage codé, design systems et passage au développement.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1217" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="styles.css">
+  <!--
+    Chargé de façon bloquante (fichier léger) pour appliquer le thème
+    mémorisé AVANT l'affichage et éviter un flash de couleur.
+    Le reste du script attend que le DOM soit prêt.
+  -->
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu principal</a>
+
+  <!-- Région d'annonces pour les lecteurs d'écran (langue, copie d'email) -->
+  <div id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" data-i18n-attr="aria-label:brand.label" aria-label="Damien Tillard, retour en haut de page">
+        <span class="brand-mark" aria-hidden="true">DT</span>
+        <span class="brand-name">Damien Tillard</span>
+      </a>
+
+      <nav class="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#a-propos" data-i18n="nav.about">À propos</a></li>
+          <li><a href="#etudes-de-cas" data-i18n="nav.cases">Études de cas</a></li>
+          <li><a href="#approche" data-i18n="nav.approach">Approche</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.group" aria-label="Langue du site">
+          <button type="button" class="tool-btn" data-lang="fr" aria-pressed="true" lang="fr" aria-label="Français">FR</button>
+          <button type="button" class="tool-btn" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+        </div>
+
+        <button type="button" class="tool-btn theme-toggle" id="theme-toggle" aria-pressed="false"
+                data-i18n-attr="aria-label:theme.label" aria-label="Mode sombre">
+          <!-- Icône lune (mode clair actif) / soleil (mode sombre actif) -->
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm header-cv" href="./cv-damien-tillard.pdf" type="application/pdf" download>
+          <span data-i18n="cta.cvShort">CV (PDF)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow mono" data-i18n="hero.eyebrow">Product Design · UX Research · Prototypage codé</p>
+        <h1 id="hero-title">
+          Damien Tillard
+          <span class="hero-role" data-i18n="hero.role">Product Designer Senior — Applications métier &amp; terrain industriel</span>
+        </h1>
+        <p class="hero-lead" data-i18n="hero.lead">Je conçois des applications métier qui tiennent sur le terrain : de l'atelier avec les experts au prototype codé testé par les utilisateurs, jusqu'à la spécification prête pour le développement.</p>
+
+        <ul class="hero-meta" data-i18n-attr="aria-label:hero.metaLabel" aria-label="Localisation et disponibilité">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <span data-i18n="hero.location">Bordeaux, France · ouvert hybride / remote</span>
+          </li>
+          <li>
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.availability">En mission · préavis d'1 mois</span>
+          </li>
+        </ul>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#etudes-de-cas" data-i18n="cta.cases">Voir les études de cas</a>
+          <a class="btn btn-secondary" href="./cv-damien-tillard.pdf" type="application/pdf" download data-i18n="cta.cv">Télécharger mon CV (PDF)</a>
+        </div>
+
+        <!-- Indicateurs clés, tous issus du CV et des études de cas -->
+        <dl class="kpi-band">
+          <div class="kpi">
+            <dt class="kpi-label" data-i18n="kpi.exp.label">d'expérience : 16 ans en industrie, 4 ans en product design</dt>
+            <dd class="kpi-value mono" data-i18n="kpi.exp.value">20 ans</dd>
+          </div>
+          <div class="kpi">
+            <dt class="kpi-label" data-i18n="kpi.users.label">inspecteurs ciblés par les applications que je conçois</dt>
+            <dd class="kpi-value mono">~4&#8239;500</dd>
+          </div>
+          <div class="kpi">
+            <dt class="kpi-label" data-i18n="kpi.score.label">note globale en test terrain (15 testeurs, Prisme Élec Mobile)</dt>
+            <dd class="kpi-value mono">4,83<span class="kpi-unit">/5</span></dd>
+          </div>
+          <div class="kpi">
+            <dt class="kpi-label" data-i18n="kpi.intent.label">d'intention d'usage sur le même test</dt>
+            <dd class="kpi-value mono">100&#8239;%</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section" id="a-propos" aria-labelledby="about-title">
+      <div class="container">
+        <p class="section-index mono" aria-hidden="true">01</p>
+        <h2 id="about-title" data-i18n="about.title">Double compétence : le terrain industriel et le produit</h2>
+        <p class="section-lead" data-i18n="about.lead">Électrotechnicien de formation, j'ai passé 16 ans dans l'industrie avant de me tourner vers le design produit. Je parle le langage des experts métier comme celui des développeurs, et c'est ce qui me permet de transformer des contraintes de terrain en interfaces utilisables.</p>
+
+        <div class="about-grid">
+          <article class="panel">
+            <p class="panel-kicker mono">2003 — 2019</p>
+            <h3 data-i18n="about.field.title">16 ans de terrain industriel</h3>
+            <ul class="list">
+              <li data-i18n="about.field.1">Automaticien-électrotechnicien, puis responsable technique automation, informatique industrielle et électrotechnique en usine.</li>
+              <li data-i18n="about.field.2">Conception d'IHM industrielles pour opérateurs et techniciens de maintenance : information temps réel claire, moins d'erreurs de manipulation.</li>
+              <li data-i18n="about.field.3">Pilotage de modernisations de lignes (besoins, cahier des charges, prestataires, réception), budget, analyse des pannes et optimisation du TRS.</li>
+              <li data-i18n="about.field.4">Diagnostic en temps réel sur les lignes : une compréhension fine des frictions des opérateurs, socle de ma recherche utilisateur.</li>
+            </ul>
+          </article>
+
+          <article class="panel">
+            <p class="panel-kicker mono" data-i18n="about.design.kicker">Depuis 2022</p>
+            <h3 data-i18n="about.design.title">4 ans en Product Design</h3>
+            <ul class="list">
+              <li data-i18n="about.design.1">Conception d'applications d'inspection réglementaire B2B destinées à environ 4&#8239;500 inspecteurs : deux en production, une en conception.</li>
+              <li data-i18n="about.design.2"><strong>Discovery</strong> : ateliers avec inspecteurs, référents techniques et responsables de domaine ; personas, parcours et règles de gestion qui servent de base aux user stories.</li>
+              <li data-i18n="about.design.3"><strong>Prototypage codé</strong> : prototypes PWA et applications web testés sur le terrain, qui ramènent la validation de plusieurs semaines à quelques jours.</li>
+              <li data-i18n="about.design.4"><strong>Design systems &amp; passation</strong> : cohérence entre trois produits, accessibilité, recette avec des lead devs offshore, refinement en français et en anglais.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ÉTUDES DE CAS ============ -->
+    <section class="section section-alt" id="etudes-de-cas" aria-labelledby="cases-title">
+      <div class="container">
+        <p class="section-index mono" aria-hidden="true">02</p>
+        <h2 id="cases-title" data-i18n="cases.title">Études de cas</h2>
+        <p class="section-lead" data-i18n="cases.lead">Deux projets menés sur des applications d'inspection réglementaire, de la compréhension du métier jusqu'au passage au développement.</p>
+        <p class="note mono" data-i18n="cases.note">Études de cas anonymisées.</p>
+
+        <!-- ----- Cas 1 : Prisme Pression ----- -->
+        <article class="case" aria-labelledby="case-pression-title">
+          <header class="case-header">
+            <ul class="tags" data-i18n-attr="aria-label:cases.tagsLabel" aria-label="Mots-clés">
+              <li class="tag mono" data-i18n="cases.pression.date">Juin — déc. 2026</li>
+              <li class="tag mono">Discovery</li>
+              <li class="tag mono" data-i18n="cases.pression.tag2">Prototype codé</li>
+              <li class="tag mono">Claude · API Figma</li>
+            </ul>
+            <h3 id="case-pression-title" data-i18n="cases.pression.title">Prisme Pression — Démarche produit, prototypage codé &amp; POC d'automatisation</h3>
+            <p class="case-summary" data-i18n="cases.pression.summary">Application d'inspection des équipements sous pression. Objectif : passer d'un cahier des charges à une application web codée, testée par les utilisateurs, puis outiller la documentation des parcours pour l'équipe de développement.</p>
+          </header>
+
+          <dl class="case-metrics">
+            <div><dt data-i18n="cases.pression.m1">sous-domaines couverts (ESP, TMD, ESPN)</dt><dd class="mono">3</dd></div>
+            <div><dt data-i18n="cases.pression.m2">utilisateurs ciblés à la restitution</dt><dd class="mono">30</dd></div>
+            <div><dt data-i18n="cases.pression.m3">écrans et 19 volets d'action codés</dt><dd class="mono">16</dd></div>
+            <div><dt data-i18n="cases.pression.m4">itérations versionnées du prototype</dt><dd class="mono">180</dd></div>
+          </dl>
+
+          <ol class="phases">
+            <li class="phase">
+              <p class="phase-label mono" data-i18n="cases.pression.p1.label">Phase 1 · juin — juillet 2026</p>
+              <h4 data-i18n="cases.pression.p1.title">Cadrer le besoin et tester un premier jet</h4>
+              <ul class="list">
+                <li data-i18n="cases.pression.p1.1">Cahier des charges du domaine traduit en parcours et en écrans, sur 3 sous-domaines : types de visite, d'équipement, normes et livrables attendus.</li>
+                <li data-i18n="cases.pression.p1.2">Ateliers et entretiens terrain avec les inspecteurs : observation des pratiques, irritants, priorités (rapidité de saisie, photo, sécurité).</li>
+                <li data-i18n="cases.pression.p1.3">Prototype Figma avec questionnaires intégrés écran par écran, restitution menée en autonomie devant le domaine et les 30 utilisateurs ciblés.</li>
+              </ul>
+            </li>
+            <li class="phase">
+              <p class="phase-label mono" data-i18n="cases.pression.p2.label">Phase 2 · depuis novembre 2026</p>
+              <h4 data-i18n="cases.pression.p2.title">De Figma à une application web codée</h4>
+              <ul class="list">
+                <li data-i18n="cases.pression.p2.1">Rétro-ingénierie de l'application sœur existante avec Claude : design system Figma rendu lisible par l'IA et connecté via l'API Figma, 61 fonctionnalités d'écart recensées sur 11 thèmes.</li>
+                <li data-i18n="cases.pression.p2.2">Application qui se manipule comme la version finale sur la tablette cible : la grille d'inspection s'adapte au sous-domaine, au type de visite et à l'équipement.</li>
+                <li data-i18n="cases.pression.p2.3">Cas réalistes tirés d'anciens rapports anonymisés ; retours de juillet intégrés (saisie plus rapide, photo, scan, lecture de plaque).</li>
+                <li data-i18n="cases.pression.p2.4">Test sans formation, guidé par un tuto intégré : 8 étapes couvrant 23 fonctionnalités, questionnaire aligné sur le parcours.</li>
+              </ul>
+            </li>
+            <li class="phase phase-poc">
+              <p class="phase-label mono" data-i18n="cases.pression.p3.label">Phase 3 · décembre 2026</p>
+              <h4>
+                <span data-i18n="cases.pression.p3.title">Du prototype à la spécification prête pour le dev</span>
+                <span class="badge badge-poc mono" data-i18n="cases.pression.p3.badge">POC fonctionnel (non déployé en production)</span>
+              </h4>
+              <p data-i18n="cases.pression.p3.intro">Chaque parcours doit être documenté pour le PO, les développeurs et la QA. Plutôt que de tout ressaisir à la main, j'ai paramétré avec Claude une chaîne reproductible : un parcours décrit en une phrase devient une planche Figma annotée et une User Story structurée.</p>
+
+              <!-- Schéma de la chaîne, en HTML pur (lisible par les lecteurs d'écran) -->
+              <ol class="flow" data-i18n-attr="aria-label:cases.pression.flow.label" aria-label="Étapes de la chaîne automatisée">
+                <li class="flow-step">
+                  <span class="flow-num mono">1</span>
+                  <strong data-i18n="cases.pression.flow.1.t">Intention</strong>
+                  <span data-i18n="cases.pression.flow.1.d">Le parcours décrit en langage naturel</span>
+                </li>
+                <li class="flow-step">
+                  <span class="flow-num mono">2</span>
+                  <strong data-i18n="cases.pression.flow.2.t">Prototype codé</strong>
+                  <span data-i18n="cases.pression.flow.2.d">Source de vérité : écrans rejoués et capturés au format tablette</span>
+                </li>
+                <li class="flow-step">
+                  <span class="flow-num mono">3</span>
+                  <strong data-i18n="cases.pression.flow.3.t">Template de User Story</strong>
+                  <span data-i18n="cases.pression.flow.3.d">Règles métier, DOR / DOD, critères Given / When / Then</span>
+                </li>
+                <li class="flow-step">
+                  <span class="flow-num mono">4</span>
+                  <strong data-i18n="cases.pression.flow.4.t">Publication via l'API Figma</strong>
+                  <span data-i18n="cases.pression.flow.4.d">Planche annotée (couverture + 5 écrans) et US de 7 pages avec 17 critères d'acceptation</span>
+                </li>
+              </ol>
+
+              <p class="callout" data-i18n="cases.pression.p3.review"><strong>Le designer garde la main :</strong> vérification des règles dans le prototype, arbitrage des formulations, et points non tranchés laissés en questions ouvertes plutôt qu'inventés.</p>
+
+              <p class="callout callout-poc" data-i18n="cases.pression.p3.honesty"><strong>Statut, en toute transparence :</strong> il s'agit d'une preuve de faisabilité qui fonctionne, testée le 17 décembre 2026 sur un parcours (compte-rendu d'intervention avec mise à l'arrêt d'un équipement). Cette chaîne n'est pas déployée en production ni utilisée en routine par l'équipe ; les références au format de données réel restent à compléter.</p>
+            </li>
+          </ol>
+
+          <footer class="case-footer">
+            <a class="btn btn-secondary" href="./case-study-prisme-pression.pdf" type="application/pdf">
+              <span data-i18n="cases.open">Ouvrir l'étude de cas</span>
+              <span class="file-hint mono">PDF</span>
+            </a>
+            <a class="link" href="./case-study-prisme-pression.pdf" type="application/pdf" download data-i18n="cases.downloadPression">Télécharger le PDF Prisme Pression</a>
+          </footer>
+        </article>
+
+        <!-- ----- Cas 2 : Prisme Élec Mobile ----- -->
+        <article class="case" aria-labelledby="case-elec-title">
+          <header class="case-header">
+            <ul class="tags" data-i18n-attr="aria-label:cases.tagsLabel" aria-label="Mots-clés">
+              <li class="tag mono">Product Discovery</li>
+              <li class="tag mono">PWA</li>
+              <li class="tag mono" data-i18n="cases.elec.tag3">Test terrain</li>
+              <li class="tag mono">HTML · CSS · Ionic · JS</li>
+            </ul>
+            <h3 id="case-elec-title" data-i18n="cases.elec.title">Prisme Élec Mobile — Product Discovery &amp; PWA terrain</h3>
+            <p class="case-summary" data-i18n="cases.elec.summary">Une appli compagnon sur smartphone pour les visites périodiques d'installations électriques : des irritants du terrain à un prototype testé par 15 utilisateurs et soutenu par le domaine métier.</p>
+          </header>
+
+          <dl class="case-metrics">
+            <div><dt data-i18n="cases.elec.m1">note globale au questionnaire</dt><dd class="mono">4,83/5</dd></div>
+            <div><dt data-i18n="cases.elec.m2">d'intention d'usage</dt><dd class="mono">100&#8239;%</dd></div>
+            <div><dt data-i18n="cases.elec.m3">de blocage UX</dt><dd class="mono">0&#8239;%</dd></div>
+            <div><dt data-i18n="cases.elec.m4">testeurs aux profils variés</dt><dd class="mono">15</dd></div>
+          </dl>
+
+          <div class="case-cols">
+            <div>
+              <h4 data-i18n="cases.elec.problem.title">Le constat terrain</h4>
+              <ul class="list">
+                <li data-i18n="cases.elec.problem.1">Tablette lourde à porter toute la journée, difficile à manipuler avec gants isolants et casque visière.</li>
+                <li data-i18n="cases.elec.problem.2">Contrôles en hauteur (tableau général à 5&#8239;m sur échelle), locaux étroits, matériel de mesure en main.</li>
+                <li data-i18n="cases.elec.problem.3">Environnements poussiéreux qui abîment le matériel.</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-i18n="cases.elec.approach.title">L'approche 80/20</h4>
+              <ul class="list">
+                <li data-i18n="cases.elec.approach.1">Cibler les visites périodiques, qui font l'essentiel du volume des missions.</li>
+                <li data-i18n="cases.elec.approach.2">Sanctuariser l'acte technique : inspection sur mobile ; préparation et clôture sur PC ou tablette.</li>
+                <li data-i18n="cases.elec.approach.3">Modèle de données allégé : seuls les ajouts utiles sur le terrain, utilisable à une main.</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-i18n="cases.elec.test.title">Prototype &amp; test</h4>
+              <ul class="list">
+                <li data-i18n="cases.elec.test.1">PWA installable (Android, iOS, navigateur), interopérable avec les fichiers JSON / XML de production.</li>
+                <li data-i18n="cases.elec.test.2">Développée sur données fictives ; pendant les tests, chaque testeur charge ses propres rapports en local sur son téléphone.</li>
+                <li data-i18n="cases.elec.test.3">Test dual : visio individuelle guidée (~30 min), puis questionnaire après quelques jours d'usage autonome.</li>
+                <li data-i18n="cases.elec.test.4">Boucle de co-conception : verbatims structurés avec l'IA, évolutions intégrées au prototype au fil des retours.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Captures du prototype : la version claire ou sombre s'affiche selon le thème du site -->
+          <figure class="screens">
+            <p class="data-notice">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3Z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+              <span data-i18n="cases.elec.screens.notice"><strong>Données 100&#8239;% fictives.</strong> Sites, rapports, observations et photo sont fictifs : aucune donnée réelle ni personnelle n'apparaît, conformément au RGPD.</span>
+            </p>
+            <ul class="screens-list" data-i18n-attr="aria-label:cases.elec.screens.label" aria-label="Captures du prototype Prisme Élec Mobile">
+              <li class="screen">
+                <img class="shot shot-light" src="assets/elec-rapports-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s1.alt" alt="Liste des rapports à inspecter, avec le nombre de locaux et d'actifs par site.">
+                <img class="shot shot-dark" src="assets/elec-rapports-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s1.alt" alt="Liste des rapports à inspecter, avec le nombre de locaux et d'actifs par site.">
+                <span class="screen-caption" data-i18n="cases.elec.s1.cap">Liste des rapports</span>
+              </li>
+              <li class="screen">
+                <img class="shot shot-light" src="assets/elec-tableau-de-bord-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s2.alt" alt="Tableau de bord : avancement du site et compteurs par famille d'actifs (sources, prise de terre, armoires, récepteurs).">
+                <img class="shot shot-dark" src="assets/elec-tableau-de-bord-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s2.alt" alt="Tableau de bord : avancement du site et compteurs par famille d'actifs (sources, prise de terre, armoires, récepteurs).">
+                <span class="screen-caption" data-i18n="cases.elec.s2.cap">Tableau de bord</span>
+              </li>
+              <li class="screen">
+                <img class="shot shot-light" src="assets/elec-observations-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s3.alt" alt="Liste des observations filtrable par statut, avec gravité, référence normative et photo.">
+                <img class="shot shot-dark" src="assets/elec-observations-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s3.alt" alt="Liste des observations filtrable par statut, avec gravité, référence normative et photo.">
+                <span class="screen-caption" data-i18n="cases.elec.s3.cap">Observations</span>
+              </li>
+              <li class="screen">
+                <img class="shot shot-light" src="assets/elec-referentiel-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s4.alt" alt="Choix d'une observation type dans le référentiel normatif, regroupée par thème.">
+                <img class="shot shot-dark" src="assets/elec-referentiel-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s4.alt" alt="Choix d'une observation type dans le référentiel normatif, regroupée par thème.">
+                <span class="screen-caption" data-i18n="cases.elec.s4.cap">Référentiel</span>
+              </li>
+              <li class="screen">
+                <img class="shot shot-light" src="assets/elec-ajout-limite-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s5.alt" alt="Volet d'ajout d'une limite de vérification, par catégorie.">
+                <img class="shot shot-dark" src="assets/elec-ajout-limite-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s5.alt" alt="Volet d'ajout d'une limite de vérification, par catégorie.">
+                <span class="screen-caption" data-i18n="cases.elec.s5.cap">Ajout d'une limite</span>
+              </li>
+              <li class="screen">
+                <img class="shot shot-light" src="assets/elec-photo-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s6.alt" alt="Prévisualisation d'une photo prise sur site, avec les actions Supprimer et Reprendre.">
+                <img class="shot shot-dark" src="assets/elec-photo-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s6.alt" alt="Prévisualisation d'une photo prise sur site, avec les actions Supprimer et Reprendre.">
+                <span class="screen-caption" data-i18n="cases.elec.s6.cap">Photo terrain</span>
+              </li>
+            </ul>
+            <figcaption class="note" data-i18n="cases.elec.screens.caption">Captures du prototype, réalisées exclusivement sur un jeu de données fictif. Elles suivent le thème du site : le mode sombre de l'application a été pensé pour les locaux techniques peu éclairés.</figcaption>
+          </figure>
+
+          <div class="quotes">
+            <blockquote class="quote">
+              <p data-i18n="cases.elec.q1">« Permet de nous concentrer sur l'acte technique plutôt que sur le rédactionnel. »</p>
+              <footer data-i18n="cases.elec.q1.who">Référent métier</footer>
+            </blockquote>
+            <blockquote class="quote">
+              <p data-i18n="cases.elec.q2">« À 5 m de haut sur échelle, impossible de prendre la tablette. Le smartphone m'évite 150 photos. »</p>
+              <footer data-i18n="cases.elec.q2.who">Inspecteur</footer>
+            </blockquote>
+          </div>
+
+          <p class="callout" data-i18n="cases.elec.outcome"><strong>Résultat :</strong> la preuve de concept est validée par le terrain et soutenue par le domaine métier au niveau groupe. Elle a été découpée en epics et user stories, intégrée au backlog, et le prototype sert de support pour expliquer les fonctionnalités aux développeurs.</p>
+
+          <footer class="case-footer">
+            <a class="btn btn-secondary" href="./case-study-prisme-elec.pdf" type="application/pdf">
+              <span data-i18n="cases.open">Ouvrir l'étude de cas</span>
+              <span class="file-hint mono">PDF</span>
+            </a>
+            <a class="link" href="./case-study-prisme-elec.pdf" type="application/pdf" download data-i18n="cases.downloadElec">Télécharger le PDF Prisme Élec Mobile</a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ APPROCHE & OUTILLAGE ============ -->
+    <section class="section" id="approche" aria-labelledby="approach-title">
+      <div class="container">
+        <p class="section-index mono" aria-hidden="true">03</p>
+        <h2 id="approach-title" data-i18n="approach.title">Approche &amp; outillage</h2>
+        <p class="section-lead" data-i18n="approach.lead">Valider tôt avec les utilisateurs, prototyper en conditions réelles, et livrer aux développeurs une base sans ambiguïté.</p>
+
+        <div class="approach-grid">
+          <article class="panel">
+            <h3 data-i18n="approach.a.title">Terrain &amp; Discovery</h3>
+            <p data-i18n="approach.a.text">Ateliers et entretiens avec inspecteurs, référents techniques et responsables de domaine. Tests qualitatifs à chaud et quantitatifs à froid, synthèse des retours accélérée par l'IA.</p>
+            <ul class="tags" data-i18n-attr="aria-label:approach.tagsLabel" aria-label="Outils et méthodes">
+              <li class="tag mono">UX Research</li>
+              <li class="tag mono" data-i18n="approach.a.t2">Tests utilisateurs</li>
+              <li class="tag mono" data-i18n="approach.a.t3">Co-conception</li>
+              <li class="tag mono">Lean UX</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="approach.b.title">Prototypage &amp; Code</h3>
+            <p data-i18n="approach.b.text">Du concept Figma au prototype codé (PWA, application web) que les utilisateurs manipulent sur leur appareil. L'IA générative accélère la production ; les évolutions sont mises en ligne le jour même.</p>
+            <ul class="tags" data-i18n-attr="aria-label:approach.tagsLabel" aria-label="Outils et méthodes">
+              <li class="tag mono">Figma</li>
+              <li class="tag mono">HTML · CSS · JS</li>
+              <li class="tag mono">Ionic</li>
+              <li class="tag mono">Claude</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3 data-i18n="approach.c.title">Systèmes &amp; Passage au dev</h3>
+            <p data-i18n="approach.c.text">Design system Figma structuré en variables, commun à plusieurs produits, et attentif à l'accessibilité. Règles métier, user stories et critères d'acceptation prêts pour le refinement, recette avec les équipes de développement.</p>
+            <ul class="tags" data-i18n-attr="aria-label:approach.tagsLabel" aria-label="Outils et méthodes">
+              <li class="tag mono">Design System</li>
+              <li class="tag mono" data-i18n="approach.c.t2">Accessibilité</li>
+              <li class="tag mono">Given / When / Then</li>
+              <li class="tag mono">Agile / Scrum</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <p class="section-index mono" aria-hidden="true">04</p>
+        <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+        <p class="section-lead" data-i18n="contact.lead">Un projet d'application métier ou terrain ? Écrivez-moi, je réponds personnellement.</p>
+
+        <div class="contact-row">
+          <div class="email-box">
+            <span class="email-label" id="email-label" data-i18n="contact.emailLabel">Email</span>
+            <a class="email-value mono" id="email-value" href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a>
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-email" data-email="damien.tillard@icloud.com"
+                    aria-describedby="email-label" data-i18n="contact.copy">Copier l'adresse</button>
+          </div>
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/damien-tillard" rel="noopener noreferrer" target="_blank">
+            <span data-i18n="contact.linkedin">LinkedIn</span>
+            <span class="visually-hidden" data-i18n="a11y.newTab">(nouvel onglet)</span>
+          </a>
+        </div>
+        <!-- Feedback visible de la copie (l'annonce vocale passe par #announcer) -->
+        <p class="copy-feedback" id="copy-feedback" hidden></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Damien Tillard</p>
+      <ul class="footer-links">
+        <li><button type="button" class="link-btn" data-dialog-open="dialog-legal" data-i18n="footer.legal">Mentions légales &amp; Confidentialité</button></li>
+        <li><button type="button" class="link-btn" data-dialog-open="dialog-a11y" data-i18n="footer.a11y">Déclaration d'accessibilité</button></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ============ MODALE : MENTIONS LÉGALES & CONFIDENTIALITÉ ============ -->
+  <dialog class="dialog" id="dialog-legal" aria-labelledby="dialog-legal-title">
+    <div class="dialog-head">
+      <h2 id="dialog-legal-title" data-i18n="legal.title">Mentions légales &amp; Confidentialité</h2>
+      <button type="button" class="tool-btn dialog-close" data-dialog-close data-i18n-attr="aria-label:dialog.close" aria-label="Fermer">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <h3 data-i18n="legal.publisher.title">Éditeur du site</h3>
+      <p data-i18n="legal.publisher.text">Damien Tillard, Product Designer indépendant, Bordeaux (France). Contact : <a href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a>. Directeur de la publication : Damien Tillard.</p>
+
+      <h3 data-i18n="legal.host.title">Hébergement</h3>
+      <p data-i18n="legal.host.text">Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis.</p>
+
+      <h3 data-i18n="legal.privacy.title">Confidentialité : aucune donnée collectée</h3>
+      <ul class="list">
+        <li data-i18n="legal.privacy.1">Ce site <strong>ne collecte aucune donnée personnelle</strong>.</li>
+        <li data-i18n="legal.privacy.2">Aucun cookie, aucun outil de mesure d'audience, aucun script ni police chargés depuis un service tiers, aucun formulaire.</li>
+        <li data-i18n="legal.privacy.3">Seul un <strong>stockage local technique</strong> est utilisé, dans votre navigateur : <code>theme</code> (clair ou sombre) et <code>lang</code> (français ou anglais). Ces deux valeurs ne quittent jamais votre appareil ; vous pouvez les effacer à tout moment depuis les réglages de votre navigateur.</li>
+        <li data-i18n="legal.privacy.4">Comme tout hébergeur, Netlify peut conserver des journaux techniques (dont l'adresse IP) pour assurer la sécurité et le bon fonctionnement du service, selon sa propre politique de confidentialité.</li>
+        <li data-i18n="legal.privacy.5">Si vous m'écrivez par email, votre message sert uniquement à vous répondre et n'est ni partagé ni réutilisé.</li>
+      </ul>
+
+      <h3 data-i18n="legal.rights.title">Vos droits</h3>
+      <p data-i18n="legal.rights.text">Conformément au RGPD, vous pouvez exercer vos droits d'accès, de rectification et d'effacement en écrivant à l'adresse ci-dessus, et introduire une réclamation auprès de la CNIL.</p>
+
+      <h3 data-i18n="legal.ip.title">Propriété intellectuelle</h3>
+      <p data-i18n="legal.ip.text">Les textes et visuels de ce site sont la propriété de Damien Tillard, sauf mention contraire. Les études de cas sont anonymisées et ne contiennent aucune donnée confidentielle.</p>
+    </div>
+  </dialog>
+
+  <!-- ============ MODALE : DÉCLARATION D'ACCESSIBILITÉ ============ -->
+  <dialog class="dialog" id="dialog-a11y" aria-labelledby="dialog-a11y-title">
+    <div class="dialog-head">
+      <h2 id="dialog-a11y-title" data-i18n="a11y.title">Déclaration d'accessibilité</h2>
+      <button type="button" class="tool-btn dialog-close" data-dialog-close data-i18n-attr="aria-label:dialog.close" aria-label="Fermer">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <p data-i18n="a11y.intro">Ce site personnel vise la conformité au niveau AA des WCAG 2.1, en suivant les principes du RGAA.</p>
+
+      <h3 data-i18n="a11y.status.title">État de conformité</h3>
+      <p data-i18n="a11y.status.text">Auto-évaluation réalisée par l'auteur en décembre 2026, sans audit externe à ce jour. Les documents PDF téléchargeables ne sont pas couverts par cette évaluation.</p>
+
+      <h3 data-i18n="a11y.measures.title">Mesures mises en œuvre</h3>
+      <ul class="list">
+        <li data-i18n="a11y.m1">Structure HTML sémantique et hiérarchie de titres cohérente.</li>
+        <li data-i18n="a11y.m2">Lien d'évitement vers le contenu principal et navigation entièrement au clavier, avec focus visible.</li>
+        <li data-i18n="a11y.m3">Contrastes d'au moins 4,5:1 pour le texte et 3:1 pour les composants, en mode clair comme en mode sombre.</li>
+        <li data-i18n="a11y.m4">Boutons de thème et de langue annoncés avec leur état ; changements de langue et copie de l'email annoncés aux lecteurs d'écran.</li>
+        <li data-i18n="a11y.m5">Fenêtres modales qui gardent le focus et se ferment avec la touche Échap.</li>
+        <li data-i18n="a11y.m6">Respect du réglage « réduire les animations » du système.</li>
+      </ul>
+
+      <h3 data-i18n="a11y.contact.title">Signaler un problème</h3>
+      <p data-i18n="a11y.contact.text">Si un contenu vous est inaccessible, écrivez-moi à <a href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a> : je vous répondrai et vous transmettrai l'information sous une autre forme.</p>
+    </div>
+  </dialog>
+</body>
+</html>

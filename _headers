@@ -1,0 +1,8 @@
+# En-têtes de sécurité Netlify (optionnel mais recommandé).
+# La CSP n'autorise que les ressources du site lui-même : aucun script,
+# style, police ou image tiers ne peut être chargé.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
