@@ -22,7 +22,7 @@ Site single-page statique (HTML / CSS / JavaScript vanilla), sans dépendance, s
 
 Le client peut apparaître (il figure sur le CV). À retirer en revanche : noms et prénoms des testeurs et des responsables cités (données personnelles), et toute capture montrant des données réelles plutôt que fictives.
 
-## Déployer sur Netlify (projet « Damien Tillard »)
+## Déployer sur Netlify (projet « damientillard »)
 
 Prérequis : ce dépôt GitHub contient le site **et** les 3 PDF listés plus haut, à la racine.
 
@@ -31,7 +31,7 @@ Prérequis : ce dépôt GitHub contient le site **et** les 3 PDF listés plus ha
 3. Choisir **GitHub**, autoriser Netlify, puis sélectionner le dépôt `site-portfolio-product-designer`.
    Si le dépôt n'apparaît pas : lien « Configure the Netlify app on GitHub » et donner l'accès à ce dépôt.
 4. Réglages de publication :
-   - **Project name** : `damien-tillard` → adresse `https://damien-tillard.netlify.app` (si le nom est déjà pris, Netlify en propose un autre)
+   - **Project name** : `damientillard` → adresse `https://damientillard.netlify.app` (si le nom est déjà pris, Netlify en propose un autre)
    - **Branch to deploy** : `main`
    - **Base directory** : *(vide)*
    - **Build command** : *(vide)* — aucun build, le site est déjà prêt
