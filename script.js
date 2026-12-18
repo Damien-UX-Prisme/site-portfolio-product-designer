@@ -297,12 +297,13 @@
   }
 
   /* 4. THÈME ------------------------------------------------------------- */
-  var darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  // Priorité : choix manuel > réglage du navigateur / système > sombre par défaut
+  var lightQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
 
   function effectiveTheme() {
     var forced = root.getAttribute('data-theme');
     if (forced === 'light' || forced === 'dark') return forced;
-    return darkQuery && darkQuery.matches ? 'dark' : 'light';
+    return lightQuery && lightQuery.matches ? 'light' : 'dark';
   }
 
   function syncThemeButton() {
@@ -445,8 +446,8 @@
     var themeBtn = document.getElementById('theme-toggle');
     if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
     // Si aucun choix mémorisé, on suit les changements du système en direct
-    if (darkQuery && darkQuery.addEventListener) {
-      darkQuery.addEventListener('change', syncThemeButton);
+    if (lightQuery && lightQuery.addEventListener) {
+      lightQuery.addEventListener('change', syncThemeButton);
     }
 
     var copyBtn = document.getElementById('copy-email');

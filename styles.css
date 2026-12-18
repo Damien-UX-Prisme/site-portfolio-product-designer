@@ -2,8 +2,8 @@
    Damien Tillard — Site vitrine
    CSS mobile-first, sans dépendance.
    Identité reprise des documents :
-     - mode sombre  = encre du CV (fond #0B1117, accent cyan #78C6E4)
-     - mode clair   = pages des études de cas (blanc, marine #1D3051, vert Prisme)
+     - mode sombre (par défaut) = encre du CV (fond #0B1117, accent cyan #78C6E4)
+     - mode clair               = pages des études de cas (blanc, marine #1D3051, vert Prisme)
    Police : Inter (celle du CV), auto-hébergée dans assets/fonts (aucun appel tiers).
 
    Sommaire :
@@ -30,43 +30,14 @@
   font-display: swap;
 }
 
-/* Contrastes vérifiés : texte >= 4.5:1, composants d'interface >= 3:1 */
+/* Priorité du thème :
+     1. choix manuel mémorisé (attribut data-theme posé par script.js)
+     2. réglage clair / sombre du navigateur ou du système
+     3. sombre par défaut si aucune préférence n'est exprimée
+   Contrastes vérifiés : texte >= 4.5:1, composants d'interface >= 3:1 */
+
+/* Sombre par défaut : la palette du CV */
 :root {
-  color-scheme: light;
-  --bg: #FFFFFF;
-  --bg-alt: #F4F6FA;
-  --text: #15233B;
-  --heading: #1D3051;
-  --muted: #4A5872;
-  --line: #DCE2EC;            /* filets décoratifs */
-  --line-ui: #7A8699;         /* contours de contrôles (>= 3:1) */
-  --accent: #1F6A8E;          /* cyan du CV, assombri pour le texte */
-  --btn: #1D3051;             /* marine des études de cas */
-  --btn-hover: #14233D;
-  --on-btn: #FFFFFF;
-  --rule: #30A842;            /* vert Prisme, filets épais uniquement */
-  --green-text: #1E7A34;
-  --green-soft: #E6F4E9;
-  --band: #1D3051;            /* bandeau des études de cas */
-  --band-text: #FFFFFF;
-  --band-muted: #B7C4DA;
-  --band-green: #7ECC8A;
-  --poc: #7A4300;
-  --poc-soft: #FFF2DE;
-  --poc-line: #B86A00;
-  --focus: #1F6A8E;
-  --mono-tile: linear-gradient(145deg, #8ACCEA, #3B86AA);
-
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-  --radius: 4px;
-  --container: 74rem;
-  --gutter: clamp(1.25rem, 4vw, 2.5rem);
-  --header-h: 4rem;
-}
-
-/* Thème sombre : choix mémorisé, ou réglage du système à défaut */
-:root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #0B1117;
   --bg-alt: #111821;
@@ -90,32 +61,66 @@
   --poc-soft: #2A2010;
   --poc-line: #B88A3C;
   --focus: #78C6E4;
+  --mono-tile: linear-gradient(145deg, #8ACCEA, #3B86AA);
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --radius: 4px;
+  --container: 74rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --header-h: 4rem;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --bg: #0B1117;
-    --bg-alt: #111821;
-    --text: #E8EEF3;
-    --heading: #FFFFFF;
-    --muted: #9AA8B6;
-    --line: #1E2A36;
-    --line-ui: #5A6878;
-    --accent: #78C6E4;
-    --btn: #78C6E4;
-    --btn-hover: #A3DAEF;
-    --on-btn: #0B1117;
-    --rule: #78C6E4;
-    --green-text: #7ECC8A;
-    --green-soft: #12251A;
-    --band: #16243D;
+
+/* Clair : choix manuel, ou navigateur réglé en clair (sans choix manuel contraire) */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #FFFFFF;
+  --bg-alt: #F4F6FA;
+  --text: #15233B;
+  --heading: #1D3051;
+  --muted: #4A5872;
+  --line: #DCE2EC;            /* filets décoratifs */
+  --line-ui: #7A8699;         /* contours de contrôles (>= 3:1) */
+  --accent: #1F6A8E;          /* cyan du CV, assombri pour le texte */
+  --btn: #1D3051;             /* marine des études de cas */
+  --btn-hover: #14233D;
+  --on-btn: #FFFFFF;
+  --rule: #30A842;            /* vert Prisme, filets épais uniquement */
+  --green-text: #1E7A34;
+  --green-soft: #E6F4E9;
+  --band: #1D3051;            /* bandeau des études de cas */
+  --band-text: #FFFFFF;
+  --band-muted: #B7C4DA;
+  --band-green: #7ECC8A;
+  --poc: #7A4300;
+  --poc-soft: #FFF2DE;
+  --poc-line: #B86A00;
+  --focus: #1F6A8E;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --bg: #FFFFFF;
+    --bg-alt: #F4F6FA;
+    --text: #15233B;
+    --heading: #1D3051;
+    --muted: #4A5872;
+    --line: #DCE2EC;            /* filets décoratifs */
+    --line-ui: #7A8699;         /* contours de contrôles (>= 3:1) */
+    --accent: #1F6A8E;          /* cyan du CV, assombri pour le texte */
+    --btn: #1D3051;             /* marine des études de cas */
+    --btn-hover: #14233D;
+    --on-btn: #FFFFFF;
+    --rule: #30A842;            /* vert Prisme, filets épais uniquement */
+    --green-text: #1E7A34;
+    --green-soft: #E6F4E9;
+    --band: #1D3051;            /* bandeau des études de cas */
     --band-text: #FFFFFF;
     --band-muted: #B7C4DA;
     --band-green: #7ECC8A;
-    --poc: #F3C06B;
-    --poc-soft: #2A2010;
-    --poc-line: #B88A3C;
-    --focus: #78C6E4;
+    --poc: #7A4300;
+    --poc-soft: #FFF2DE;
+    --poc-line: #B86A00;
+    --focus: #1F6A8E;
   }
 }
 
@@ -363,12 +368,13 @@ a:hover { text-decoration-thickness: 2px; }
 .shot { width: 100%; border-radius: 10px; border: 1px solid var(--line); background: var(--bg-alt); }
 .screen-caption { font-size: 0.8125rem; font-weight: 550; color: var(--muted); }
 .screens figcaption { margin-top: 0.75rem; }
-.shot-dark { display: none; }
-:root[data-theme="dark"] .shot-light { display: none; }
-:root[data-theme="dark"] .shot-dark { display: block; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .shot-light { display: none; }
-  :root:not([data-theme="light"]) .shot-dark { display: block; }
+/* Sombre par défaut, version claire si le thème clair s'applique */
+.shot-light { display: none; }
+:root[data-theme="light"] .shot-light { display: block; }
+:root[data-theme="light"] .shot-dark { display: none; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .shot-light { display: block; }
+  :root:not([data-theme="dark"]) .shot-dark { display: none; }
 }
 
 /* Verbatims : guillemet vert, sans carte, comme la page « preuve sociale » */
