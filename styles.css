@@ -64,10 +64,10 @@
   --rule: #78C6E4;
   --green-text: #7ECC8A;
   --green-soft: #12251A;
-  --band: #16243D;
+  --band: #18222D;
   --band-text: #FFFFFF;
-  --band-muted: #B7C4DA;
-  --band-green: #7ECC8A;
+  --band-muted: #9AA8B6;
+  --band-green: #78C6E4;
   --poc: #F3C06B;
   --poc-soft: #2A2010;
   --poc-line: #B88A3C;
@@ -99,10 +99,10 @@
   --rule: #30A842;            /* vert Prisme, filets épais uniquement */
   --green-text: #1E7A34;
   --green-soft: #E6F4E9;
-  --band: #1D3051;            /* bandeau des études de cas */
+  --band: #0B1117;            /* bandeau des études de cas (encre du CV) */
   --band-text: #FFFFFF;
-  --band-muted: #B7C4DA;
-  --band-green: #7ECC8A;
+  --band-muted: #9AA8B6;
+  --band-green: #78C6E4;
   --poc: #7A4300;
   --poc-soft: #FFF2DE;
   --poc-line: #B86A00;
@@ -125,10 +125,10 @@
     --rule: #30A842;            /* vert Prisme, filets épais uniquement */
     --green-text: #1E7A34;
     --green-soft: #E6F4E9;
-    --band: #1D3051;            /* bandeau des études de cas */
+    --band: #0B1117;            /* bandeau des études de cas (encre du CV) */
     --band-text: #FFFFFF;
-    --band-muted: #B7C4DA;
-    --band-green: #7ECC8A;
+    --band-muted: #9AA8B6;
+    --band-green: #78C6E4;
     --poc: #7A4300;
     --poc-soft: #FFF2DE;
     --poc-line: #B86A00;
