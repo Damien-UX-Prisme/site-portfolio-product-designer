@@ -124,7 +124,7 @@
     'about.title': 'Dual expertise: the <em>industrial field</em> and <em>product</em>',
     'about.lead': 'An electrical technician by training, I spent 16 years in industry before moving into product design. I speak the language of domain experts as well as developers, which is how I turn field constraints into usable interfaces.',
     'about.field.title': '16 years in industrial operations',
-    'about.field.1': 'Automation and electrical technician, then technical lead for automation, industrial IT and electrical engineering in a manufacturing plant.',
+    'about.field.1': 'Automation and electrical technician, then technical lead for automation, industrial IT and electrical engineering in industry.',
     'about.field.2': 'Designed industrial HMIs for operators and maintenance technicians: clear real-time information, fewer handling errors.',
     'about.field.3': 'Led production line upgrades (requirements, specifications, suppliers, acceptance), budget, failure analysis and OEE optimisation.',
     'about.field.4': 'Real-time troubleshooting on production lines: a close understanding of operators’ pain points, the foundation of my user research.',
