@@ -16,10 +16,10 @@ Site single-page statique (HTML / CSS / JavaScript vanilla), sans dépendance, s
 ## Avant le déploiement : PDF à déposer à la racine
 
 - [ ] `cv-damien-tillard.pdf` : le CV
-- [ ] `case-study-prisme-pression.pdf` : version **anonymisée** de « Prisme Pression – Démarche produit complète »
-- [ ] `case-study-prisme-elec.pdf` : version **anonymisée** de « Prisme Élec Mobile – Product Discovery »
+- [ ] `case-study-prisme-pression.pdf` : « Prisme Pression – Démarche produit complète »
+- [ ] `case-study-prisme-elec.pdf` : « Prisme Élec Mobile – Product Discovery », **sans les noms des personnes**
 
-Points à retirer des PDF d'études de cas avant de les publier : nom du client, noms et prénoms des testeurs et des responsables cités, adresse du prototype en ligne, et captures portant un logo ou des données réelles.
+Le client peut apparaître (il figure sur le CV). À retirer en revanche : noms et prénoms des testeurs et des responsables cités (données personnelles), et toute capture montrant des données réelles plutôt que fictives.
 
 ## Déployer sur Netlify
 

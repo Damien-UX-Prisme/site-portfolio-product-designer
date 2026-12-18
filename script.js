@@ -79,7 +79,7 @@
 
     'cases.title': 'Case studies',
     'cases.lead': 'Two projects on regulatory inspection applications, from understanding the domain to handing off to development.',
-    'cases.note': 'Anonymised case studies.',
+    'cases.note': 'Screenshots and examples shown with fictitious data · no personal data.',
     'cases.tagsLabel': 'Keywords',
     'cases.open': 'Open the case study',
     'cases.downloadPression': 'Download the Prisme Pression PDF (in French)',
@@ -103,7 +103,7 @@
     'cases.pression.p2.1': 'Reverse-engineered the existing sister application with Claude: Figma design system made AI-readable and connected through the Figma API; 61 functional gaps identified across 11 themes.',
     'cases.pression.p2.2': 'An app that behaves like the final version on the target tablet: the inspection grid adapts to the sub-domain, visit type and equipment.',
     'cases.pression.p2.3': 'Realistic cases drawn from anonymised past reports; July feedback integrated (faster entry, photos, scanning, nameplate reading).',
-    'cases.pression.p2.4': 'Tested without training, guided by a built-in tutorial: 8 steps covering 23 features, with a questionnaire aligned on the journey.',
+    'cases.pression.p2.4': '<strong>Testing campaign in progress</strong> with the 30 target users, without training, guided by a built-in tutorial: 8 steps covering 23 features, with a questionnaire aligned on the journey.',
     'cases.pression.p3.label': 'Phase 3 · December 2026',
     'cases.pression.p3.title': 'From prototype to dev-ready spec',
     'cases.pression.p3.badge': 'Working POC (not deployed in production)',
@@ -199,7 +199,7 @@
     'legal.rights.title': 'Your rights',
     'legal.rights.text': 'Under the GDPR, you can exercise your rights of access, rectification and erasure by writing to the address above, and lodge a complaint with the CNIL (French data protection authority).',
     'legal.ip.title': 'Intellectual property',
-    'legal.ip.text': 'The texts and visuals on this site belong to Damien Tillard unless stated otherwise. Case studies are anonymised and contain no confidential data.',
+    'legal.ip.text': 'The texts and visuals on this site belong to Damien Tillard unless stated otherwise. Screenshots and examples in the case studies use fictitious data and contain no personal or confidential data.',
 
     'a11y.title': 'Accessibility statement',
     'a11y.intro': 'This personal site aims to conform to WCAG 2.1 level AA, following the principles of the French RGAA.',
