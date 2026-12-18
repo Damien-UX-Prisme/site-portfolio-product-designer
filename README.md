@@ -22,11 +22,27 @@ Site single-page statique (HTML / CSS / JavaScript vanilla), sans dépendance, s
 
 Le client peut apparaître (il figure sur le CV). À retirer en revanche : noms et prénoms des testeurs et des responsables cités (données personnelles), et toute capture montrant des données réelles plutôt que fictives.
 
-## Déployer sur Netlify
+## Déployer sur Netlify (projet « Damien Tillard »)
 
-1. Netlify → **Add new site → Import an existing project → GitHub**, choisir ce dépôt.
-2. Build command : *(vide)*. Publish directory : `/` (racine).
-3. Deploy. Chaque `git push` sur `main` redéploie le site.
+Prérequis : ce dépôt GitHub contient le site **et** les 3 PDF listés plus haut, à la racine.
+
+1. Se connecter sur [app.netlify.com](https://app.netlify.com) (avec son compte GitHub, c'est le plus simple).
+2. Dans le tableau de bord de l'équipe : **Add new project → Import an existing project** (ou « Import a Git repository »).
+3. Choisir **GitHub**, autoriser Netlify, puis sélectionner le dépôt `site-portfolio-product-designer`.
+   Si le dépôt n'apparaît pas : lien « Configure the Netlify app on GitHub » et donner l'accès à ce dépôt.
+4. Réglages de publication :
+   - **Project name** : `damien-tillard` → adresse `https://damien-tillard.netlify.app` (si le nom est déjà pris, Netlify en propose un autre)
+   - **Branch to deploy** : `main`
+   - **Base directory** : *(vide)*
+   - **Build command** : *(vide)* — aucun build, le site est déjà prêt
+   - **Publish directory** : `.` (la racine)
+5. Cliquer **Deploy** (ou **Publish**). Le site est en ligne en quelques secondes.
+6. Pour renommer plus tard : **Project configuration → General → Project details → Change project name**.
+7. Nom de domaine perso (optionnel) : **Domain management → Add a domain**.
+
+Ensuite, chaque `git push` sur `main` redéploie automatiquement le site. Le fichier `_headers` est appliqué par Netlify sans réglage.
+
+Les libellés exacts de l'interface Netlify peuvent varier légèrement selon les mises à jour.
 
 ## Être indexé par Google plus tard
 
