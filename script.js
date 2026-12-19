@@ -100,6 +100,8 @@
     'theme.dark': 'Dark theme',
     'theme.auto': 'Automatic theme (device setting)',
     'cta.cvShort': 'CV (PDF)',
+    'cta.cvHeader': 'CV',
+    'cta.cvTitle': 'Download my CV',
     'cta.cases': 'View projects',
     'cta.cv': 'Download my CV (PDF, in French)',
 
