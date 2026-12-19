@@ -879,3 +879,7 @@ body.has-dialog { overflow: hidden; }
   .theme-opt { width: 32px; }
   .header-tools .header-cv { margin-left: 0.3rem; padding-left: 0.6rem; }
 }
+/* Langue : même trait de sélection que le thème (même hauteur, même épaisseur) */
+.header-tools .lang-switch .tool-btn { position: relative; }
+.header-tools .lang-switch .tool-btn[aria-pressed="true"] { text-decoration: none; }
+.header-tools .lang-switch .tool-btn[aria-pressed="true"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 4px; height: 2px; background: var(--accent); }
