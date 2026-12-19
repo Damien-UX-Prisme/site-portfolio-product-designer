@@ -13,7 +13,7 @@ Site single-page statique (HTML / CSS / JavaScript vanilla), sans dépendance, s
 | `assets/fonts/` | Inter (police du CV) et Instrument Serif (titres), auto-hébergées, licence SIL OFL : aucun appel à Google Fonts |
 | `favicon.svg` | Icône du site |
 | `apple-touch-icon.png`, `site.webmanifest`, `assets/icon-*.png` | Icônes d'écran d'accueil (iPhone, Android) |
-| `assets/og-image.png` | Image d'aperçu quand on partage le lien (1200 × 630). Pour tester un nouvel aperçu : partager `https://damientillard.netlify.app/?v=2` (iMessage et LinkedIn gardent l'ancien en cache) |
+| `assets/og-image.png` | Image d'aperçu quand on partage le lien (1200 × 630). Pour tester un nouvel aperçu : partager `https://damientillard.com/?v=2` (iMessage et LinkedIn gardent l'ancien en cache) |
 | `_headers` | En-têtes de sécurité Netlify (CSP stricte : aucune ressource tierce possible) |
 
 ## Avant le déploiement : PDF à déposer à la racine
@@ -33,7 +33,7 @@ Prérequis : ce dépôt GitHub contient le site **et** les 3 PDF listés plus ha
 3. Choisir **GitHub**, autoriser Netlify, puis sélectionner le dépôt `site-portfolio-product-designer`.
    Si le dépôt n'apparaît pas : lien « Configure the Netlify app on GitHub » et donner l'accès à ce dépôt.
 4. Réglages de publication :
-   - **Project name** : `damientillard` → adresse `https://damientillard.netlify.app` (si le nom est déjà pris, Netlify en propose un autre)
+   - **Project name** : `damientillard` → adresse technique `https://damientillard.netlify.app` (domaine public : `damientillard.com`, `.fr` et netlify.app redirigés via `_redirects`)
    - **Branch to deploy** : `main`
    - **Base directory** : *(vide)*
    - **Build command** : *(vide)* — aucun build, le site est déjà prêt
