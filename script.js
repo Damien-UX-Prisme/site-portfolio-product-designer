@@ -234,6 +234,8 @@
     'contact.emailLabel': 'Email',
     'contact.copy': 'Copy address',
     'contact.linkedin': 'LinkedIn',
+    'contact.cv': 'CV (PDF, in French)',
+    'contact.cvPrint': 'Printable CV (PDF, in French)',
     'a11y.newTab': '(opens in a new tab)',
 
     'footer.legal': 'Legal notice &amp; Privacy',
