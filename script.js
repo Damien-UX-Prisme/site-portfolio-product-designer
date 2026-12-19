@@ -28,10 +28,7 @@
   var EXTRA_FR = {
     'lang.announce': 'Site affiché en français',
     'theme.announceDark': 'Mode sombre activé',
-    'theme.announceLight': 'Mode clair activé',
-    'copy.ok': 'Adresse copiée dans le presse-papiers.',
-    'copy.fail': 'Copie impossible : l’adresse est sélectionnée, utilisez Ctrl+C ou Cmd+C.',
-    'copy.done': 'Adresse copiée'
+    'theme.announceLight': 'Mode clair activé'
   };
 
   var EN = {
@@ -230,10 +227,9 @@
     'approach.c.t2': 'Accessibility',
 
     'contact.title': 'Let’s talk about your <em>project</em>',
-    'contact.lead': 'Working on a business or field application? Get in touch, I reply personally.',
-    'contact.emailLabel': 'Email',
-    'contact.copy': 'Copy address',
-    'contact.linkedin': 'LinkedIn',
+    'contact.lead': 'Working on a business or field application? Message me on LinkedIn, I reply personally.',
+    'contact.cta': 'Contact me',
+    'a11y.linkedinNewTab': '(on LinkedIn, opens in a new tab)',
     'contact.cv': 'CV (PDF, in French)',
     'contact.cvPrint': 'Printable CV (PDF, in French)',
     'a11y.newTab': '(opens in a new tab)',
@@ -244,7 +240,7 @@
 
     'legal.title': 'Legal notice &amp; Privacy',
     'legal.publisher.title': 'Publisher',
-    'legal.publisher.text': 'Damien Tillard, independent Product Designer, Bordeaux (France). Contact: <a href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a>. Publication director: Damien Tillard.',
+    'legal.publisher.text': 'Damien Tillard, independent Product Designer, Bordeaux (France). Contact: via message on <a href="https://www.linkedin.com/in/damien-tillard" rel="noopener noreferrer" target="_blank">LinkedIn</a>. Publication director: Damien Tillard.',
     'legal.host.title': 'Hosting',
     'legal.host.text': 'Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, United States.',
     'legal.privacy.title': 'Privacy: no data collected',
@@ -252,7 +248,7 @@
     'legal.privacy.2': 'No cookies, no analytics, no scripts or fonts loaded from third-party services, no forms.',
     'legal.privacy.3': 'Only <strong>technical local storage</strong> is used, in your browser: <code>theme</code> (light or dark) and <code>lang</code> (French or English). These two values never leave your device; you can clear them at any time in your browser settings.',
     'legal.privacy.4': 'Like any host, Netlify may keep technical logs (including IP addresses) for security and service operation, under its own privacy policy.',
-    'legal.privacy.5': 'If you email me, your message is only used to reply to you and is neither shared nor reused.',
+    'legal.privacy.5': 'If you write to me, your message is only used to reply to you and is neither shared nor reused.',
     'legal.rights.title': 'Your rights',
     'legal.rights.text': 'Under the GDPR, you can exercise your rights of access, rectification and erasure by writing to the address above, and lodge a complaint with the CNIL (French data protection authority).',
     'legal.ip.title': 'Intellectual property',
@@ -266,18 +262,15 @@
     'a11y.m1': 'Semantic HTML structure and consistent heading hierarchy.',
     'a11y.m2': 'Skip link to the main content and full keyboard navigation, with visible focus.',
     'a11y.m3': 'Contrast of at least 4.5:1 for text and 3:1 for components, in both light and dark modes.',
-    'a11y.m4': 'Theme and language buttons announce their state; language changes and email copying are announced to screen readers.',
+    'a11y.m4': 'Theme and language buttons announce their state; language and theme changes are announced to screen readers.',
     'a11y.m5': 'Modal dialogs keep focus and close with the Escape key.',
     'a11y.m6': 'The system “reduce motion” setting is respected.',
     'a11y.contact.title': 'Report an issue',
-    'a11y.contact.text': 'If any content is inaccessible to you, email me at <a href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a>: I will reply and provide the information in another format.',
+    'a11y.contact.text': 'If any content is inaccessible to you, message me on <a href="https://www.linkedin.com/in/damien-tillard" rel="noopener noreferrer" target="_blank">LinkedIn</a>: I will reply and provide the information in another format.',
 
     'lang.announce': 'Site now displayed in English',
     'theme.announceDark': 'Dark mode on',
-    'theme.announceLight': 'Light mode on',
-    'copy.ok': 'Address copied to clipboard.',
-    'copy.fail': 'Copy failed: the address is selected, press Ctrl+C or Cmd+C.',
-    'copy.done': 'Address copied'
+    'theme.announceLight': 'Light mode on'
   };
 
   var root = document.documentElement;
@@ -379,53 +372,7 @@
     announce(t(next === 'dark' ? 'theme.announceDark' : 'theme.announceLight'));
   }
 
-  /* 5. COPIE DE L'EMAIL -------------------------------------------------- */
-  function copyEmail(btn) {
-    var email = btn.getAttribute('data-email');
-    var feedback = document.getElementById('copy-feedback');
-
-    function done(ok) {
-      var msg = t(ok ? 'copy.ok' : 'copy.fail');
-      if (feedback) { feedback.textContent = msg; feedback.hidden = false; }
-      announce(msg);
-      if (ok) {
-        btn.textContent = t('copy.done');
-        window.setTimeout(function () { btn.innerHTML = t('contact.copy'); }, 2500);
-      } else {
-        selectText(document.getElementById('email-value'));
-      }
-    }
-
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(legacyCopy(email)); });
-    } else {
-      done(legacyCopy(email));
-    }
-  }
-
-  function legacyCopy(text) {
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.className = 'visually-hidden';
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
-    document.body.removeChild(ta);
-    return ok;
-  }
-
-  function selectText(el) {
-    if (!el || !window.getSelection) return;
-    var range = document.createRange();
-    range.selectNodeContents(el);
-    var sel = window.getSelection();
-    sel.removeAllRanges();
-    sel.addRange(range);
-  }
-
-  /* 6. MODALES (<dialog> natif : focus piégé et Échap gérés par le navigateur) */
+  /* 5. MODALES (<dialog> natif : focus piégé et Échap gérés par le navigateur) */
   var lastTrigger = null;
 
   function openDialog(id, trigger) {
@@ -509,9 +456,6 @@
     if (lightQuery && lightQuery.addEventListener) {
       lightQuery.addEventListener('change', syncThemeButton);
     }
-
-    var copyBtn = document.getElementById('copy-email');
-    if (copyBtn) copyBtn.addEventListener('click', function () { copyEmail(copyBtn); });
 
     var year = document.getElementById('year');
     if (year) year.textContent = String(new Date().getFullYear());

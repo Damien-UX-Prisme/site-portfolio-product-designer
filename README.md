@@ -8,7 +8,7 @@ Site single-page statique (HTML / CSS / JavaScript vanilla), sans dépendance, s
 |---|---|
 | `index.html` | Page unique, textes FR (le français est la source, l'anglais est dans `script.js`) |
 | `styles.css` | Styles mobile-first ; thème sombre = palette du CV, thème clair = palette des études de cas |
-| `script.js` | Thème, langue FR / EN, copie de l'email, modales, navigation active |
+| `script.js` | Thème, langue FR / EN, modales, navigation active |
 | `assets/` | Captures du prototype Prisme Élec Mobile (données fictives), en clair et en sombre |
 | `assets/fonts/` | Inter (police du CV) et Instrument Serif (titres), auto-hébergées, licence SIL OFL : aucun appel à Google Fonts |
 | `favicon.svg` | Icône du site |

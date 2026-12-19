@@ -53,7 +53,7 @@
 <body>
   <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu principal</a>
 
-  <!-- Région d'annonces pour les lecteurs d'écran (langue, copie d'email) -->
+  <!-- Région d'annonces pour les lecteurs d'écran (langue, thème) -->
   <div id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
   <!-- Bandeau « site en évolution » : supprimer ce bloc pour le retirer -->
@@ -515,23 +515,13 @@
         <p class="rail-label" aria-hidden="true"><span data-i18n="nav.contact">Contact</span></p>
         <div class="section-body contact">
         <h2 id="contact-title" data-i18n="contact.title">Parlons de votre <em>projet</em></h2>
-        <p class="section-lead" data-i18n="contact.lead">Un projet d'application métier ou terrain ? Écrivez-moi, je réponds personnellement.</p>
+        <p class="section-lead" data-i18n="contact.lead">Un projet d'application métier ou terrain ? Écrivez-moi sur LinkedIn, je réponds personnellement.</p>
 
-        <div class="contact-row">
-          <div class="email-box">
-            <span class="email-label" id="email-label" data-i18n="contact.emailLabel">Email</span>
-            <a class="email-value mono" id="email-value" href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a>
-            <button type="button" class="btn btn-secondary btn-sm" id="copy-email" data-email="damien.tillard@icloud.com"
-                    aria-describedby="email-label" data-i18n="contact.copy">Copier l'adresse</button>
-          </div>
+        <div class="contact-actions">
           <a class="btn btn-primary" href="https://www.linkedin.com/in/damien-tillard" rel="noopener noreferrer" target="_blank">
-            <span data-i18n="contact.linkedin">LinkedIn</span>
-            <span class="visually-hidden" data-i18n="a11y.newTab">(nouvel onglet)</span>
+            <span data-i18n="contact.cta">Me contacter</span>
+            <span class="visually-hidden" data-i18n="a11y.linkedinNewTab">(sur LinkedIn, nouvel onglet)</span>
           </a>
-        </div>
-        <!-- Feedback visible de la copie (l'annonce vocale passe par #announcer) -->
-        <p class="copy-feedback" id="copy-feedback" hidden></p>
-        <div class="cv-downloads">
           <a class="btn btn-secondary" href="./cv-damien-tillard.pdf" type="application/pdf" download data-i18n="contact.cv">CV (PDF)</a>
           <a class="btn btn-secondary" href="./cv-damien-tillard-impression.pdf" type="application/pdf" download data-i18n="contact.cvPrint">CV version impression (PDF)</a>
         </div>
@@ -561,7 +551,7 @@
     </div>
     <div class="dialog-body">
       <h3 data-i18n="legal.publisher.title">Éditeur du site</h3>
-      <p data-i18n="legal.publisher.text">Damien Tillard, Product Designer indépendant, Bordeaux (France). Contact : <a href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a>. Directeur de la publication : Damien Tillard.</p>
+      <p data-i18n="legal.publisher.text">Damien Tillard, Product Designer indépendant, Bordeaux (France). Contact : par message sur <a href="https://www.linkedin.com/in/damien-tillard" rel="noopener noreferrer" target="_blank">LinkedIn</a>. Directeur de la publication : Damien Tillard.</p>
 
       <h3 data-i18n="legal.host.title">Hébergement</h3>
       <p data-i18n="legal.host.text">Netlify, Inc., 101 2nd Street, San Francisco, CA 94105, États-Unis.</p>
@@ -572,7 +562,7 @@
         <li data-i18n="legal.privacy.2">Aucun cookie, aucun outil de mesure d'audience, aucun script ni police chargés depuis un service tiers, aucun formulaire.</li>
         <li data-i18n="legal.privacy.3">Seul un <strong>stockage local technique</strong> est utilisé, dans votre navigateur : <code>theme</code> (clair ou sombre) et <code>lang</code> (français ou anglais). Ces deux valeurs ne quittent jamais votre appareil ; vous pouvez les effacer à tout moment depuis les réglages de votre navigateur.</li>
         <li data-i18n="legal.privacy.4">Comme tout hébergeur, Netlify peut conserver des journaux techniques (dont l'adresse IP) pour assurer la sécurité et le bon fonctionnement du service, selon sa propre politique de confidentialité.</li>
-        <li data-i18n="legal.privacy.5">Si vous m'écrivez par email, votre message sert uniquement à vous répondre et n'est ni partagé ni réutilisé.</li>
+        <li data-i18n="legal.privacy.5">Si vous m'écrivez, votre message sert uniquement à vous répondre et n'est ni partagé ni réutilisé.</li>
       </ul>
 
       <h3 data-i18n="legal.rights.title">Vos droits</h3>
@@ -602,13 +592,13 @@
         <li data-i18n="a11y.m1">Structure HTML sémantique et hiérarchie de titres cohérente.</li>
         <li data-i18n="a11y.m2">Lien d'évitement vers le contenu principal et navigation entièrement au clavier, avec focus visible.</li>
         <li data-i18n="a11y.m3">Contrastes d'au moins 4,5:1 pour le texte et 3:1 pour les composants, en mode clair comme en mode sombre.</li>
-        <li data-i18n="a11y.m4">Boutons de thème et de langue annoncés avec leur état ; changements de langue et copie de l'email annoncés aux lecteurs d'écran.</li>
+        <li data-i18n="a11y.m4">Boutons de thème et de langue annoncés avec leur état ; changements de langue et de thème annoncés aux lecteurs d'écran.</li>
         <li data-i18n="a11y.m5">Fenêtres modales qui gardent le focus et se ferment avec la touche Échap.</li>
         <li data-i18n="a11y.m6">Respect du réglage « réduire les animations » du système.</li>
       </ul>
 
       <h3 data-i18n="a11y.contact.title">Signaler un problème</h3>
-      <p data-i18n="a11y.contact.text">Si un contenu vous est inaccessible, écrivez-moi à <a href="mailto:damien.tillard@icloud.com">damien.tillard@icloud.com</a> : je vous répondrai et vous transmettrai l'information sous une autre forme.</p>
+      <p data-i18n="a11y.contact.text">Si un contenu vous est inaccessible, écrivez-moi sur <a href="https://www.linkedin.com/in/damien-tillard" rel="noopener noreferrer" target="_blank">LinkedIn</a> : je vous répondrai et vous transmettrai l'information sous une autre forme.</p>
     </div>
   </dialog>
 </body>
