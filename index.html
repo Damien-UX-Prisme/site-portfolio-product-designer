@@ -72,7 +72,7 @@
       <nav class="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Navigation principale">
         <ul>
           <li><a href="#a-propos" data-i18n="nav.about">À propos</a></li>
-          <li><a href="#etudes-de-cas" data-i18n="nav.cases">Études de cas</a></li>
+          <li><a href="#projets" data-i18n="nav.cases">Projets</a></li>
           <li><a href="#approche" data-i18n="nav.approach">Approche</a></li>
           <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
@@ -121,7 +121,7 @@
         </ul>
 
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#etudes-de-cas" data-i18n="cta.cases">Voir les études de cas</a>
+          <a class="btn btn-primary" href="#projets" data-i18n="cta.cases">Voir les projets</a>
           <a class="btn btn-secondary" href="#approche"><span data-i18n="hero.processBtn">Voir mon process</span></a>
         </div>
         </div>
@@ -233,212 +233,82 @@
       </div>
     </section>
 
-    <!-- ============ ÉTUDES DE CAS ============ -->
-    <section class="section section-alt" id="etudes-de-cas" aria-labelledby="cases-title">
+    <!-- ============ PROJETS ============ -->
+    <section class="section section-alt" id="projets" aria-labelledby="cases-title">
       <div class="container section-grid">
-        <p class="rail-label" aria-hidden="true"><span data-i18n="nav.cases">Études de cas</span></p>
+        <p class="rail-label" aria-hidden="true"><span data-i18n="nav.cases">Projets</span></p>
         <div class="section-body">
-        <h2 id="cases-title" data-i18n="cases.title">Deux projets, <em>du terrain au code</em></h2>
-        <p class="section-lead" data-i18n="cases.lead">Deux projets menés sur des applications d'inspection réglementaire, de la compréhension du métier jusqu'au passage au développement.</p>
+        <h2 id="cases-title" data-i18n="cases.title">Trois domaines, <em>cinq applications</em></h2>
+        <p class="section-lead" data-i18n="cases.lead">Des applications d'inspection réglementaire utilisées par environ 4&#8239;500 inspecteurs, de la compréhension du métier jusqu'au passage au développement. Un projet par domaine, plus deux explorations.</p>
         <p class="note" data-i18n="cases.note">Captures et exemples présentés sur données fictives · aucune donnée personnelle.</p>
-
-        <!-- ----- Cas 1 : Prisme Pression ----- -->
-        <article class="case" aria-labelledby="case-pression-title">
-          <div class="case-band">
-            <header class="case-header">
-              <p class="case-kw" data-i18n="cases.pression.kw">Juin — déc. 2026 · Discovery · Prototype codé · Claude · API Figma</p>
-              <h3 id="case-pression-title">
-                <span class="case-brand">Prisme Pression</span><span class="visually-hidden"> — </span>
-                <span class="case-hl" data-i18n="cases.pression.title">Démarche produit, prototypage codé &amp; POC d'automatisation</span>
-              </h3>
-              <p class="case-summary" data-i18n="cases.pression.summary">Application d'inspection des équipements sous pression. Objectif : passer d'un cahier des charges à une application web codée, testée par les utilisateurs, puis outiller la documentation des parcours pour l'équipe de développement.</p>
-            </header>
-            <dl class="case-metrics">
-              <div><dt data-i18n="cases.pression.m1">sous-domaines couverts (ESP, TMD, ESPN)</dt><dd>3</dd></div>
-              <div><dt data-i18n="cases.pression.m2">utilisateurs ciblés à la restitution</dt><dd>30</dd></div>
-              <div><dt data-i18n="cases.pression.m3">écrans et 19 volets d'action codés</dt><dd>16</dd></div>
-              <div><dt data-i18n="cases.pression.m4">itérations versionnées du prototype</dt><dd>180</dd></div>
-            </dl>
-          </div>
-
-          <ol class="phases">
-            <li class="phase">
-              <p class="phase-label" data-i18n="cases.pression.p1.label">Phase 1 · juin — juillet 2026</p>
-              <h4 data-i18n="cases.pression.p1.title">Cadrer le besoin et tester un premier jet</h4>
-              <ul class="list">
-                <li data-i18n="cases.pression.p1.1">Cahier des charges du domaine traduit en parcours et en écrans, sur 3 sous-domaines : types de visite, d'équipement, normes et livrables attendus.</li>
-                <li data-i18n="cases.pression.p1.2">Ateliers et entretiens terrain avec les inspecteurs : observation des pratiques, irritants, priorités (rapidité de saisie, photo, sécurité).</li>
-                <li data-i18n="cases.pression.p1.3">Prototype Figma avec questionnaires intégrés écran par écran, restitution menée en autonomie devant le domaine et les 30 utilisateurs ciblés.</li>
-              </ul>
-            </li>
-            <li class="phase">
-              <p class="phase-label" data-i18n="cases.pression.p2.label">Phase 2 · depuis novembre 2026</p>
-              <h4 data-i18n="cases.pression.p2.title">De Figma à une application web codée</h4>
-              <ul class="list">
-                <li data-i18n="cases.pression.p2.1">Rétro-ingénierie de l'application sœur existante avec Claude : design system Figma rendu lisible par l'IA et connecté via l'API Figma, 61 fonctionnalités d'écart recensées sur 11 thèmes.</li>
-                <li data-i18n="cases.pression.p2.2">Application qui se manipule comme la version finale sur la tablette cible : la grille d'inspection s'adapte au sous-domaine, au type de visite et à l'équipement.</li>
-                <li data-i18n="cases.pression.p2.3">Cas réalistes tirés d'anciens rapports anonymisés ; retours de juillet intégrés (saisie plus rapide, photo, scan, lecture de plaque).</li>
-                <li data-i18n="cases.pression.p2.4"><strong>Campagne de tests en cours</strong> auprès des 30 utilisateurs ciblés, sans formation, guidée par un tuto intégré : 8 étapes couvrant 23 fonctionnalités, questionnaire aligné sur le parcours.</li>
-              </ul>
-            </li>
-            <li class="phase phase-poc">
-              <p class="phase-label" data-i18n="cases.pression.p3.label">Phase 3 · décembre 2026</p>
-              <h4>
-                <span data-i18n="cases.pression.p3.title">Du prototype à la spécification prête pour le dev</span>
-                <span class="badge badge-poc mono" data-i18n="cases.pression.p3.badge">POC fonctionnel (non déployé en production)</span>
-              </h4>
-              <p data-i18n="cases.pression.p3.intro">Chaque parcours doit être documenté pour le PO, les développeurs et la QA. Plutôt que de tout ressaisir à la main, j'ai paramétré avec Claude une chaîne reproductible : un parcours décrit en une phrase devient une planche Figma annotée et une User Story structurée.</p>
-
-              <!-- Schéma de la chaîne, en HTML pur (lisible par les lecteurs d'écran) -->
-              <ol class="flow" data-i18n-attr="aria-label:cases.pression.flow.label" aria-label="Étapes de la chaîne automatisée">
-                <li class="flow-step">
-                  <span class="flow-num">1</span>
-                  <strong data-i18n="cases.pression.flow.1.t">Intention</strong>
-                  <span data-i18n="cases.pression.flow.1.d">Le parcours décrit en langage naturel</span>
-                </li>
-                <li class="flow-step">
-                  <span class="flow-num">2</span>
-                  <strong data-i18n="cases.pression.flow.2.t">Prototype codé</strong>
-                  <span data-i18n="cases.pression.flow.2.d">Source de vérité : écrans rejoués et capturés au format tablette</span>
-                </li>
-                <li class="flow-step">
-                  <span class="flow-num">3</span>
-                  <strong data-i18n="cases.pression.flow.3.t">Template de User Story</strong>
-                  <span data-i18n="cases.pression.flow.3.d">Règles métier, DOR / DOD, critères Given / When / Then</span>
-                </li>
-                <li class="flow-step">
-                  <span class="flow-num">4</span>
-                  <strong data-i18n="cases.pression.flow.4.t">Publication via l'API Figma</strong>
-                  <span data-i18n="cases.pression.flow.4.d">Planche annotée (couverture + 5 écrans) et US de 7 pages avec 17 critères d'acceptation</span>
-                </li>
-              </ol>
-
-              <p class="callout" data-i18n="cases.pression.p3.review"><strong>Le designer garde la main :</strong> vérification des règles dans le prototype, arbitrage des formulations, et points non tranchés laissés en questions ouvertes plutôt qu'inventés.</p>
-
-              <p class="callout callout-poc" data-i18n="cases.pression.p3.honesty"><strong>Statut, en toute transparence :</strong> il s'agit d'une preuve de faisabilité qui fonctionne, testée le 17 décembre 2026 sur un parcours (compte-rendu d'intervention avec mise à l'arrêt d'un équipement). Cette chaîne n'est pas déployée en production ni utilisée en routine par l'équipe ; les références au format de données réel restent à compléter.</p>
-            </li>
-          </ol>
-
-          <footer class="case-footer">
-            <a class="btn btn-primary" href="./prisme-pression.html" data-i18n="cases.read">Lire l'étude de cas</a>
-            <a class="btn btn-secondary" href="./case-study-prisme-pression.pdf" type="application/pdf" target="_blank" rel="noopener">
-              <span data-i18n="cases.pdfShort">Version PDF</span>
-              <span class="file-hint">PDF</span>
-              <span class="visually-hidden" data-i18n="a11y.newTab">(nouvel onglet)</span>
-            </a>
-          </footer>
-        </article>
-
-        <!-- ----- Cas 2 : Prisme Élec Mobile ----- -->
-        <article class="case" aria-labelledby="case-elec-title">
-          <div class="case-band">
-            <header class="case-header">
-              <p class="case-kw" data-i18n="cases.elec.kw">Product Discovery · PWA · Test terrain · HTML, CSS, Ionic, JS</p>
-              <h3 id="case-elec-title">
-                <span class="case-brand">Prisme Élec Mobile</span><span class="visually-hidden"> — </span>
-                <span class="case-hl" data-i18n="cases.elec.title">D'une initiative terrain à une preuve de concept validée</span>
-              </h3>
-              <p class="case-summary" data-i18n="cases.elec.summary">Une appli compagnon sur smartphone pour les visites périodiques d'installations électriques : des irritants du terrain à un prototype PWA testé par 15 utilisateurs et soutenu par le domaine métier.</p>
-            </header>
-            <dl class="case-metrics">
-              <div><dt data-i18n="cases.elec.m1">note globale au questionnaire</dt><dd>4,83<small>/5</small></dd></div>
-              <div><dt data-i18n="cases.elec.m2">d'intention d'usage</dt><dd>100&#8239;%</dd></div>
-              <div><dt data-i18n="cases.elec.m3">de blocage UX</dt><dd>0&#8239;%</dd></div>
-              <div><dt data-i18n="cases.elec.m4">testeurs aux profils variés</dt><dd>15</dd></div>
-            </dl>
-          </div>
-
-          <div class="case-cols">
-            <div>
-              <h4 data-i18n="cases.elec.problem.title">Le constat terrain</h4>
-              <ul class="list">
-                <li data-i18n="cases.elec.problem.1">Tablette lourde à porter toute la journée, difficile à manipuler avec gants isolants et casque visière.</li>
-                <li data-i18n="cases.elec.problem.2">Contrôles en hauteur (tableau général à 5&#8239;m sur échelle), locaux étroits, matériel de mesure en main.</li>
-                <li data-i18n="cases.elec.problem.3">Environnements poussiéreux qui abîment le matériel.</li>
-              </ul>
+        <div class="proj-grid">
+          <article class="proj-card" aria-labelledby="proj-elec-title">
+            <div class="proj-visual">
+              <span class="proj-domain" data-i18n="proj.elec.domain">Domaine Électricité</span>
+              <img class="shot-light" src="assets/elec-tableau-de-bord-clair.webp" width="406" height="905" loading="lazy" decoding="async" alt="">
+              <img class="shot-dark" src="assets/elec-tableau-de-bord-sombre.webp" width="406" height="905" loading="lazy" decoding="async" alt="">
+              <img class="shot-light" src="assets/elec-observations-clair.webp" width="406" height="905" loading="lazy" decoding="async" alt="">
+              <img class="shot-dark" src="assets/elec-observations-sombre.webp" width="406" height="905" loading="lazy" decoding="async" alt="">
             </div>
-            <div>
-              <h4 data-i18n="cases.elec.approach.title">L'approche 80/20</h4>
-              <ul class="list">
-                <li data-i18n="cases.elec.approach.1">Cibler les visites périodiques, qui font l'essentiel du volume des missions.</li>
-                <li data-i18n="cases.elec.approach.2">Sanctuariser l'acte technique : inspection sur mobile ; préparation et clôture sur PC ou tablette.</li>
-                <li data-i18n="cases.elec.approach.3">Modèle de données allégé : seuls les ajouts utiles sur le terrain, utilisable à une main.</li>
-              </ul>
+            <div class="proj-body">
+              <h3 id="proj-elec-title"><a href="./domaine-electricite.html">Prisme Élec &amp; Élec Mobile</a></h3>
+              <p class="proj-apps" data-i18n="proj.elec.apps">Appli PC d'inspection en production et son compagnon smartphone</p>
+              <p class="proj-result" data-i18n="proj.elec.result"><strong>4,83/5</strong> et 0&#8239;% de blocage UX auprès de 15 testeurs terrain</p>
+              <p class="proj-tags" data-i18n="proj.elec.tags">Évolutions en production · Discovery mobile · PWA · Test terrain</p>
+              <span class="proj-more" aria-hidden="true" data-i18n="proj.more">Voir le projet</span>
             </div>
-            <div>
-              <h4 data-i18n="cases.elec.test.title">Prototype &amp; test</h4>
-              <ul class="list">
-                <li data-i18n="cases.elec.test.1">PWA installable (Android, iOS, navigateur), interopérable avec les fichiers JSON / XML de production.</li>
-                <li data-i18n="cases.elec.test.2">Développée sur données fictives ; pendant les tests, chaque testeur charge ses propres rapports en local sur son téléphone.</li>
-                <li data-i18n="cases.elec.test.3">Test dual : visio individuelle guidée (~30 min), puis questionnaire après quelques jours d'usage autonome.</li>
-                <li data-i18n="cases.elec.test.4">Boucle de co-conception : verbatims structurés avec l'IA, évolutions intégrées au prototype au fil des retours.</li>
-              </ul>
+          </article>
+          <article class="proj-card proj-card-sketch" aria-labelledby="proj-meca-title">
+            <div class="proj-visual">
+              <span class="proj-domain" data-i18n="proj.meca.domain">Domaine Mécanique</span>
+              <span class="proj-sketch" aria-hidden="true"><span class="sk sk-pc"><span class="sk-bar"></span><span class="sk-side"></span><span class="sk-l"></span><span class="sk-l sk-l2"></span><span class="sk-l sk-l3"></span></span><span class="sk sk-phone"><span class="sk-l"></span><span class="sk-l sk-l2"></span><span class="sk-l sk-l3"></span></span></span>
             </div>
-          </div>
-
-          <!-- Captures du prototype : la version claire ou sombre s'affiche selon le thème du site -->
-          <figure class="screens">
-            <p class="data-notice">
-              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3Z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
-              <span data-i18n="cases.elec.screens.notice"><strong>Données 100&#8239;% fictives.</strong> Sites, rapports, observations et photo sont fictifs : aucune donnée réelle ni personnelle n'apparaît, conformément au RGPD.</span>
-            </p>
-            <ul class="screens-list" data-i18n-attr="aria-label:cases.elec.screens.label" aria-label="Captures du prototype Prisme Élec Mobile">
-              <li class="screen">
-                <img class="shot shot-light" src="assets/elec-rapports-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s1.alt" alt="Liste des rapports à inspecter, avec le nombre de locaux et d'actifs par site.">
-                <img class="shot shot-dark" src="assets/elec-rapports-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s1.alt" alt="Liste des rapports à inspecter, avec le nombre de locaux et d'actifs par site.">
-                <span class="screen-caption" data-i18n="cases.elec.s1.cap">Liste des rapports</span>
-              </li>
-              <li class="screen">
-                <img class="shot shot-light" src="assets/elec-tableau-de-bord-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s2.alt" alt="Tableau de bord : avancement du site et compteurs par famille d'actifs (sources, prise de terre, armoires, récepteurs).">
-                <img class="shot shot-dark" src="assets/elec-tableau-de-bord-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s2.alt" alt="Tableau de bord : avancement du site et compteurs par famille d'actifs (sources, prise de terre, armoires, récepteurs).">
-                <span class="screen-caption" data-i18n="cases.elec.s2.cap">Tableau de bord</span>
-              </li>
-              <li class="screen">
-                <img class="shot shot-light" src="assets/elec-observations-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s3.alt" alt="Liste des observations filtrable par statut, avec gravité, référence normative et photo.">
-                <img class="shot shot-dark" src="assets/elec-observations-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s3.alt" alt="Liste des observations filtrable par statut, avec gravité, référence normative et photo.">
-                <span class="screen-caption" data-i18n="cases.elec.s3.cap">Observations</span>
-              </li>
-              <li class="screen">
-                <img class="shot shot-light" src="assets/elec-referentiel-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s4.alt" alt="Choix d'une observation type dans le référentiel normatif, regroupée par thème.">
-                <img class="shot shot-dark" src="assets/elec-referentiel-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s4.alt" alt="Choix d'une observation type dans le référentiel normatif, regroupée par thème.">
-                <span class="screen-caption" data-i18n="cases.elec.s4.cap">Référentiel</span>
-              </li>
-              <li class="screen">
-                <img class="shot shot-light" src="assets/elec-ajout-limite-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s5.alt" alt="Volet d'ajout d'une limite de vérification, par catégorie.">
-                <img class="shot shot-dark" src="assets/elec-ajout-limite-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s5.alt" alt="Volet d'ajout d'une limite de vérification, par catégorie.">
-                <span class="screen-caption" data-i18n="cases.elec.s5.cap">Ajout d'une limite</span>
-              </li>
-              <li class="screen">
-                <img class="shot shot-light" src="assets/elec-photo-clair.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s6.alt" alt="Prévisualisation d'une photo prise sur site, avec les actions Supprimer et Reprendre.">
-                <img class="shot shot-dark" src="assets/elec-photo-sombre.webp" width="406" height="905" loading="lazy" decoding="async" data-i18n-attr="alt:cases.elec.s6.alt" alt="Prévisualisation d'une photo prise sur site, avec les actions Supprimer et Reprendre.">
-                <span class="screen-caption" data-i18n="cases.elec.s6.cap">Photo terrain</span>
-              </li>
-            </ul>
-            <figcaption class="note" data-i18n="cases.elec.screens.caption">Captures du prototype, réalisées exclusivement sur un jeu de données fictif. Elles suivent le thème du site : le mode sombre de l'application a été pensé pour les locaux techniques peu éclairés.</figcaption>
-          </figure>
-
-          <div class="quotes">
-            <blockquote class="quote">
-              <p data-i18n="cases.elec.q1">Permet de nous concentrer sur l'acte technique plutôt que sur le rédactionnel.</p>
-              <footer data-i18n="cases.elec.q1.who">Référent métier</footer>
-            </blockquote>
-            <blockquote class="quote">
-              <p data-i18n="cases.elec.q2">À 5&#8239;m de haut sur échelle, impossible de prendre la tablette. Le smartphone m'évite 150 photos.</p>
-              <footer data-i18n="cases.elec.q2.who">Inspecteur</footer>
-            </blockquote>
-          </div>
-
-          <p class="callout" data-i18n="cases.elec.outcome"><strong>Résultat :</strong> la preuve de concept est validée par le terrain et soutenue par le domaine métier au niveau groupe. Elle a été découpée en epics et user stories, intégrée au backlog, et le prototype sert de support pour expliquer les fonctionnalités aux développeurs.</p>
-
-          <footer class="case-footer">
-            <a class="btn btn-primary" href="./prisme-elec-mobile.html" data-i18n="cases.read">Lire l'étude de cas</a>
-            <a class="btn btn-secondary" href="./case-study-prisme-elec.pdf" type="application/pdf" target="_blank" rel="noopener">
-              <span data-i18n="cases.pdfShort">Version PDF</span>
-              <span class="file-hint">PDF</span>
-              <span class="visually-hidden" data-i18n="a11y.newTab">(nouvel onglet)</span>
-            </a>
-          </footer>
-        </article>
+            <div class="proj-body">
+              <h3 id="proj-meca-title"><a href="./domaine-mecanique.html">Prisme Méca &amp; Méca Mobile</a></h3>
+              <p class="proj-apps" data-i18n="proj.meca.apps">Appli PC d'inspection en production et son compagnon smartphone</p>
+              <p class="proj-result" data-i18n="proj.meca.result"><strong>~1&#8239;500</strong> inspecteurs et un design system partagé par les applis Prisme</p>
+              <p class="proj-tags" data-i18n="proj.meca.tags">Évolutions en production · Design system Figma · Ateliers</p>
+              <span class="proj-more" aria-hidden="true" data-i18n="proj.more">Voir le projet</span>
+            </div>
+          </article>
+          <article class="proj-card proj-card-sketch" aria-labelledby="proj-pression-title">
+            <div class="proj-visual">
+              <span class="proj-domain" data-i18n="proj.pression.domain">Domaine Pression</span>
+              <span class="proj-sketch" aria-hidden="true"><span class="sk sk-tablet"><span class="sk-bar"></span><span class="sk-l"></span><span class="sk-l sk-l2"></span><span class="sk-l sk-l3"></span><span class="sk-l sk-l2"></span></span></span>
+            </div>
+            <div class="proj-body">
+              <h3 id="proj-pression-title"><a href="./domaine-pression.html">Prisme Pression</a></h3>
+              <p class="proj-apps" data-i18n="proj.pression.apps">Nouvelle appli tablette, du cahier des charges au prototype codé</p>
+              <p class="proj-result" data-i18n="proj.pression.result"><strong>180</strong> itérations, en test auprès de 30 utilisateurs</p>
+              <p class="proj-tags" data-i18n="proj.pression.tags">Discovery · Prototype codé · Claude · API Figma</p>
+              <span class="proj-more" aria-hidden="true" data-i18n="proj.more">Voir le projet</span>
+            </div>
+          </article>
+          <article class="proj-card proj-card-sketch proj-card-soon" aria-labelledby="proj-x1-title">
+            <div class="proj-visual">
+              <span class="proj-domain" data-i18n="proj.x1.domain">Exploration</span>
+              <span class="proj-sketch" aria-hidden="true"><span class="sk sk-free"></span></span>
+            </div>
+            <div class="proj-body">
+              <h3 id="proj-x1-title"><span data-i18n="proj.x1.title">Concept UX grand public</span></h3>
+              <p class="proj-apps" data-i18n="proj.x1.apps">Une évolution UX sur une application connue, pour montrer le versant visuel de mon travail.</p>
+              <p class="proj-tags" data-i18n="proj.x1.tags">Concept · Interface · Prototype animé</p>
+              <span class="proj-status" data-i18n="proj.soon">En préparation</span>
+            </div>
+          </article>
+          <article class="proj-card proj-card-sketch proj-card-soon" aria-labelledby="proj-x2-title">
+            <div class="proj-visual">
+              <span class="proj-domain" data-i18n="proj.x2.domain">Exploration</span>
+              <span class="proj-sketch" aria-hidden="true"><span class="sk sk-free"></span></span>
+            </div>
+            <div class="proj-body">
+              <h3 id="proj-x2-title"><span data-i18n="proj.x2.title">Second concept</span></h3>
+              <p class="proj-apps" data-i18n="proj.x2.apps">Un deuxième terrain d'exploration, hors inspection réglementaire.</p>
+              <p class="proj-tags" data-i18n="proj.x2.tags">Concept · À définir</p>
+              <span class="proj-status" data-i18n="proj.soon">En préparation</span>
+            </div>
+          </article>
+        </div>
         </div>
       </div>
     </section>

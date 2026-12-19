@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title data-i18n="me.meta.title">Prisme Méca · Étude de cas · Damien Tillard</title>
+  <meta name="description" data-i18n-attr="content:me.meta.desc" content="Prisme Méca et son compagnon mobile : l'application d'inspection des équipements mécaniques et de levage d'Apave, et le socle du design system commun aux applications Prisme.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Damien Tillard">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Prisme Méca · Étude de cas · Damien Tillard">
+  <meta property="og:description" content="Prisme Méca et son compagnon mobile : l'application d'inspection des équipements mécaniques et de levage d'Apave, et le socle du design system commun aux applications Prisme.">
+  <meta property="og:image" content="https://damientillard.netlify.app/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Traductions anglaises des études de cas, lues par script.js -->
+  <script src="cases-en.js"></script>
+  <script src="script.js"></script>
+</head>
+<body class="cs-page">
+  <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu principal</a>
+  <div id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" data-i18n-attr="aria-label:cs.brandHome" aria-label="Damien Tillard, page d'accueil">
+        <span class="brand-mark" aria-hidden="true">DT</span>
+        <span class="brand-name">Damien Tillard</span>
+      </a>
+      <nav class="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./#a-propos" data-i18n="nav.about">À propos</a></li>
+          <li><a href="./#projets" aria-current="true" data-i18n="nav.cases">Projets</a></li>
+          <li><a href="./#approche" data-i18n="nav.approach">Approche</a></li>
+          <li><a href="./#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.group" aria-label="Langue du site">
+          <button type="button" class="tool-btn" data-lang="fr" aria-pressed="true" lang="fr" aria-label="Français">FR</button>
+          <button type="button" class="tool-btn" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+        </div>
+        <button type="button" class="tool-btn theme-toggle" id="theme-toggle" aria-pressed="false"
+                data-i18n-attr="aria-label:theme.label" aria-label="Mode sombre">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="header-cv" href="./cv-damien-tillard.pdf" type="application/pdf" target="_blank" rel="noopener">
+          <span data-i18n="cta.cvShort">CV (PDF)</span>
+          <span class="visually-hidden" data-i18n="a11y.newTab">(nouvel onglet)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="cs-hero case-band" id="top">
+      <div class="container">
+        <p class="cs-back"><a href="./#projets"><span data-i18n="cs.back">Tous les projets</span></a></p>
+        <p class="case-kw" data-i18n="me.kw">Domaine Mécanique · Appli PC + compagnon mobile · Design system</p>
+        <h1><span class="case-brand">Prisme Méca &amp; Méca Mobile</span><span class="visually-hidden"> — </span><span class="case-hl" data-i18n="me.hl">L'appli de référence, et le socle du design system</span></h1>
+        <p class="case-summary" data-i18n="me.summary">Prisme Méca est l'application d'inspection du domaine Mécanique, utilisée par environ 1&#8239;500 inspecteurs. Son design system sert de base aux autres applications Prisme, et son compagnon mobile prolonge l'inspection sur le terrain.</p>
+        <dl class="case-metrics"><div><dt><span data-i18n="me.m1">inspecteurs utilisateurs de Prisme Méca</span></dt><dd>~1&#8239;500</dd></div><div><dt><span data-i18n="me.m2">applications : PC et compagnon mobile</span></dt><dd>2</dd></div><div><dt><span data-i18n="me.m3">écarts de fonctionnalités recensés pour bâtir Pression à partir de Méca</span></dt><dd>61</dd></div><div><dt><span data-i18n="me.m4">produits Prisme alignés sur le même design system</span></dt><dd>5</dd></div></dl>
+      </div>
+    </div>
+
+
+    <section class="container cs-s30" aria-labelledby="me-s30">
+      <h2 id="me-s30" class="cs-mini" data-i18n="cs.s30">En 30 secondes</h2>
+      <div class="cs-s30-grid"><div><h3 data-i18n="me.s30.1.t">Le contexte</h3><p data-i18n="me.s30.1.d">Une application en production depuis plusieurs années, utilisée chaque jour par environ 1&#8239;500 inspecteurs, qui doit évoluer sans casser les habitudes.</p></div><div><h3 data-i18n="me.s30.2.t">Mon rôle</h3><p data-i18n="me.s30.2.d">Faire évoluer l'appli PC, structurer le design system Figma partagé par les applis Prisme, et animer les ateliers du compagnon mobile.</p></div><div><h3 data-i18n="me.s30.3.t">Le résultat</h3><p data-i18n="me.s30.3.d">Un design system assez solide pour reconstruire une nouvelle application (Pression) par rétro-ingénierie, et un compagnon mobile en préparation.</p></div></div>
+    </section>
+    <div class="container cs-intro">
+      <section class="cs-glance" aria-labelledby="me-glance">
+        <h2 id="me-glance" class="cs-mini" data-i18n="cs.glance">En bref</h2>
+        <dl><div><dt><span data-i18n="me.g1.t">Rôle</span></dt><dd><span data-i18n="me.g1.d">Product design UX/UI</span></dd></div><div><dt><span data-i18n="me.g2.t">Client</span></dt><dd><span data-i18n="me.g2.d">Apave · domaine Mécanique</span></dd></div><div><dt><span data-i18n="me.g3.t">Applications</span></dt><dd><span data-i18n="me.g3.d">Prisme Méca (PC, en production) et Méca Mobile (compagnon)</span></dd></div><div><dt><span data-i18n="me.g4.t">Utilisateurs</span></dt><dd><span data-i18n="me.g4.d">Environ 1&#8239;500 inspecteurs</span></dd></div></dl>
+      </section>
+      <nav class="cs-toc" aria-labelledby="me-toc">
+        <h2 id="me-toc" class="cs-mini" data-i18n="cs.toc">Sur cette page</h2>
+        <ol><li><a href="#appli-pc" data-i18n="me.appli-pc.nav">L'appli PC Prisme Méca</a></li><li><a href="#design-system" data-i18n="me.design-system.nav">Le design system</a></li><li><a href="#mobile" data-i18n="me.mobile.nav">Le compagnon Méca Mobile</a></li></ol>
+      </nav>
+    </div>
+
+    <section class="section cs-section" id="appli-pc" aria-labelledby="appli-pc-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="me.appli-pc.rail">Appli PC</span></p>
+        <div class="section-body">
+          <h2 data-i18n="me.appli-pc.title" id="appli-pc-title">Faire évoluer une appli <em>utilisée chaque jour</em></h2>
+          <p class="section-lead" data-i18n="me.appli-pc.lead">Prisme Méca couvre l'inspection des équipements du domaine Mécanique. Elle est en production et évolue au fil des sprints.</p>
+          <div class="cs-grid2"><div><h3 data-i18n="me.pc1.t">Discovery et règles métier</h3><p data-i18n="me.pc1.d">Ateliers avec inspecteurs, référents techniques et responsables de domaine ; parcours et règles qui alimentent les user stories.</p></div><div><h3 data-i18n="me.pc2.t">Livraison</h3><p data-i18n="me.pc2.d">Sprints de deux semaines, recette métier et recette avec les développeurs offshore.</p></div></div><p class="cs-todo"><strong>À compléter avec Damien :</strong> une évolution concrète menée sur Prisme Méca (problème, solution, résultat), et 2 ou 3 captures sur données fictives.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section section-alt" id="design-system" aria-labelledby="design-system-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="me.design-system.rail">Design system</span></p>
+        <div class="section-body">
+          <h2 data-i18n="me.design-system.title" id="design-system-title">Un design system <em>pour cinq produits</em></h2>
+          <p class="section-lead" data-i18n="me.design-system.lead">Le design system Figma de Prisme Méca, structuré en variables, sert de base commune aux applications Prisme : Élec, Méca, Pression et leurs compagnons mobiles.</p>
+          <div class="cs-trio"><div><h3 data-i18n="me.ds1.t">Cohérence</h3><p data-i18n="me.ds1.d">Mêmes composants et mêmes règles d'interface d'un domaine à l'autre : un inspecteur double qualifié retrouve ses repères.</p></div><div><h3 data-i18n="me.ds2.t">Réutilisation</h3><p data-i18n="me.ds2.d">Pression a été reconstruite à partir de Méca : 61 écarts de fonctionnalités recensés sur 11 thèmes, le reste réutilisé.</p></div><div><h3 data-i18n="me.ds3.t">Lisible par l'IA</h3><p data-i18n="me.ds3.d">Le design system a été adapté pour être lu par Claude via l'API Figma, ce qui a rendu possible le prototype codé de Pression.</p></div></div><p class="cs-todo"><strong>À compléter avec Damien :</strong> une capture du design system (composants, variables) et, si tu l'as, le nombre de composants.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section" id="mobile" aria-labelledby="mobile-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="me.mobile.rail">Compagnon mobile</span></p>
+        <div class="section-body">
+          <h2 data-i18n="me.mobile.title" id="mobile-title">Méca Mobile : <em>l'inspection dans la poche</em></h2>
+          <p class="section-lead" data-i18n="me.mobile.lead">Comme pour l'Électricité, le compagnon mobile prolonge l'appli PC sur le terrain. Les ateliers Prisme Méca mobile, menés avec des inspecteurs double qualifiés Élec / Méca, ont aussi nourri la discovery d'Élec Mobile.</p>
+          <p class="cs-todo"><strong>À compléter avec Damien :</strong> le périmètre du compagnon Méca Mobile, où il en est (test terrain ?), ce que les ateliers ont fait ressortir, et des captures sur données fictives.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container cs-end">
+      <span></span>
+      <a class="cs-next" href="./domaine-pression.html">
+        <span class="cs-next-label" data-i18n="cs.next">Étude suivante</span>
+        <span class="cs-next-name">Domaine Pression</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Damien Tillard</p>
+      <ul class="footer-links">
+        <li><a href="./" data-i18n="cs.home">Accueil</a></li>
+        <li><a href="#top" data-i18n="cs.top">Retour en haut</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
