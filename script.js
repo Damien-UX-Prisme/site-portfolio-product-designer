@@ -136,8 +136,6 @@
     'cases.lead': 'Two projects on regulatory inspection applications, from understanding the domain to handing off to development.',
     'cases.note': 'Screenshots and examples shown with fictitious data · no personal data.',
     'cases.open': 'Open the case study',
-    'cases.downloadPression': 'Download the Prisme Pression PDF (in French)',
-    'cases.downloadElec': 'Download the Prisme Élec Mobile PDF (in French)',
 
     'cases.pression.kw': 'Jun — Dec 2026 · Discovery · Coded prototype · Claude · Figma API',
     'cases.pression.title': 'Product approach, coded prototyping &amp; automation POC',
