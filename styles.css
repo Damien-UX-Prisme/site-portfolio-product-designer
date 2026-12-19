@@ -723,7 +723,7 @@ body.has-dialog { overflow: hidden; }
   .cs-s30-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
 }
 /* Repère de travail, à retirer avant publication */
-.cs-todo { margin-top: 1.5rem; padding: 0.875rem 1rem; border: 1px dashed var(--poc-line); background: var(--poc-soft); color: var(--text); border-radius: var(--radius); font-size: 0.9375rem; }
+.cs-todo { display: none; margin-top: 1.5rem; padding: 0.875rem 1rem; border: 1px dashed var(--poc-line); background: var(--poc-soft); color: var(--text); border-radius: var(--radius); font-size: 0.9375rem; }
 .cs-todo strong { color: var(--poc); }
 
 /* ============ Projets : cartes par domaine ============ */
