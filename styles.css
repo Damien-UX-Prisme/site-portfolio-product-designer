@@ -775,3 +775,13 @@ body.has-dialog { overflow: hidden; }
 .proj-card:hover .proj-icon { color: var(--band-text); }
 .proj-card-soon .proj-icon { color: var(--line-ui); width: 4.5rem; height: 4.5rem; }
 .proj-card-soon:hover .proj-icon { color: var(--line-ui); }
+/* Cartes alignées : titres, textes, chiffres, tags et liens sur les mêmes lignes d'une carte à l'autre */
+@supports (grid-template-rows: subgrid) {
+  .proj-card { display: grid; grid-row: span 6; grid-template-rows: subgrid; row-gap: 0; }
+  .proj-body { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0.6rem; align-content: start; }
+  .proj-body h3 { grid-row: 1; }
+  .proj-apps { grid-row: 2; }
+  .proj-result { grid-row: 3; }
+  .proj-tags { grid-row: 4; }
+  .proj-more, .proj-status { grid-row: 5; align-self: end; }
+}
