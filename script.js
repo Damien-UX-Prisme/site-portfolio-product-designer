@@ -138,7 +138,7 @@
     'about.design.4': '<strong>Design systems &amp; handoff</strong>: consistency across five products, accessibility, acceptance testing with offshore lead developers, refinement in French and English.',
 
     'cases.title': 'Three domains, <em>five applications</em>',
-    'cases.lead': 'Regulatory inspection applications used by around 4,500 inspectors, from understanding the domain to handing off to development. One project per domain, plus a freelance project and an exploration.',
+    'cases.lead': 'Regulatory inspection applications used by around 4,500 inspectors, from understanding the domain to handing off to development. One project per domain, plus two freelance websites and an exploration.',
     'cases.note': 'Screenshots and examples shown with fictitious data · no personal data.',
     'proj.more': 'View the project',
     'proj.soon': 'In preparation',
@@ -188,6 +188,7 @@
     'approach.c.t2': 'Accessibility',
 
     'recos.rail': 'Recommendations',
+    'sidenav.label': 'Page contents',
     'recos.title': 'What <em>the teams</em> say',
     'recos.note': '<strong>Under construction:</strong> the testimonials below are fictitious examples, until my colleagues’ real recommendations come in.',
     'recos.badge': 'Fictitious example',
@@ -402,6 +403,7 @@
     document.querySelectorAll('.site-nav a[href^="#"]').forEach(function (a) {
       links[a.getAttribute('href').slice(1)] = a;
     });
+    initSideNav();
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         // Retour en haut : aucune section active
@@ -423,6 +425,36 @@
     });
     var hero = document.getElementById('top');
     if (hero) observer.observe(hero);
+  }
+
+  /* 7 bis. SOMMAIRE LATÉRAL : section active en couleur, sections passées gardées */
+  function initSideNav() {
+    var nav = document.getElementById('side-nav');
+    if (!nav) return;
+    document.documentElement.classList.add('js-sidenav');
+    var items = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+    var sections = items.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    var first = sections[0];
+    var footer = document.querySelector('.site-footer');
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var line = window.innerHeight * 0.4;
+      var active = -1;
+      sections.forEach(function (sec, i) { if (sec && sec.getBoundingClientRect().top <= line) active = i; });
+      // Bas de page : la dernière section devient active
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = sections.length - 1;
+      items.forEach(function (a, i) {
+        a.classList.toggle('is-past', i < active);
+        if (i === active) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      });
+      var started = first && first.getBoundingClientRect().top <= window.innerHeight * 0.6;
+      var footerIn = footer && footer.getBoundingClientRect().top < nav.getBoundingClientRect().bottom + 24;
+      nav.classList.toggle('is-on', !!started && !footerIn);
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; window.requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   }
 
   /* 8. INITIALISATION ---------------------------------------------------- */

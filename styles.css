@@ -836,3 +836,28 @@ body.has-dialog { overflow: hidden; }
 .to-top:hover { border-color: var(--accent); color: var(--accent); }
 .to-top:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .to-top { transition: none; } }
+
+/* ===== Sommaire latéral (accueil, grand écran) : remplace les libellés de rail ===== */
+.side-nav { display: none; }
+@media (min-width: 64rem) {
+  .js-sidenav .section-grid > .rail-label { visibility: hidden; }
+  .side-nav {
+    display: block; position: fixed; z-index: 5; width: 11rem;
+    top: calc(var(--header-h) + 3.35rem);
+    left: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+    opacity: 0; visibility: hidden; transition: opacity .25s ease, visibility .25s;
+  }
+  .side-nav.is-on { opacity: 1; visibility: visible; }
+  .side-nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
+  .side-nav a {
+    display: flex; align-items: center; gap: 0.75rem; text-decoration: none;
+    font-size: 0.75rem; font-weight: 650; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--muted); opacity: .6; transition: color .2s, opacity .2s;
+  }
+  .side-nav a::before { content: ""; flex-shrink: 0; width: 0.6rem; height: 2px; background: currentColor; transition: width .2s; }
+  .side-nav a.is-past { opacity: 1; }
+  .side-nav a[aria-current="true"] { color: var(--accent); opacity: 1; }
+  .side-nav a[aria-current="true"]::before { width: 1.5rem; }
+  .side-nav a:hover, .side-nav a:focus-visible { color: var(--heading); opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .side-nav, .side-nav a, .side-nav a::before { transition: none; } }
