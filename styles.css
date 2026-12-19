@@ -533,8 +533,7 @@ body.has-dialog { overflow: hidden; }
 .star-m li.on{border-color:var(--accent)}
 .star-m li span{display:block;font-size:.65rem;font-weight:650;letter-spacing:.14em;color:var(--accent)}.star-m li b{display:block;color:var(--heading);font-size:.9rem}
 .star-m li em{display:block;font:italic 1rem "Instrument Serif",serif;color:var(--accent)}
-@media(min-width:64rem){.star-wrap{margin-left:calc(-11rem - 3rem)}}
-.syn-wrap{margin:2.5rem 0 3rem}@media(min-width:64rem){.syn-wrap,#approche .approach-grid{margin-left:calc(-11rem - 3rem)}#approche .approach-grid{grid-template-columns:332fr 370fr 394fr;column-gap:3.4%}}
+.syn-wrap{margin:2.5rem 0 3rem}@media(min-width:64rem){#approche .approach-grid{grid-template-columns:332fr 370fr 394fr;column-gap:3.4%}}
 .syn-svg .ia .bx{stroke:var(--accent);stroke-width:1.6}.syn-svg .ar.pr{stroke-dasharray:6 5}.syn-svg .pr-t{font:italic 17px "Instrument Serif",serif;fill:var(--accent)}
 .syn-svg{width:100%;height:auto;display:block;font-family:Inter,sans-serif;overflow:visible}
 .syn-svg .bx{fill:var(--bg);stroke:var(--line-ui);stroke-width:1.2}
