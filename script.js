@@ -189,6 +189,7 @@
 
     'recos.rail': 'Recommendations',
     'sidenav.label': 'Page contents',
+    'nav.recosShort': 'Reviews',
     'recos.title': 'What <em>the teams</em> say',
     'recos.note': '<strong>Under construction:</strong> the testimonials below are fictitious examples, until my colleagues’ real recommendations come in.',
     'recos.badge': 'Fictitious example',
@@ -439,13 +440,15 @@
     var ticking = false;
     function update() {
       ticking = false;
-      var line = window.innerHeight * 0.4;
+      var line = window.innerHeight * 0.55;
       var active = -1;
       sections.forEach(function (sec, i) { if (sec && sec.getBoundingClientRect().top <= line) active = i; });
       // Bas de page : la dernière section devient active
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = sections.length - 1;
       items.forEach(function (a, i) {
         a.classList.toggle('is-past', i < active);
+        // Historique : seules les sections déjà atteintes sont listées
+        a.parentNode.classList.toggle('is-ahead', i > active);
         if (i === active) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
       });
       var started = first && first.getBoundingClientRect().top <= window.innerHeight * 0.6;
