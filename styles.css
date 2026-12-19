@@ -798,3 +798,6 @@ body.has-dialog { overflow: hidden; }
 .proj-card-soon:hover .proj-photo { transform: none; filter: saturate(0.8) brightness(0.8); }
 .proj-card-soon .proj-photo[src*="concept"] { filter: grayscale(1) brightness(0.5); }
 @media (prefers-reduced-motion: reduce) { .proj-visual .proj-photo { transition: none; } .proj-card:hover .proj-photo { transform: none; } }
+
+/* En bref : la ligne Équipe (5e élément) occupe toute la largeur */
+.cs-glance dl > div:nth-child(5) { grid-column: 1 / -1; }
