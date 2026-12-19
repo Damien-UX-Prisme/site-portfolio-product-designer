@@ -1,0 +1,6 @@
+# Une seule adresse publique : damientillard.com (le .fr et l'ancienne adresse Netlify y renvoient)
+https://damientillard.fr/*              https://damientillard.com/:splat  301!
+https://www.damientillard.fr/*          https://damientillard.com/:splat  301!
+http://damientillard.fr/*               https://damientillard.com/:splat  301!
+http://www.damientillard.fr/*           https://damientillard.com/:splat  301!
+https://damientillard.netlify.app/*     https://damientillard.com/:splat  301!
