@@ -28,7 +28,8 @@
   var EXTRA_FR = {
     'lang.announce': 'Site affiché en français',
     'theme.announceDark': 'Mode sombre activé',
-    'theme.announceLight': 'Mode clair activé'
+    'theme.announceLight': 'Mode clair activé',
+    'theme.announceAuto': 'Thème automatique : réglage de l\'appareil'
   };
 
   var EN = {
@@ -93,7 +94,11 @@
     'nav.approach': 'Approach',
     'nav.contact': 'Contact',
     'lang.group': 'Site language',
-    'theme.label': 'Dark mode',
+    'totop.label': 'Back to top',
+    'theme.group': 'Display theme',
+    'theme.light': 'Light theme',
+    'theme.dark': 'Dark theme',
+    'theme.auto': 'Automatic theme (device setting)',
     'cta.cvShort': 'CV (PDF)',
     'cta.cases': 'View projects',
     'cta.cv': 'Download my CV (PDF, in French)',
@@ -161,6 +166,14 @@
     'proj.x2.apps': 'A showcase website designed and built as a freelancer, between my internship and joining Apave.',
     'proj.x2.tags': 'Showcase site · Figma mock-ups · Front-end build',
     'proj.x2.soon': 'Page in preparation',
+    'proj.x3.domain': 'Freelance',
+    'proj.x3.title': 'Portfolio website for a photographer',
+    'proj.x3.apps': 'A second photographer website, designed and built as a freelancer.',
+    'proj.x3.tags': 'Portfolio · Figma mock-ups · Front-end build',
+    'proj.others': 'Other projects',
+    'proj.elec.state': 'PC app in production · companion validated, in the backlog',
+    'proj.meca.state': 'PC app in production · companion in preparation',
+    'proj.pression.state': 'Coded prototype in field testing · 2026',
 
     'approach.title': 'Approach <em>&amp;</em> tooling',
     'approach.lead': 'Validate early with users, prototype in real conditions, and give developers an unambiguous foundation.',
@@ -229,7 +242,8 @@
 
     'lang.announce': 'Site now displayed in English',
     'theme.announceDark': 'Dark mode on',
-    'theme.announceLight': 'Light mode on'
+    'theme.announceLight': 'Light mode on',
+    'theme.announceAuto': 'Automatic theme: device setting'
   };
 
   // Traductions des pages d'études de cas (cases-en.js, chargé avant ce fichier)
@@ -323,17 +337,29 @@
     return lightQuery && lightQuery.matches ? 'light' : 'dark';
   }
 
-  function syncThemeButton() {
-    var btn = document.getElementById('theme-toggle');
-    if (btn) btn.setAttribute('aria-pressed', String(effectiveTheme() === 'dark'));
+  // Mode choisi : 'light', 'dark' ou 'auto' (suit l'appareil, rien n'est mémorisé)
+  function themeMode() {
+    var forced = root.getAttribute('data-theme');
+    return forced === 'light' || forced === 'dark' ? forced : 'auto';
   }
 
-  function toggleTheme() {
-    var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    store('theme', next);
+  function syncThemeButton() {
+    var mode = themeMode();
+    document.querySelectorAll('[data-theme-opt]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-theme-opt') === mode));
+    });
+  }
+
+  function setTheme(mode) {
+    if (mode === 'light' || mode === 'dark') {
+      root.setAttribute('data-theme', mode);
+      store('theme', mode);
+    } else {
+      root.removeAttribute('data-theme');
+      try { localStorage.removeItem('theme'); } catch (e) { /* ignoré */ }
+    }
     syncThemeButton();
-    announce(t(next === 'dark' ? 'theme.announceDark' : 'theme.announceLight'));
+    announce(t(mode === 'dark' ? 'theme.announceDark' : mode === 'light' ? 'theme.announceLight' : 'theme.announceAuto'));
   }
 
   /* 5. MODALES (<dialog> natif : focus piégé et Échap gérés par le navigateur) */
@@ -414,11 +440,27 @@
     });
 
     syncThemeButton();
-    var themeBtn = document.getElementById('theme-toggle');
-    if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
+    document.querySelectorAll('[data-theme-opt]').forEach(function (btn) {
+      btn.addEventListener('click', function () { setTheme(btn.getAttribute('data-theme-opt')); });
+    });
     // Si aucun choix mémorisé, on suit les changements du système en direct
     if (lightQuery && lightQuery.addEventListener) {
       lightQuery.addEventListener('change', syncThemeButton);
+    }
+
+    // Bouton « Retour en haut » : visible après environ un écran et demi de défilement
+    var toTop = document.getElementById('to-top');
+    if (toTop) {
+      var onScroll = function () { toTop.classList.toggle('is-visible', window.scrollY > window.innerHeight * 1.5); };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+      toTop.addEventListener('click', function (e) {
+        e.preventDefault();
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        var target = document.getElementById('contenu') || document.body;
+        target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true });
+      });
     }
 
     var year = document.getElementById('year');
