@@ -587,7 +587,7 @@ body.has-dialog { overflow: hidden; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
 }
 @media (forced-colors: active) {
-  .tool-btn[aria-pressed="true"] { outline: 2px solid CanvasText; }
+  .tool-btn[aria-pressed="true"], .theme-opt[aria-pressed="true"] { outline: 2px solid CanvasText; }
   .badge-poc, .callout, .data-notice { border: 1px solid CanvasText; }
   .case-band { border-bottom: 1px solid CanvasText; }
 }
@@ -823,11 +823,12 @@ body.has-dialog { overflow: hidden; }
 .proj-grid-small .proj-tags { font-size: 0.75rem; }
 
 /* Sélecteur de thème 3 positions : clair / sombre / automatique */
-.theme-switch { display: inline-flex; align-items: center; gap: 2px; padding: 2px; border: 1px solid var(--line-ui); border-radius: 999px; }
-.theme-opt { display: inline-grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; }
+.theme-switch { display: inline-flex; align-items: center; gap: 0.1rem; margin-left: 0.4rem; padding-left: 0.5rem; border-left: 1px solid var(--line); }
+.theme-opt { position: relative; display: inline-grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--muted); cursor: pointer; }
 .theme-opt .icon { width: 1rem; height: 1rem; }
 .theme-opt:hover { color: var(--heading); }
-.theme-opt[aria-pressed="true"] { background: var(--heading); color: var(--bg); }
+.theme-opt[aria-pressed="true"] { color: var(--heading); }
+.theme-opt[aria-pressed="true"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 4px; height: 2px; background: var(--accent); }
 .theme-opt:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
 /* Bouton « Retour en haut », flottant en bas à gauche */
