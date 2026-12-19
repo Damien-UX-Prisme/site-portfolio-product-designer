@@ -136,6 +136,8 @@
     'cases.lead': 'Two projects on regulatory inspection applications, from understanding the domain to handing off to development.',
     'cases.note': 'Screenshots and examples shown with fictitious data · no personal data.',
     'cases.open': 'Open the case study',
+    'cases.read': 'Read the case study',
+    'cases.pdfShort': 'PDF version (in French)',
 
     'cases.pression.kw': 'Jun — Dec 2026 · Discovery · Coded prototype · Claude · Figma API',
     'cases.pression.title': 'Product approach, coded prototyping &amp; automation POC',
@@ -270,6 +272,11 @@
     'theme.announceDark': 'Dark mode on',
     'theme.announceLight': 'Light mode on'
   };
+
+  // Traductions des pages d'études de cas (cases-en.js, chargé avant ce fichier)
+  if (window.SITE_EN) {
+    Object.keys(window.SITE_EN).forEach(function (k) { EN[k] = window.SITE_EN[k]; });
+  }
 
   var root = document.documentElement;
   var FR = {};

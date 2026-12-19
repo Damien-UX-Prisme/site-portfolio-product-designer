@@ -598,3 +598,118 @@ body.has-dialog { overflow: hidden; }
   .case-band { background: #fff; color: #000; }
   .case-band h3, .case-summary, .case-metrics dd, .case-metrics dt { color: #000; }
 }
+
+/* ===== Pages d'études de cas (prisme-pression.html, prisme-elec-mobile.html) ===== */
+.cs-hero { padding-block: clamp(2rem, 6vw, 4rem) clamp(2rem, 5vw, 3rem); }
+.cs-hero h1 { color: var(--band-text); margin: 0 0 1rem; font-size: inherit; }
+.cs-hero .case-brand { font-size: clamp(2rem, 5vw, 3rem); }
+.cs-hero .case-hl { font-size: clamp(2rem, 4.6vw, 3rem); }
+.cs-back { margin: 0 0 1.75rem; font-size: 0.875rem; }
+.cs-back a { color: var(--band-muted); font-weight: 600; }
+.cs-back a::before { content: "← "; }
+.cs-back a:hover { color: var(--band-text); }
+
+.cs-intro { display: grid; gap: 2rem; padding-block: 2.5rem; border-bottom: 1px solid var(--line); }
+.cs-mini { font-size: 0.75rem; font-weight: 650; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+.cs-glance dl { display: grid; gap: 1rem 2rem; margin: 0; }
+.cs-glance dt { color: var(--muted); font-size: 0.8125rem; }
+.cs-glance dd { margin: 0.15rem 0 0; color: var(--heading); font-weight: 600; }
+.cs-toc ol { list-style: none; display: grid; gap: 0.15rem; counter-reset: toc; }
+.cs-toc a { display: inline-flex; min-height: 36px; align-items: center; color: var(--text); font-size: 0.9375rem; text-decoration: none; border-bottom: 1px solid transparent; }
+.cs-toc a:hover { color: var(--accent); border-bottom-color: currentColor; }
+
+.cs-section .section-body > h3, .cs-h3 { font-size: 1.1875rem; font-weight: 700; color: var(--heading); margin: 2.5rem 0 1rem; }
+.cs-section .section-body > .cs-h3-big, .cs-h3-big { font-family: var(--font-serif); font-weight: 400; font-size: clamp(1.75rem, 3.5vw, 2.25rem); line-height: 1.1; margin-top: 3.5rem; }
+.cs-steps { padding-top: 0.5rem; }
+.cs-steps h3 { font-size: 1.1875rem; font-weight: 700; margin-bottom: 0.5rem; }
+.cs-steps .phase > p:not(.phase-label):not(.cs-deliv) { color: var(--muted); margin-bottom: 0.75rem; }
+.cs-deliv { margin: 0.9rem 0 0; font-size: 0.9375rem; }
+.cs-deliv strong { color: var(--accent); }
+
+.cs-figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin: 0.5rem 0 0; }
+.cs-figs > div { display: flex; flex-direction: column; padding-top: 0.7rem; border-top: 3px solid var(--rule); }
+.cs-figs dd { order: 1; margin: 0 0 0.35rem; color: var(--heading); font-family: var(--font-serif); font-size: 2.5rem; line-height: 0.95; }
+.cs-figs dd small { font-size: 0.55em; color: var(--muted); }
+.cs-figs dt { order: 2; color: var(--muted); font-size: 0.875rem; line-height: 1.45; }
+
+.cs-screens, .cs-notes, .cs-timeline, .cs-hyp { list-style: none; display: grid; gap: 1.25rem; }
+.cs-screens li { padding-left: 1rem; border-left: 2px solid var(--line); }
+.cs-screens p { margin: 0; color: var(--muted); }
+.cs-screens strong { color: var(--heading); }
+
+.cs-two, .cs-grid2, .cs-trio { display: grid; gap: 1.5rem 2.5rem; }
+.cs-two > div > .cs-h3:first-child { margin-top: 1.5rem; }
+.cs-grid2 h3, .cs-trio h3, .cs-timeline h3 { font-size: 1.0625rem; font-weight: 700; color: var(--heading); margin-bottom: 0.35rem; }
+.cs-grid2 p, .cs-trio p, .cs-timeline p { color: var(--muted); margin: 0; }
+.cs-grid2 > div { padding-top: 0.8rem; border-top: 1px solid var(--line-ui); }
+.cs-trio { margin-top: 2rem; }
+.cs-trio > div { padding-top: 0.8rem; border-top: 2px solid var(--heading); }
+
+.cs-pull { margin: 2rem 0; font-family: var(--font-serif); font-style: italic; font-size: clamp(1.375rem, 2.6vw, 1.75rem); line-height: 1.3; color: var(--heading); max-width: 46rem; }
+.cs-section .badge { margin-bottom: 0.5rem; }
+
+.cs-notes li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0.75rem; }
+.cs-note-num, .cs-hyp-id { color: var(--accent); font-family: var(--font-serif); font-size: 2rem; line-height: 1; }
+.cs-notes strong { display: block; color: var(--heading); margin-bottom: 0.2rem; }
+.cs-notes p { margin: 0; color: var(--muted); }
+.cs-cols2 { margin-bottom: 1rem; }
+
+.cs-timeline { counter-reset: tl; gap: 1.5rem; }
+.cs-timeline li { position: relative; padding-left: 1.75rem; }
+.cs-timeline li::before { content: ""; position: absolute; left: 0; top: 0.4rem; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--accent); }
+.cs-timeline li:first-child::before { background: var(--accent); }
+
+.cs-hyp li { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr); gap: 0.5rem 1rem; padding-top: 1rem; border-top: 1px solid var(--line-ui); }
+.cs-hyp h3 { font-size: 1.0625rem; font-weight: 700; color: var(--heading); margin-bottom: 0.3rem; }
+.cs-hyp p { margin: 0; color: var(--muted); }
+.cs-hyp-v { grid-column: 2; display: grid; gap: 0.15rem; }
+.cs-hyp-v strong { color: var(--accent); font-family: var(--font-serif); font-weight: 400; font-size: 1.75rem; line-height: 1.05; }
+.cs-hyp-v span { color: var(--muted); font-size: 0.875rem; }
+
+.cs-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; margin: 0 0 1rem; }
+.cs-facts dt { color: var(--muted); font-size: 0.8125rem; }
+.cs-facts dd { margin: 0.15rem 0 0; color: var(--heading); font-weight: 600; }
+.cs-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.25rem 0; }
+.cs-tags li { color: var(--heading); font-weight: 600; }
+.cs-tags li:not(:last-child)::after { content: "·"; color: var(--accent); margin-inline: 0.7rem; font-weight: 700; }
+.cs-shots { margin-top: 2.5rem; }
+
+/* Tableaux comparatifs : lignes empilées sur mobile, tableau dès 48rem */
+.cs-table-wrap { margin: 1.5rem 0 0; }
+.cs-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.cs-table thead { display: none; }
+.cs-table tr { display: block; padding: 1rem 0; border-top: 1px solid var(--line-ui); }
+.cs-table th[scope="row"] { display: block; text-align: left; color: var(--heading); font-weight: 700; margin-bottom: 0.5rem; }
+.cs-table td { display: block; padding: 0.2rem 0 0.4rem; color: var(--text); }
+.cs-table td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 0.75rem; font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.1rem; }
+.cs-table td:last-child { color: var(--heading); }
+
+.cs-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; padding-block: 2.5rem 3.5rem; border-top: 1px solid var(--line); }
+.cs-next { display: grid; gap: 0.1rem; text-decoration: none; text-align: right; margin-left: auto; }
+.cs-next-label { color: var(--muted); font-size: 0.8125rem; }
+.cs-next-name { color: var(--heading); font-family: var(--font-serif); font-size: clamp(1.75rem, 3.5vw, 2.25rem); line-height: 1.1; }
+.cs-next-name::after { content: " →"; color: var(--accent); }
+.cs-next:hover .cs-next-name { color: var(--accent); }
+
+@media (min-width: 48rem) {
+  .cs-intro { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); column-gap: 4rem; }
+  .cs-glance dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs-figs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cs-figs-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cs-two, .cs-grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cs-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cs-flow3 { grid-template-columns: repeat(3, 1fr); }
+  .cs-hyp li { grid-template-columns: 3rem minmax(0, 1.6fr) minmax(0, 1fr); }
+  .cs-hyp-v { grid-column: 3; }
+  .cs-table thead { display: table-header-group; }
+  .cs-table tr { display: table-row; padding: 0; border: 0; }
+  .cs-table th, .cs-table td { display: table-cell; padding: 0.85rem 1rem 0.85rem 0; border-top: 1px solid var(--line-ui); vertical-align: top; text-align: left; }
+  .cs-table thead th { color: var(--muted); font-size: 0.75rem; font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; border-top: 0; }
+  .cs-table th[scope="row"] { display: table-cell; width: 22%; margin: 0; }
+  .cs-table td::before { display: none; }
+}
+@media (min-width: 64rem) {
+  .cs-figs-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+.cs-section .quotes + .note { margin-top: 1.5rem; }

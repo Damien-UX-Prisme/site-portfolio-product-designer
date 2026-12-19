@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title data-i18n="pr.meta.title">Prisme Pression · Étude de cas · Damien Tillard</title>
+  <meta name="description" data-i18n-attr="content:pr.meta.desc" content="Comment Prisme Pression est passé d'un cahier des charges à une application prototype testée par 30 utilisateurs ciblés, puis à une chaîne qui produit des spécifications prêtes pour le développement.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Damien Tillard">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Prisme Pression · Étude de cas · Damien Tillard">
+  <meta property="og:description" content="Comment Prisme Pression est passé d'un cahier des charges à une application prototype testée par 30 utilisateurs ciblés, puis à une chaîne qui produit des spécifications prêtes pour le développement.">
+  <meta property="og:image" content="https://damientillard.netlify.app/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Traductions anglaises des études de cas, lues par script.js -->
+  <script src="cases-en.js"></script>
+  <script src="script.js"></script>
+</head>
+<body class="cs-page">
+  <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu principal</a>
+  <div id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" data-i18n-attr="aria-label:cs.brandHome" aria-label="Damien Tillard, page d'accueil">
+        <span class="brand-mark" aria-hidden="true">DT</span>
+        <span class="brand-name">Damien Tillard</span>
+      </a>
+      <nav class="site-nav" data-i18n-attr="aria-label:nav.label" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./#a-propos" data-i18n="nav.about">À propos</a></li>
+          <li><a href="./#etudes-de-cas" aria-current="true" data-i18n="nav.cases">Études de cas</a></li>
+          <li><a href="./#approche" data-i18n="nav.approach">Approche</a></li>
+          <li><a href="./#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.group" aria-label="Langue du site">
+          <button type="button" class="tool-btn" data-lang="fr" aria-pressed="true" lang="fr" aria-label="Français">FR</button>
+          <button type="button" class="tool-btn" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button>
+        </div>
+        <button type="button" class="tool-btn theme-toggle" id="theme-toggle" aria-pressed="false"
+                data-i18n-attr="aria-label:theme.label" aria-label="Mode sombre">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a class="header-cv" href="./cv-damien-tillard.pdf" type="application/pdf" target="_blank" rel="noopener">
+          <span data-i18n="cta.cvShort">CV (PDF)</span>
+          <span class="visually-hidden" data-i18n="a11y.newTab">(nouvel onglet)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="cs-hero case-band" id="top">
+      <div class="container">
+        <p class="cs-back"><a href="./#etudes-de-cas"><span data-i18n="cs.back">Toutes les études de cas</span></a></p>
+        <p class="case-kw" data-i18n="pr.kw">Juin — déc. 2026 · Discovery · Prototype codé · Claude · API Figma</p>
+        <h1><span class="case-brand">Prisme Pression</span><span class="visually-hidden"> — </span><span class="case-hl" data-i18n="pr.hl">Une démarche produit centrée sur l'inspecteur</span></h1>
+        <p class="case-summary" data-i18n="pr.summary">De juin à décembre 2026 : comment Prisme Pression est passé d'un cahier des charges à une application prototype testée par 30 utilisateurs ciblés, puis à une chaîne qui transforme chaque parcours en spécification prête pour le développement.</p>
+        <dl class="case-metrics"><div><dt><span data-i18n="pr.m1">utilisateurs ciblés pour les tests</span></dt><dd>30</dd></div><div><dt><span data-i18n="pr.m2">écrans et 19 volets d'action reproduits</span></dt><dd>16</dd></div><div><dt><span data-i18n="pr.m3">itérations versionnées du prototype</span></dt><dd>180</dd></div><div><dt><span data-i18n="pr.m4">critères d'acceptation dans la User Story générée</span></dt><dd>17</dd></div></dl>
+      </div>
+    </div>
+
+    <div class="container cs-intro">
+      <section class="cs-glance" aria-labelledby="pr-glance">
+        <h2 id="pr-glance" class="cs-mini" data-i18n="cs.glance">En bref</h2>
+        <dl><div><dt><span data-i18n="pr.g1.t">Rôle</span></dt><dd><span data-i18n="pr.g1.d">Product design UX/UI et prototypage front-end</span></dd></div><div><dt><span data-i18n="pr.g2.t">Client</span></dt><dd><span data-i18n="pr.g2.d">Apave · domaine Pression (équipements sous pression)</span></dd></div><div><dt><span data-i18n="pr.g3.t">Période</span></dt><dd><span data-i18n="pr.g3.d">Juin — décembre 2026, en trois phases</span></dd></div><div><dt><span data-i18n="pr.g4.t">Utilisateurs</span></dt><dd><span data-i18n="pr.g4.d">Inspecteurs sur tablette, 30 utilisateurs ciblés</span></dd></div></dl>
+      </section>
+      <nav class="cs-toc" aria-labelledby="pr-toc">
+        <h2 id="pr-toc" class="cs-mini" data-i18n="cs.toc">Sur cette page</h2>
+        <ol><li><a href="#phase-1" data-i18n="pr.phase-1.nav">Phase 1 · Cadrer et tester</a></li><li><a href="#phase-2" data-i18n="pr.phase-2.nav">Phase 2 · De la maquette au code</a></li><li><a href="#prototype" data-i18n="pr.prototype.nav">Ce qui est produit</a></li><li><a href="#phase-3" data-i18n="pr.phase-3.nav">Phase 3 · La spec prête pour le dev</a></li><li><a href="#livrables" data-i18n="pr.livrables.nav">Planche Figma et User Story</a></li><li><a href="#valeur" data-i18n="pr.valeur.nav">Valeur pour Apave et l'équipe</a></li><li><a href="#suite" data-i18n="pr.suite.nav">Où en est le projet</a></li></ol>
+      </nav>
+    </div>
+
+    <section class="section cs-section" id="phase-1" aria-labelledby="phase-1-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="pr.phase-1.rail">Phase 1</span></p>
+        <div class="section-body">
+          <h2 data-i18n="pr.phase-1.title" id="phase-1-title">Cadrer le besoin et tester <em>un premier jet</em></h2>
+          <p class="section-lead" data-i18n="pr.phase-1.lead">Juin — juillet 2026. Avant de dessiner, on comprend le métier. Avant de coder, on fait réagir les utilisateurs sur une première version. Cette phase s'est conclue fin juillet par une restitution au domaine Pression et aux 30 utilisateurs ciblés.</p>
+          <ol class="phases cs-steps"><li class="phase">
+            <p class="phase-label" data-i18n="pr.s1.label">Étape 1</p>
+            <h3 data-i18n="pr.s1.title">Intégrer le cahier des charges du domaine Pression</h3>
+            <p data-i18n="pr.s1.intro">Le point de départ : les besoins et les règles exprimés par le domaine.</p>
+            <ul class="list"><li data-i18n="pr.s1.b1">Périmètre des 3 sous-domaines : ESP, TMD, ESPN.</li><li data-i18n="pr.s1.b2">Types de visite, types d'équipement, arrêtés et normes applicables.</li><li data-i18n="pr.s1.b3">Livrables attendus selon le type de visite.</li></ul>
+            <p class="cs-deliv"><strong data-i18n="cs.deliv">Livrable :</strong> <span data-i18n="pr.s1.deliv">besoins du domaine traduits en parcours et en écrans.</span></p>
+          </li><li class="phase">
+            <p class="phase-label" data-i18n="pr.s2.label">Étape 2</p>
+            <h3 data-i18n="pr.s2.title">Animer les ateliers utilisateurs</h3>
+            <p data-i18n="pr.s2.intro">De juin à juillet, des ateliers et des entretiens avec les inspecteurs.</p>
+            <ul class="list"><li data-i18n="pr.s2.b1">Observation des pratiques terrain et des irritants actuels.</li><li data-i18n="pr.s2.b2">Priorités des inspecteurs : rapidité de saisie, photo, sécurité.</li><li data-i18n="pr.s2.b3">Arbitrages entre l'existant Prisme Méca et les spécificités Pression.</li></ul>
+            <p class="cs-deliv"><strong data-i18n="cs.deliv">Livrable :</strong> <span data-i18n="pr.s2.deliv">besoins utilisateurs priorisés.</span></p>
+          </li><li class="phase">
+            <p class="phase-label" data-i18n="pr.s3.label">Étape 3</p>
+            <h3 data-i18n="pr.s3.title">Restituer un premier prototype Figma</h3>
+            <p data-i18n="pr.s3.intro">Fin juillet, restitution menée en autonomie, en relais du chef de projet, devant le domaine Pression et les 30 utilisateurs ciblés.</p>
+            <ul class="list"><li data-i18n="pr.s3.b1">Prototype cliquable dans Figma, premier jet de l'application.</li><li data-i18n="pr.s3.b2">Questionnaires Google Forms intégrés au prototype, écran par écran.</li><li data-i18n="pr.s3.b3">Retours collectés sur le parcours et les choix d'interface.</li></ul>
+            <p class="cs-deliv"><strong data-i18n="cs.deliv">Livrable :</strong> <span data-i18n="pr.s3.deliv">prototype Figma, restitution et premiers retours structurés.</span></p>
+          </li></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section section-alt" id="phase-2" aria-labelledby="phase-2-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="pr.phase-2.rail">Phase 2</span></p>
+        <div class="section-body">
+          <h2 data-i18n="pr.phase-2.title" id="phase-2-title">De la maquette à <em>l'application codée</em></h2>
+          <p class="section-lead" data-i18n="pr.phase-2.lead">Depuis novembre 2026. Le travail reprend avec un changement d'échelle : une vraie application web, reconstruite avec Claude par rétro-ingénierie de Prisme Méca, enrichie des retours de juillet, puis validée et diffusée.</p>
+          <ol class="phases cs-steps"><li class="phase">
+            <p class="phase-label" data-i18n="pr.t1.label">Étape 4</p>
+            <h3 data-i18n="pr.t1.title">Rétro-ingénierie de Prisme Méca, avec Claude</h3>
+            <p data-i18n="pr.t1.intro">L'application est reconstruite avec l'IA Claude, à partir de deux sources : le design system de Prisme Méca et ma connaissance des règles métier.</p>
+            <ul class="list"><li data-i18n="pr.t1.b1">Design system Figma de Prisme Méca adapté pour être lisible par l'IA, puis connecté à Claude via l'API Figma.</li><li data-i18n="pr.t1.b2">Règles métier du domaine transmises et vérifiées à chaque écran.</li><li data-i18n="pr.t1.b3">Écarts entre Méca et Pression recensés (61 fonctionnalités, 11 thèmes).</li></ul>
+            <p class="cs-deliv"><strong data-i18n="cs.deliv">Livrable :</strong> <span data-i18n="pr.t1.deliv">design system Figma connecté à Claude et inventaire des écarts.</span></p>
+          </li><li class="phase">
+            <p class="phase-label" data-i18n="pr.t2.label">Étape 5</p>
+            <h3 data-i18n="pr.t2.title">Prototyper une application web codée</h3>
+            <p data-i18n="pr.t2.intro">Une application qui se manipule comme la version finale, sur la tablette cible.</p>
+            <ul class="list"><li data-i18n="pr.t2.b1">Retours de juillet intégrés : grille plus rapide, photo sur un NS, scan, lecture de plaque.</li><li data-i18n="pr.t2.b2">Règles métier branchées : la grille s'adapte au sous-domaine, au type de visite et à l'équipement.</li><li data-i18n="pr.t2.b3">Vrais cas issus d'anciens rapports, anonymisés.</li></ul>
+            <p class="cs-deliv"><strong data-i18n="cs.deliv">Livrable :</strong> <span data-i18n="pr.t2.deliv">prototype en ligne, mis à jour en continu.</span></p>
+          </li><li class="phase">
+            <p class="phase-label" data-i18n="pr.t3.label">Étape 6</p>
+            <h3 data-i18n="pr.t3.title">Faire valider par le responsable domaine groupe</h3>
+            <p data-i18n="pr.t3.intro">Un arbitrage métier avant la diffusion : vocabulaire, règles, priorités.</p>
+            <ul class="list"><li data-i18n="pr.t3.b1">Revue du parcours complet sur le prototype en ligne.</li><li data-i18n="pr.t3.b2">Points ouverts tranchés : niveaux de gravité, livrables, périodicités.</li></ul>
+            <p class="cs-deliv"><strong data-i18n="cs.deliv">Livrable :</strong> <span data-i18n="pr.t3.deliv">prototype validé pour la diffusion.</span></p>
+          </li><li class="phase">
+            <p class="phase-label" data-i18n="pr.t4.label">Étape 7</p>
+            <h3 data-i18n="pr.t4.title">Diffuser aux 30 utilisateurs et recueillir leurs retours</h3>
+            <p data-i18n="pr.t4.intro">Un test terrain sans formation, guidé par le tuto intégré. Campagne en cours.</p>
+            <ul class="list"><li data-i18n="pr.t4.b1">Tuto « Prise en main » : un parcours de 8 étapes couvrant 23 fonctionnalités.</li><li data-i18n="pr.t4.b2">Questionnaire Google Forms aligné sur le parcours, puis synthèse et priorisation.</li></ul>
+            <p class="cs-deliv"><strong data-i18n="cs.deliv">Livrable :</strong> <span data-i18n="pr.t4.deliv">synthèse des retours et backlog priorisé.</span></p>
+          </li></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section" id="prototype" aria-labelledby="prototype-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="pr.prototype.rail">Ce qui est produit</span></p>
+        <div class="section-body">
+          <h2 data-i18n="pr.prototype.title" id="prototype-title">Un prototype fonctionnel, <em>pas une maquette statique</em></h2>
+          <p class="section-lead" data-i18n="pr.prototype.lead">Le prototype se manipule comme l'application finale : les inspecteurs testent un vrai parcours, avec des données réalistes, sur leur tablette.</p>
+          <dl class="cs-figs"><div><dt><span data-i18n="pr.f1">sous-domaines couverts : ESP, TMD, ESPN</span></dt><dd>3</dd></div><div><dt><span data-i18n="pr.f2">fonctionnalités d'écart recensées entre Méca et Pression, sur 11 thèmes</span></dt><dd>61</dd></div><div><dt><span data-i18n="pr.f3">étapes dans le tuto intégré</span></dt><dd>8</dd></div><div><dt><span data-i18n="pr.f4">fonctionnalités démontrées dans le tuto</span></dt><dd>23</dd></div></dl><h3 class="cs-h3" data-i18n="pr.sc.title">Quatre écrans clés du parcours</h3><ul class="cs-screens"><li><p data-i18n="pr.sc1"><strong>Préparation.</strong> Prestation, type de visite, lieu, intervenants et équipements prévus, regroupés par famille.</p></li><li><p data-i18n="pr.sc2"><strong>Inspection.</strong> Liste des équipements, recherche et scan d'étiquette, ensembles frigorifiques.</p></li><li><p data-i18n="pr.sc3"><strong>Fiche équipement.</strong> Photo, plaque signalétique lue par photo, repères et informations générales.</p></li><li><p data-i18n="pr.sc4"><strong>Grille adaptée.</strong> Les rubriques dépendent du sous-domaine, du type de visite, de la famille et du type d'équipement.</p></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section section-alt" id="phase-3" aria-labelledby="phase-3-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="pr.phase-3.rail">Phase 3</span></p>
+        <div class="section-body">
+          <h2 data-i18n="pr.phase-3.title" id="phase-3-title">Du prototype à <em>la spec prête pour le dev</em></h2>
+          <p class="section-lead" data-i18n="pr.phase-3.lead">Décembre 2026. Chaque parcours doit être documenté pour trois publics : le PO qui arbitre, les développeurs qui implémentent et la QA qui recette. Plutôt que de tout ressaisir à la main, j'ai paramétré avec Claude une chaîne reproductible : un parcours décrit en une phrase devient une planche Figma et une User Story.</p>
+          <span class="badge badge-poc" data-i18n="cases.pression.p3.badge">POC fonctionnel (non déployé en production)</span><div class="cs-two"><div><h3 class="cs-h3" data-i18n="pr.p3a.t">Le constat de départ</h3><ul class="list"><li data-i18n="pr.p3a.1">Captures, mise en page Figma et rédaction de l'US faites à la main, parcours par parcours.</li><li data-i18n="pr.p3a.2">Nombreux allers-retours entre le prototype, la maquette et la spec.</li><li data-i18n="pr.p3a.3">Risque d'oubli : cas limites, cohérence des règles métier, états complets de l'interface (volets, signatures, messages).</li><li data-i18n="pr.p3a.4">Une maquette et une spec qui divergent au fil des itérations.</li></ul></div><div><h3 class="cs-h3" data-i18n="pr.p3b.t">Le choix : investir en amont</h3><ul class="list"><li data-i18n="pr.p3b.1">Un template de User Story rigoureux, issu des US réelles de l'équipe : mapping par zone, règles BRn, DOR, DOD, critères Given / When / Then.</li><li data-i18n="pr.p3b.2">Des conventions Figma : page Workflow, carte de couverture WF-xx, écrans numérotés, volets en pleine hauteur.</li><li data-i18n="pr.p3b.3">Un script de capture qui rejoue le parcours sur le prototype, au format tablette 1440 × 960.</li><li data-i18n="pr.p3b.4">Une procédure enregistrée pour que chaque parcours suive le même chemin.</li></ul></div></div><h3 class="cs-h3" data-i18n="pr.chain.t">La chaîne, de l'intention aux livrables</h3><ol class="flow"><li class="flow-step"><span class="flow-num">1</span><strong data-i18n="pr.ch1.t">Intention</strong><span data-i18n="pr.ch1.d">« Documente le parcours AP32 avec arrêt d'équipement » : une demande en langage naturel, en français.</span></li><li class="flow-step"><span class="flow-num">2</span><strong data-i18n="pr.ch2.t">Prototype codé</strong><span data-i18n="pr.ch2.d">Source de vérité : écrans, règles et données réalistes, rejoués et capturés au format tablette.</span></li><li class="flow-step"><span class="flow-num">3</span><strong data-i18n="pr.ch3.t">Template de User Story</strong><span data-i18n="pr.ch3.d">Sections imposées, conventions de rédaction, exemple complet.</span></li><li class="flow-step"><span class="flow-num">4</span><strong data-i18n="pr.ch4.t">Publication via l'API Figma</strong><span data-i18n="pr.ch4.d">Planche WF-01 (couverture + 5 écrans annotés) et User Story de 7 pages, en anglais pour l'équipe.</span></li></ol><p class="callout" data-i18n="pr.review"><strong>Le designer garde la main :</strong> vérification des règles dans le prototype, arbitrage des formulations, points non tranchés laissés en questions ouvertes plutôt qu'inventés.</p><p class="cs-pull" data-i18n="pr.quality">La qualité ne vient pas de l'outil. Elle vient du paramétrage amont (conventions, script, procédure), du template métier qui impose les bonnes questions, et de la relecture critique avant de transmettre au PO.</p><p class="callout callout-poc" data-i18n="cases.pression.p3.honesty"><strong>Statut, en toute transparence :</strong> il s'agit d'une preuve de faisabilité qui fonctionne, testée le 17 décembre 2026 sur un parcours (compte-rendu d'intervention avec mise à l'arrêt d'un équipement). Cette chaîne n'est pas déployée en production ni utilisée en routine par l'équipe ; les références au format de données réel restent à compléter.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section" id="livrables" aria-labelledby="livrables-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="pr.livrables.rail">Planche et US</span></p>
+        <div class="section-body">
+          <h2 data-i18n="pr.livrables.title" id="livrables-title">Un parcours documenté <em>dans Figma</em>, une spec <em>prête pour le refinement</em></h2>
+          <p class="section-lead" data-i18n="pr.livrables.lead">Parcours cible : l'inspecteur termine une visite où un équipement doit être mis à l'arrêt, génère l'AP32 (compte-rendu d'intervention), le fait signer et l'envoie. Les captures viennent du prototype, rejoué écran par écran.</p>
+          <h3 class="cs-h3" data-i18n="pr.wf.t">Planche Figma WF-01 : ce que chaque élément documente</h3><ol class="cs-notes"><li><span class="cs-note-num">1</span><div><strong data-i18n="pr.wf1.t">Carte de couverture</strong><p data-i18n="pr.wf1.d">Identifiant, contexte, acteurs, préconditions, résultat attendu, nombre d'étapes, source et date.</p></div></li><li><span class="cs-note-num">2</span><div><strong data-i18n="pr.wf2.t">Enchaînement fléché</strong><p data-i18n="pr.wf2.d">Cinq écrans numérotés WF-01 / 1 à 5, lus de gauche à droite, au format tablette.</p></div></li><li><span class="cs-note-num">3</span><div><strong data-i18n="pr.wf3.t">Titre et description par écran</strong><p data-i18n="pr.wf3.d">Ce qui se passe et l'action suivante, en anglais pour l'équipe de développement.</p></div></li><li><span class="cs-note-num">4</span><div><strong data-i18n="pr.wf4.t">États complets</strong><p data-i18n="pr.wf4.d">Les volets de signature sont capturés en pleine hauteur : aucun champ caché sous le pli.</p></div></li><li><span class="cs-note-num">5</span><div><strong data-i18n="pr.wf5.t">Retour système visible</strong><p data-i18n="pr.wf5.d">Le message de confirmation est capturé à l'écran : le résultat attendu est documenté, pas seulement l'action.</p></div></li></ol><h3 class="cs-h3" data-i18n="pr.us.t">User Story « Generate and send an AP32 with equipment shutdown »</h3><p data-i18n="pr.us.intro">Elle suit le template à la lettre : rédigée en anglais pour l'équipe, libellés de l'interface en français entre guillemets, questions ouvertes comprises.</p><dl class="cs-figs cs-figs-6"><div><dt><span data-i18n="pr.u1">zones mappées, 15 champs</span></dt><dd>4</dd></div><div><dt><span data-i18n="pr.u2">règles métier BR1 à BR5</span></dt><dd>5</dd></div><div><dt><span data-i18n="pr.u3">items DOR et DOD</span></dt><dd>10 + 7</dd></div><div><dt><span data-i18n="pr.u4">critères d'acceptation</span></dt><dd>17</dd></div><div><dt><span data-i18n="pr.u5">questions ouvertes</span></dt><dd>5</dd></div><div><dt><span data-i18n="pr.u6">pages, prêtes pour le refinement</span></dt><dd>7</dd></div></dl><div class="cs-two"><div><h3 class="cs-h3" data-i18n="pr.edge.t">Cas limites couverts, un critère par cas</h3><ul class="list cs-cols2"><li data-i18n="pr.edge1">Équipement à l'arrêt rayé</li><li data-i18n="pr.edge2">H01 non levée sans arrêt</li><li data-i18n="pr.edge3">Aucun signataire client</li><li data-i18n="pr.edge4">Signature mémorisée et « Oublier ma signature »</li><li data-i18n="pr.edge5">Aucun destinataire coché</li><li data-i18n="pr.edge6">Libellé AP32N en ESPN</li><li data-i18n="pr.edge7">AP32 sans arrêt</li></ul><p class="note" data-i18n="pr.edge.note">Le template impose un critère par règle et un scénario par état : les cas limites sont posés avant le dev, pas découverts en recette.</p></div><div><h3 class="cs-h3" data-i18n="pr.oq.t">Questions ouvertes, à trancher avant le sprint</h3><ul class="list"><li data-i18n="pr.oq1">Nœuds XML réels de Prisme Pression : statut, H01, conclusion, intervenant, contacts, n° de rapport.</li><li data-i18n="pr.oq2">« Je ne dispose pas d'autorisation » : le client signe-t-il quand même ?</li><li data-i18n="pr.oq3">Contrat d'intégration DVE et envoi réel (simulés dans le prototype).</li><li data-i18n="pr.oq4">Comportement de « Clôturer le formulaire » depuis le livrable.</li></ul></div></div><p class="callout" data-i18n="pr.us.note"><strong>À noter :</strong> le numéro de la User Story est un exemple repris du template, à remplacer par l'identifiant réel du backlog. Les XPath sont volontairement balisés TBD : ils seront renseignés à réception du fichier XML réel de Prisme Pression, plutôt que devinés.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section section-alt" id="valeur" aria-labelledby="valeur-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="pr.valeur.rail">Valeur</span></p>
+        <div class="section-body">
+          <h2 data-i18n="pr.valeur.title" id="valeur-title">Une mission qui va <em>au-delà de la maquette</em></h2>
+          <p class="section-lead" data-i18n="pr.valeur.lead">La démarche réunit plusieurs métiers en une seule personne. Le tableau compare une mission de design classique au périmètre réellement couvert sur Prisme Pression.</p>
+          <div class="cs-table-wrap"><table class="cs-table">
+            <caption class="visually-hidden" data-i18n="pr.t1.cap">Comparaison entre une mission UX/UI classique et la mission Prisme Pression</caption>
+            <thead><tr><th data-i18n="pr.t1.h1" scope="col">Activité</th><th data-i18n="pr.t1.h2" scope="col">Mission UX/UI classique</th><th data-i18n="pr.t1.h3" scope="col">Mission Prisme Pression</th></tr></thead>
+            <tbody><tr><th data-i18n="pr.t1.r1c1" scope="row">Design system</th><td data-i18n="pr.t1.r1c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Maquettes à partir d'une charte</td><td data-i18n="pr.t1.r1c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Design system Figma structuré en variables, aligné sur le code</td></tr><tr><th data-i18n="pr.t1.r2c1" scope="row">Analyse métier</th><td data-i18n="pr.t1.r2c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Recueil des besoins en atelier</td><td data-i18n="pr.t1.r2c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Ateliers et entretiens, plus analyse des anciens rapports et du référentiel du domaine</td></tr><tr><th data-i18n="pr.t1.r3c1" scope="row">Prototype</th><td data-i18n="pr.t1.r3c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Prototype cliquable Figma, écrans figés</td><td data-i18n="pr.t1.r3c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Prototype Figma, puis application web fonctionnelle avec règles métier et données réalistes</td></tr><tr><th data-i18n="pr.t1.r4c1" scope="row">Données</th><td data-i18n="pr.t1.r4c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Contenus fictifs</td><td data-i18n="pr.t1.r4c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Vrais cas issus d'anciens rapports, anonymisés</td></tr><tr><th data-i18n="pr.t1.r5c1" scope="row">Tests utilisateurs</th><td data-i18n="pr.t1.r5c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Quelques sessions modérées</td><td data-i18n="pr.t1.r5c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Deux campagnes auprès de 30 utilisateurs ciblés (Figma en juillet, application codée ensuite), questionnaires structurés</td></tr><tr><th data-i18n="pr.t1.r6c1" scope="row">Pilotage</th><td data-i18n="pr.t1.r6c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Livrables remis au chef de projet</td><td data-i18n="pr.t1.r6c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Restitution menée en autonomie, en relais du chef de projet, auprès du domaine et des 30 utilisateurs</td></tr><tr><th data-i18n="pr.t1.r7c1" scope="row">Itération</th><td data-i18n="pr.t1.r7c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Cycles de plusieurs semaines</td><td data-i18n="pr.t1.r7c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Évolutions mises en ligne le jour même, versionnées</td></tr><tr><th data-i18n="pr.t1.r8c1" scope="row">Passage au développement</th><td data-i18n="pr.t1.r8c2" data-label="Mission UX/UI classique" data-i18n-attr="data-label:pr.t1.h2">Spécifications à rédiger</td><td data-i18n="pr.t1.r8c3" data-label="Mission Prisme Pression" data-i18n-attr="data-label:pr.t1.h3">Planche Figma et User Story générées depuis le prototype, relues avant le refinement</td></tr></tbody>
+          </table></div><div class="cs-trio"><div><h3 data-i18n="pr.b1.t">Moins de risque</h3><p data-i18n="pr.b1.d">Les choix sont validés par le métier et les utilisateurs avant d'engager le développement.</p></div><div><h3 data-i18n="pr.b2.t">Plus de vitesse</h3><p data-i18n="pr.b2.d">Un retour d'atelier devient une évolution testable en ligne le jour même.</p></div><div><h3 data-i18n="pr.b3.t">Une base réutilisable</h3><p data-i18n="pr.b3.d">Design system et composants communs aux applications Prisme (Méca, Élec, Pression).</p></div></div><h3 class="cs-h3 cs-h3-big" data-i18n="pr.team.t">Ce que le workflow change pour le PO, les devs et la QA</h3><p data-i18n="pr.team.lead">Le gain ne tient pas à la vitesse seule. La documentation devient homogène, alignée sur le prototype et complète dès la première version, ce qui déplace le temps de l'équipe de la reformulation vers l'arbitrage.</p><div class="cs-table-wrap"><table class="cs-table">
+            <caption class="visually-hidden" data-i18n="pr.t2.cap">Comparaison entre le processus classique et le workflow automatisé</caption>
+            <thead><tr><th data-i18n="pr.t2.h1" scope="col">Critère</th><th data-i18n="pr.t2.h2" scope="col">Processus classique</th><th data-i18n="pr.t2.h3" scope="col">Workflow automatisé avec Claude</th></tr></thead>
+            <tbody><tr><th data-i18n="pr.t2.r1c1" scope="row">Temps de documentation</th><td data-i18n="pr.t2.r1c2" data-label="Processus classique" data-i18n-attr="data-label:pr.t2.h2">Captures, mise en page et rédaction à la main, souvent étalées sur plusieurs jours</td><td data-i18n="pr.t2.r1c3" data-label="Workflow automatisé avec Claude" data-i18n-attr="data-label:pr.t2.h3">Planche et US produites dans la même session à partir du parcours décrit ; le temps passe dans la relecture</td></tr><tr><th data-i18n="pr.t2.r2c1" scope="row">Couverture des cas limites</th><td data-i18n="pr.t2.r2c2" data-label="Processus classique" data-i18n-attr="data-label:pr.t2.h2">Dépend de la mémoire du rédacteur ; les oublis ressortent en recette</td><td data-i18n="pr.t2.r2c3" data-label="Workflow automatisé avec Claude" data-i18n-attr="data-label:pr.t2.h3">Un critère par règle et par état : 17 critères, dont équipement rayé, H01 non levée, client absent</td></tr><tr><th data-i18n="pr.t2.r3c1" scope="row">Alignement Figma / spec</th><td data-i18n="pr.t2.r3c2" data-label="Processus classique" data-i18n-attr="data-label:pr.t2.h2">Deux documents maintenus séparément, qui divergent au fil des itérations</td><td data-i18n="pr.t2.r3c3" data-label="Workflow automatisé avec Claude" data-i18n-attr="data-label:pr.t2.h3">Mêmes écrans, mêmes libellés, mêmes valeurs d'exemple, issus du même prototype</td></tr><tr><th data-i18n="pr.t2.r4c1" scope="row">Passage en refinement</th><td data-i18n="pr.t2.r4c2" data-label="Processus classique" data-i18n-attr="data-label:pr.t2.h2">Questions découvertes en séance, US retravaillée après coup</td><td data-i18n="pr.t2.r4c3" data-label="Workflow automatisé avec Claude" data-i18n-attr="data-label:pr.t2.h3">Questions ouvertes listées avant la séance, DOR et DOD prêtes, XPath balisés TBD</td></tr><tr><th data-i18n="pr.t2.r5c1" scope="row">Réutilisabilité</th><td data-i18n="pr.t2.r5c2" data-label="Processus classique" data-i18n-attr="data-label:pr.t2.h2">Format variable d'un rédacteur ou d'un sprint à l'autre</td><td data-i18n="pr.t2.r5c3" data-label="Workflow automatisé avec Claude" data-i18n-attr="data-label:pr.t2.h3">Template et conventions WF-xx réutilisés tels quels pour chaque parcours du prototype</td></tr><tr><th data-i18n="pr.t2.r6c1" scope="row">Charge PO / Dev / QA</th><td data-i18n="pr.t2.r6c2" data-label="Processus classique" data-i18n-attr="data-label:pr.t2.h2">Le PO reformule, les devs interprètent des captures, la QA réécrit ses cas de test</td><td data-i18n="pr.t2.r6c3" data-label="Workflow automatisé avec Claude" data-i18n-attr="data-label:pr.t2.h3">Le PO valide et arbitre, les devs lisent un mapping par zone, la QA part des Given / When / Then</td></tr><tr><th data-i18n="pr.t2.r7c1" scope="row">Contrôle métier</th><td data-i18n="pr.t2.r7c2" data-label="Processus classique" data-i18n-attr="data-label:pr.t2.h2">Porté par la relecture finale, souvent tardive</td><td data-i18n="pr.t2.r7c3" data-label="Workflow automatisé avec Claude" data-i18n-attr="data-label:pr.t2.h3">Relecture critique intégrée à la chaîne : ce qui n'est pas tranché reste une question ouverte</td></tr></tbody>
+          </table></div><div class="cs-trio"><div><h3 data-i18n="pr.d1.t">Couvrir tout le prototype</h3><p data-i18n="pr.d1.d">Chaque parcours peut suivre le même chemin : une planche WF-xx et son US, au même niveau d'exigence.</p></div><div><h3 data-i18n="pr.d2.t">Brancher le XML réel</h3><p data-i18n="pr.d2.d">Les emplacements XPath sont déjà en place : le mapping se complète à réception du fichier, sans réécrire la spec.</p></div><div><h3 data-i18n="pr.d3.t">Recentrer l'équipe</h3><p data-i18n="pr.d3.d">Moins de temps à mettre en forme, plus de temps sur les arbitrages métier et la qualité de l'expérience.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cs-section" id="suite" aria-labelledby="suite-title">
+      <div class="container section-grid">
+        <p class="rail-label" aria-hidden="true"><span data-i18n="pr.suite.rail">La suite</span></p>
+        <div class="section-body">
+          <h2 data-i18n="pr.suite.title" id="suite-title">Où en est <em>le projet</em></h2>
+          
+          <ol class="cs-timeline"><li><h3 data-i18n="pr.n1.t">Aujourd'hui</h3><p data-i18n="pr.n1.d">Prototype en ligne avec son tuto (8 étapes, 23 fonctionnalités), tests en cours auprès des 30 utilisateurs ciblés. Chaîne Prototype → Figma → US testée le 17 décembre 2026 sur le parcours AP32.</p></li><li><h3 data-i18n="pr.n2.t">Prochaine étape</h3><p data-i18n="pr.n2.d">Synthèse des retours et backlog priorisé, revue de l'US avec le PO.</p></li><li><h3 data-i18n="pr.n3.t">Ensuite</h3><p data-i18n="pr.n3.d">Mapping XML à réception du fichier réel, extension de la chaîne aux autres parcours.</p></li></ol>
+        </div>
+      </div>
+    </section>
+
+    <div class="container cs-end">
+      <a class="btn btn-secondary" href="./case-study-prisme-pression.pdf" type="application/pdf" target="_blank" rel="noopener">
+        <span data-i18n="cs.pdf">Télécharger la version PDF</span>
+        <span class="file-hint">PDF</span>
+        <span class="visually-hidden" data-i18n="a11y.newTab">(nouvel onglet)</span>
+      </a>
+      <a class="cs-next" href="./prisme-elec-mobile.html">
+        <span class="cs-next-label" data-i18n="cs.next">Étude suivante</span>
+        <span class="cs-next-name">Prisme Élec Mobile</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Damien Tillard</p>
+      <ul class="footer-links">
+        <li><a href="./" data-i18n="cs.home">Accueil</a></li>
+        <li><a href="#top" data-i18n="cs.top">Retour en haut</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
