@@ -842,7 +842,7 @@ body.has-dialog { overflow: hidden; }
 @media (min-width: 64rem) {
   .js-sidenav .section-grid > .rail-label { visibility: hidden; }
   .side-nav {
-    display: block; position: fixed; z-index: 5; width: 11rem;
+    display: block; position: fixed; z-index: 5; width: 12.75rem;
     top: calc(var(--header-h) + 3.35rem);
     left: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
     opacity: 0; visibility: hidden; transition: opacity .25s ease, visibility .25s;
@@ -850,11 +850,11 @@ body.has-dialog { overflow: hidden; }
   .side-nav.is-on { opacity: 1; visibility: visible; }
   .side-nav ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
   .side-nav a {
-    display: flex; align-items: center; gap: 0.75rem; text-decoration: none;
-    font-size: 0.75rem; font-weight: 650; letter-spacing: 0.16em; text-transform: uppercase;
+    display: flex; align-items: flex-start; gap: 0.75rem; text-decoration: none;
+    font-size: 0.75rem; line-height: 1.35; font-weight: 650; letter-spacing: 0.1em; text-transform: uppercase;
     color: var(--muted); opacity: .6; transition: color .2s, opacity .2s;
   }
-  .side-nav a::before { content: ""; flex-shrink: 0; width: 0.6rem; height: 2px; background: currentColor; transition: width .2s; }
+  .side-nav a::before { content: ""; flex-shrink: 0; margin-top: 0.6em; width: 0.6rem; height: 2px; background: currentColor; transition: width .2s; }
   .side-nav li { transition: opacity .3s ease, transform .3s ease; }
   .side-nav li.is-ahead { opacity: 0; transform: translateY(-0.4rem); visibility: hidden; }
   .side-nav a.is-past { opacity: 1; }
